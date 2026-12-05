@@ -117,12 +117,12 @@
                 <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.15] mb-5" data-en="Trusted Building Materials & Hardware at Das Enterprise" data-bn="Das Enterprise-এ বিশ্বস্ত নির্মাণ সামগ্রী ও হার্ডওয়্যার">
                     Trusted Building Materials & Hardware at Das Enterprise
                 </h1>
-                <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl" data-en="Explore our complete range of Cements, TMT Bars, Asbestos, PVC & HDPE Pipes, Water Tanks, Sanitaryware, Taps, Pillars, and Ventilators. Click any category card to open its detailed product window." data-bn="আমাদের দোকানে উপলব্ধ সিমেন্ট, টিএমটি বার, অ্যাসবেস্টস, পিভিসি ও এইচডিপিই পাইপ, ওয়াটার ট্যাংক, স্যানিটারি সামগ্রী, ট্যাপ, পিলার ও ভেন্টিলেটরের তালিকা দেখুন। বিস্তারিত জানতে যেকোনো কার্ডে ক্লিক করুন।">
-                    Explore our complete range of Cements, TMT Bars, Asbestos, PVC & HDPE Pipes, Water Tanks, Sanitaryware, Taps, Pillars, and Ventilators. Click any category card to open its detailed product window.
+                <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl" data-en="Explore our complete range of Cements, TMT Bars, Asbestos, PVC, Suction & HDPE Pipes, Sifon, Water Tanks, Sanitaryware, Taps, Pillars, and Ventilators. Click any category card to open its detailed product window." data-bn="আমাদের দোকানে উপলব্ধ সিমেন্ট, টিএমটি বার, অ্যাসবেস্টস, পিভিসি, সাকশন ও এইচডিপিই পাইপ, সাইফন, ওয়াটার ট্যাংক, স্যানিটারি সামগ্রী, ট্যাপ, পিলার ও ভেন্টিলেটরের তালিকা দেখুন। বিস্তারিত জানতে যেকোনো কার্ডে ক্লিক করুন।">
+                    Explore our complete range of Cements, TMT Bars, Asbestos, PVC, Suction & HDPE Pipes, Sifon, Water Tanks, Sanitaryware, Taps, Pillars, and Ventilators. Click any category card to open its detailed product window.
                 </p>
                 <div class="flex flex-wrap items-center gap-4">
                     <a href="#catalogue" class="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-6 py-3.5 rounded-xl transition shadow-lg shadow-blue-600/25 flex items-center gap-2">
-                        <span data-en="Browse All 15 Categories" data-bn="সব ১৫টি ক্যাটাগরি দেখুন">Browse All 15 Categories</span>
+                        <span data-en="Browse All 17 Categories" data-bn="সব ১৭টি ক্যাটাগরি দেখুন">Browse All 17 Categories</span>
                         <i class="fas fa-arrow-down text-sm"></i>
                     </a>
                     <a href="#contact" class="bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold px-6 py-3.5 rounded-xl transition flex items-center gap-2">
@@ -144,7 +144,7 @@
         </div>
     </div>
 
-    <!-- Product Catalogue Section (15 Category Cards opening Modal Window) -->
+    <!-- Product Catalogue Section (17 Category Cards opening Modal Window) -->
     <section id="catalogue" class="py-16 lg:py-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
@@ -163,7 +163,7 @@
                 </div>
             </div>
 
-            <!-- 15 Main Category Cards Grid -->
+            <!-- 17 Main Category Cards Grid -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5" id="categoryGrid">
 
                 <!-- 1. Cements -->
@@ -266,7 +266,47 @@
                     </div>
                 </div>
 
-                <!-- 6. PVC Fittings -->
+                <!-- 6. Suction Pipe -->
+                <div onclick="openModal('suction_pipe')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-start justify-between mb-4">
+                            <div class="w-12 h-12 rounded-2xl bg-sky-50 text-sky-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
+                                <i class="fas fa-pipe-valve"></i>
+                            </div>
+                            <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Suction Pipe" data-bn="সাকশন পাইপ (Suction Pipe)">Suction Pipe</h3>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Heavy-duty suction pipes available for water pumping and agricultural use." data-bn="জল তোলা ও সেচের কাজের জন্য মজবুত সাকশন পাইপ উপলব্ধ।">
+                            Heavy-duty suction pipes available for water pumping and agricultural use.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+                </div>
+
+                <!-- 7. Sifon -->
+                <div onclick="openModal('sifon')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-start justify-between mb-4">
+                            <div class="w-12 h-12 rounded-2xl bg-violet-50 text-violet-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
+                                <i class="fas fa-sink"></i>
+                            </div>
+                            <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Sifon" data-bn="সাইফন (Sifon)">Sifon</h3>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Sanitary and plumbing sifon traps available in store." data-bn="স্যানিটারি ও প্লাম্বিংয়ের জন্য সাইফন (Sifon) দোকানে উপলব্ধ।">
+                            Sanitary and plumbing sifon traps available in store.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+                </div>
+
+                <!-- 8. PVC Fittings -->
                 <div onclick="openModal('pvc_fittings')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-amber-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                     <div>
                         <div class="flex items-start justify-between mb-4">
@@ -286,7 +326,7 @@
                     </div>
                 </div>
 
-                <!-- 7. HDPE Pipe & Fittings -->
+                <!-- 9. HDPE Pipe & Fittings -->
                 <div onclick="openModal('hdpe')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                     <div>
                         <div class="flex items-start justify-between mb-4">
@@ -306,7 +346,7 @@
                     </div>
                 </div>
 
-                <!-- 8. Water Tanks -->
+                <!-- 10. Water Tanks -->
                 <div onclick="openModal('water_tanks')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                     <div>
                         <div class="flex items-start justify-between mb-4">
@@ -326,7 +366,7 @@
                     </div>
                 </div>
 
-                <!-- 9. Taps -->
+                <!-- 11. Taps -->
                 <div onclick="openModal('taps')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                     <div>
                         <div class="flex items-start justify-between mb-4">
@@ -346,7 +386,7 @@
                     </div>
                 </div>
 
-                <!-- 10. Commode (Comot) -->
+                <!-- 12. Commode (Comot) -->
                 <div onclick="openModal('commode')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                     <div>
                         <div class="flex items-start justify-between mb-4">
@@ -366,7 +406,7 @@
                     </div>
                 </div>
 
-                <!-- 11. Pan -->
+                <!-- 13. Pan -->
                 <div onclick="openModal('pan')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                     <div>
                         <div class="flex items-start justify-between mb-4">
@@ -386,7 +426,7 @@
                     </div>
                 </div>
 
-                <!-- 12. Pillar -->
+                <!-- 14. Pillar -->
                 <div onclick="openModal('pillar')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                     <div>
                         <div class="flex items-start justify-between mb-4">
@@ -406,7 +446,7 @@
                     </div>
                 </div>
 
-                <!-- 13. Land Demarcation Pillar -->
+                <!-- 15. Land Demarcation Pillar -->
                 <div onclick="openModal('land_pillar')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                     <div>
                         <div class="flex items-start justify-between mb-4">
@@ -426,7 +466,7 @@
                     </div>
                 </div>
 
-                <!-- 14. Cement Ventilator -->
+                <!-- 16. Cement Ventilator -->
                 <div onclick="openModal('ventilator')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                     <div>
                         <div class="flex items-start justify-between mb-4">
@@ -446,7 +486,7 @@
                     </div>
                 </div>
 
-                <!-- 15. Rice Drums -->
+                <!-- 17. Rice Drums -->
                 <div onclick="openModal('rice_drums')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-amber-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                     <div>
                         <div class="flex items-start justify-between mb-4">
@@ -670,13 +710,13 @@
         let selectedTankCompany = 'Supreme';
 
         const cementBrands = [
-            { en: "Ambuja Plain", bn: "অম্বুজা প্লেন (Ambuja Plain)", tagEn: "Ambuja Cement", tagBn: "অম্বুজা সিমেন্ট" },
-            { en: "Ambuja Plus", bn: "অম্বুজা প্লাস (Ambuja Plus)", tagEn: "Ambuja Cement", tagBn: "অম্বুজা সিমেন্ট" },
-            { en: "Ambuja Compocem", bn: "অম্বুজা কম্পোসেম (Ambuja Compocem)", tagEn: "Ambuja Cement", tagBn: "অম্বুজা সিমেন্ট" },
-            { en: "Rashmi Vrmitech", bn: "রশ্মি ভার্মিটেক (Rashmi Vrmitech)", tagEn: "Rashmi Cement", tagBn: "রশ্মি সিমেন্ট" },
-            { en: "UltraTech Premium", bn: "আল্ট্রাটেক প্রিমিয়াম (UltraTech Premium)", tagEn: "UltraTech Cement", tagBn: "আল্ট্রাটেক সিমেন্ট" },
-            { en: "ACC Cement", bn: "এসিসি সিমেন্ট (ACC Cement)", tagEn: "ACC", tagBn: "এসিসি" },
-            { en: "ACC F2R", bn: "এসিসি এফ২আর (ACC F2R)", tagEn: "ACC Superfast", tagBn: "এসিসি সুপারফাস্ট" }
+            { en: "Ambuja Plain", bn: "অম্বুজা প্লেন (Ambuja Plain)", tagEn: "Ambuja Cement", tagBn: "অম্বুজা সিমেন্ট", img: "a.jpg" },
+            { en: "Ambuja Plus", bn: "অম্বুজা প্লাস (Ambuja Plus)", tagEn: "Ambuja Cement", tagBn: "অম্বুজা সিমেন্ট", img: "ap.jpg" },
+            { en: "Ambuja Compocem", bn: "অম্বুজা কম্পোসেম (Ambuja Compocem)", tagEn: "Ambuja Cement", tagBn: "অম্বুজা সিমেন্ট", img: "" },
+            { en: "Rashmi Vrmitech", bn: "রশ্মি ভার্মিটেক (Rashmi Vrmitech)", tagEn: "Rashmi Cement", tagBn: "রশ্মি সিমেন্ট", img: "rv.jpg" },
+            { en: "UltraTech Premium", bn: "আল্ট্রাটেক প্রিমিয়াম (UltraTech Premium)", tagEn: "UltraTech Cement", tagBn: "আল্ট্রাটেক সিমেন্ট", img: "up.jpg" },
+            { en: "ACC Cement", bn: "এসিসি সিমেন্ট (ACC Cement)", tagEn: "ACC", tagBn: "এসিসি", img: "" },
+            { en: "ACC F2R", bn: "এসিসি এফ২আর (ACC F2R)", tagEn: "ACC Superfast", tagBn: "এসিসি সুপারফাস্ট", img: "acc.jpg" }
         ];
 
         const tmtCompanies = ["Tata", "Adhunik", "JSW One"];
@@ -699,16 +739,37 @@
         ];
 
         const tapCompanies = [
-            { en: "Supreme", bn: "Supreme (সুপ্রিম)" },
-            { en: "Skipper", bn: "Skipper (স্কিপার)" },
-            { en: "Polo", bn: "Polo (পোলো)" },
-            { en: "Vinayak", bn: "Vinayak (বিনায়ক)" },
-            { en: "Sanituf", bn: "Sanituf (স্যানিটাফ)" }
+            { en: "Supreme", bn: "Supreme (সুপ্রিম)", img: "supreme.jpg" },
+            { en: "Skipper", bn: "Skipper (স্কিপার)", img: "sk.jpg" },
+            { en: "Polo", bn: "Polo (পোলো)", img: "" },
+            { en: "Vinayak", bn: "Vinayak (বিনায়ক)", img: "" },
+            { en: "Sanituf", bn: "Sanituf (স্যানিটাফ)", img: "s.jpg" }
         ];
 
         const pillarSizes = [`6'`, `7'`, `8'`, `10'`, `12'`];
         const landPillarSizes = [`1'`, `1½'`, `2'`, `3'`];
         const ventilatorSizes = [`6×6`, `6×9`, `9×9`, `1'×1'`, `2'×2'`];
+
+        function renderImageBox(src, altText, fallbackLabel, isEn) {
+            if (!src) {
+                return `
+                    <div class="flex flex-col items-center justify-center text-slate-400 p-4 text-center">
+                        <i class="fas fa-image text-2xl mb-1"></i>
+                        <span class="text-[11px] font-semibold text-slate-500">${fallbackLabel}</span>
+                        <span class="text-[10px] mt-0.5">${isEn ? 'Photo Coming Soon' : 'ছবি শীঘ্রই আসছে'}</span>
+                    </div>
+                `;
+            }
+            const encodedSrc = encodeURI(src);
+            return `
+                <img src="${encodedSrc}" alt="${altText}" class="w-full h-full object-cover" onerror="if(!this.dataset.triedRaw){this.dataset.triedRaw='1';this.src='${src}';}else{this.style.display='none';this.nextElementSibling.style.display='flex';}">
+                <div class="hidden flex-col items-center justify-center text-slate-400 p-4 text-center">
+                    <i class="fas fa-image text-2xl mb-1"></i>
+                    <span class="text-[11px] font-semibold text-slate-500">${fallbackLabel}</span>
+                    <span class="text-[10px] mt-0.5">${src}</span>
+                </div>
+            `;
+        }
 
         function openModal(category) {
             activeModalCategory = category;
@@ -773,16 +834,12 @@
                             <p class="text-xs sm:text-sm text-slate-600 font-medium">
                                 ${isEn ? 'Showing all 7 cement variants available in store:' : 'দোকানে উপলব্ধ ৭টি সিমেন্ট ভ্যারিয়েন্ট:'}
                             </p>
-                            <span class="text-[11px] bg-white border border-slate-200 text-slate-500 font-semibold px-2.5 py-1 rounded-lg">
-                                <i class="fas fa-camera mr-1"></i> ${isEn ? 'Photos Coming Soon' : 'ছবি শীঘ্রই আসছে'}
-                            </span>
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                             ${cementBrands.map(item => `
                                 <div class="rounded-2xl border border-slate-200 overflow-hidden bg-white shadow-sm hover:shadow-md transition flex flex-col">
-                                    <div class="h-36 bg-gradient-to-br from-slate-100 to-slate-200/80 flex flex-col items-center justify-center text-slate-400 relative">
-                                        <i class="fas fa-image text-2xl mb-1"></i>
-                                        <span class="text-[10px] font-medium">${isEn ? 'Photo Coming Soon' : 'ছবি শীঘ্রই আসছে'}</span>
+                                    <div class="h-36 bg-gradient-to-br from-slate-100 to-slate-200/80 flex items-center justify-center relative overflow-hidden">
+                                        ${renderImageBox(item.img, item.en, item.en, isEn)}
                                         <span class="absolute top-2.5 right-2.5 bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold px-2 py-0.5 rounded-full">
                                             ${isEn ? 'In Store' : 'উপলব্ধ'}
                                         </span>
@@ -867,10 +924,8 @@
                         </div>
 
                         <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
-                            <div class="md:col-span-4 rounded-2xl bg-gradient-to-br from-slate-100 to-slate-200/80 border border-slate-200 min-h-[190px] flex flex-col items-center justify-center text-slate-400 p-5 text-center">
-                                <i class="fas fa-image text-3xl mb-2"></i>
-                                <span class="text-xs font-bold text-slate-600">${selectedTmtCompany} TMT Bars</span>
-                                <span class="text-[11px] mt-0.5">${isEn ? 'Photo Coming Soon' : 'ছবি শীঘ্রই আসছে'}</span>
+                            <div class="md:col-span-4 rounded-2xl bg-slate-100 border border-slate-200 min-h-[190px] overflow-hidden relative flex items-center justify-center">
+                                ${renderImageBox('tmt.png', selectedTmtCompany + ' TMT Bars', selectedTmtCompany + ' TMT Bars', isEn)}
                             </div>
 
                             <div class="md:col-span-8 rounded-2xl border border-slate-200 p-5 sm:p-6 bg-white flex flex-col justify-between">
@@ -908,12 +963,7 @@
                 bodyEl.innerHTML = `
                     <div class="fade-slide grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
                         <div class="md:col-span-4 rounded-2xl bg-slate-100 border border-slate-200 min-h-[200px] overflow-hidden relative flex items-center justify-center">
-                            <img src="asbestos.jpg" alt="Konark Asbestos" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="hidden flex-col items-center justify-center text-slate-400 p-5 text-center">
-                                <i class="fas fa-image text-3xl mb-2"></i>
-                                <span class="text-xs font-bold text-slate-600">Konark Asbestos</span>
-                                <span class="text-[11px] mt-0.5">asbestos.jpg</span>
-                            </div>
+                            ${renderImageBox('asbestos.jpg', 'Konark Asbestos', 'Konark Asbestos', isEn)}
                         </div>
 
                         <div class="md:col-span-8 rounded-2xl border border-slate-200 p-5 sm:p-6 bg-white flex flex-col justify-between">
@@ -965,46 +1015,113 @@
                             `).join('')}
                         </div>
 
-                        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
-                            <div class="md:col-span-4 rounded-2xl bg-gradient-to-br from-slate-100 to-slate-200/80 border border-slate-200 min-h-[210px] flex flex-col items-center justify-center text-slate-400 p-5 text-center">
-                                <i class="fas fa-image text-3xl mb-2"></i>
-                                <span class="text-xs font-bold text-slate-600">${selectedPvcCompany} PVC Pipes</span>
-                                <span class="text-[11px] mt-0.5">${isEn ? 'Photo Coming Soon' : 'ছবি শীঘ্রই আসছে'}</span>
-                            </div>
-
-                            <div class="md:col-span-8 space-y-4">
-                                <div class="rounded-2xl border border-slate-200 p-4 sm:p-5 bg-white">
-                                    <div class="flex items-center justify-between mb-3">
-                                        <h4 class="font-extrabold text-slate-900 text-base">
-                                            ${selectedPvcCompany} — <span class="text-blue-700">UPVC Pipes</span>
-                                        </h4>
-                                        <span class="text-xs font-semibold text-slate-400">${isEn ? '5 Sizes' : '৫টি সাইজ'}</span>
+                        <div class="space-y-6">
+                            <!-- UPVC Pipes Section -->
+                            <div class="rounded-2xl border border-slate-200 p-4 sm:p-5 bg-white">
+                                <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+                                    <div class="md:col-span-4 h-40 rounded-xl bg-slate-100 border border-slate-200 overflow-hidden relative flex items-center justify-center">
+                                        ${renderImageBox('upvc.jpg', selectedPvcCompany + ' UPVC Pipes', selectedPvcCompany + ' UPVC Pipes', isEn)}
                                     </div>
-                                    <div class="grid grid-cols-3 sm:grid-cols-5 gap-2.5">
-                                        ${upvcSizes.map(size => `
-                                            <div class="bg-slate-50 border border-slate-200 rounded-xl py-2.5 px-2 text-center">
-                                                <span class="text-base font-extrabold text-slate-900">${size}</span>
-                                            </div>
-                                        `).join('')}
-                                    </div>
-                                </div>
-
-                                <div class="rounded-2xl border border-slate-200 p-4 sm:p-5 bg-white">
-                                    <div class="flex items-center justify-between mb-3">
-                                        <h4 class="font-extrabold text-slate-900 text-base">
-                                            ${selectedPvcCompany} — <span class="text-indigo-700">SWR Pipes</span>
-                                        </h4>
-                                        <span class="text-xs font-semibold text-slate-400">${isEn ? '4 Sizes' : '৪টি সাইজ'}</span>
-                                    </div>
-                                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-                                        ${swrSizes.map(size => `
-                                            <div class="bg-slate-50 border border-slate-200 rounded-xl py-2.5 px-2 text-center">
-                                                <span class="text-sm font-extrabold text-slate-900">${size}</span>
-                                            </div>
-                                        `).join('')}
+                                    <div class="md:col-span-8">
+                                        <div class="flex items-center justify-between mb-3">
+                                            <h4 class="font-extrabold text-slate-900 text-base">
+                                                ${selectedPvcCompany} — <span class="text-blue-700">UPVC Pipes</span>
+                                            </h4>
+                                            <span class="text-xs font-semibold text-slate-400">${isEn ? '5 Sizes' : '৫টি সাইজ'}</span>
+                                        </div>
+                                        <div class="grid grid-cols-3 sm:grid-cols-5 gap-2.5">
+                                            ${upvcSizes.map(size => `
+                                                <div class="bg-slate-50 border border-slate-200 rounded-xl py-2.5 px-2 text-center">
+                                                    <span class="text-base font-extrabold text-slate-900">${size}</span>
+                                                </div>
+                                            `).join('')}
+                                        </div>
                                     </div>
                                 </div>
                             </div>
+
+                            <!-- SWR Pipes Section (with 2 photos: swr.jpg & swr2.jpg) -->
+                            <div class="rounded-2xl border border-slate-200 p-4 sm:p-5 bg-white">
+                                <div class="flex items-center justify-between mb-3">
+                                    <h4 class="font-extrabold text-slate-900 text-base">
+                                        ${selectedPvcCompany} — <span class="text-indigo-700">SWR Pipes</span>
+                                    </h4>
+                                    <span class="text-xs font-semibold text-slate-400">${isEn ? '4 Sizes' : '৪টি সাইজ'}</span>
+                                </div>
+                                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-4">
+                                    ${swrSizes.map(size => `
+                                        <div class="bg-slate-50 border border-slate-200 rounded-xl py-2.5 px-2 text-center">
+                                            <span class="text-sm font-extrabold text-slate-900">${size}</span>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                                    <div class="h-36 rounded-xl bg-slate-100 border border-slate-200 overflow-hidden relative flex items-center justify-center">
+                                        ${renderImageBox('swr.jpg', selectedPvcCompany + ' SWR Pipe 1', 'SWR Pipe 1', isEn)}
+                                    </div>
+                                    <div class="h-36 rounded-xl bg-slate-100 border border-slate-200 overflow-hidden relative flex items-center justify-center">
+                                        ${renderImageBox('swr2.jpg', selectedPvcCompany + ' SWR Pipe 2', 'SWR Pipe 2', isEn)}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            } else if (activeModalCategory === 'suction_pipe') {
+                iconEl.innerHTML = '<i class="fas fa-pipe-valve"></i>';
+                subEl.textContent = isEn ? 'Product Category' : 'পণ্য ক্যাটাগরি';
+                titleEl.textContent = isEn ? 'Suction Pipe' : 'সাকশন পাইপ (Suction Pipe)';
+
+                bodyEl.innerHTML = `
+                    <div class="fade-slide grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
+                        <div class="md:col-span-5 rounded-2xl bg-slate-100 border border-slate-200 min-h-[210px] overflow-hidden relative flex items-center justify-center">
+                            ${renderImageBox('suction.jpg', 'Suction Pipe', 'Suction Pipe', isEn)}
+                        </div>
+                        <div class="md:col-span-7 rounded-2xl border border-slate-200 p-5 sm:p-6 bg-white flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    <h4 class="text-lg font-extrabold text-slate-900">${isEn ? 'Suction Pipe' : 'সাকশন পাইপ'}</h4>
+                                    <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold px-2.5 py-1 rounded-full">${isEn ? 'In Store' : 'দোকানে উপলব্ধ'}</span>
+                                </div>
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    ${isEn
+                                        ? 'Durable and flexible suction pipes available at Das Enterprise for water pumping and irrigation needs. Visit our store to check available sizes and coils.'
+                                        : 'পাম্প ও সেচের কাজের জন্য মজবুত সাকশন পাইপ Das Enterprise-এ উপলব্ধ। সাইজ ও কয়েল সম্পর্কে জানতে দোকানে যোগাযোগ করুন।'}
+                                </p>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-5 pt-3 border-t border-slate-100">
+                                <i class="fas fa-store text-blue-600 mr-1"></i>
+                                ${isEn ? 'Available for direct in-store inspection at Maldah, Khejuri.' : 'মালদহ, খেজুরী দোকানে সরাসরি দেখে নেওয়ার সুবিধা রয়েছে।'}
+                            </p>
+                        </div>
+                    </div>
+                `;
+            } else if (activeModalCategory === 'sifon') {
+                iconEl.innerHTML = '<i class="fas fa-sink"></i>';
+                subEl.textContent = isEn ? 'Product Category' : 'পণ্য ক্যাটাগরি';
+                titleEl.textContent = isEn ? 'Sifon' : 'সাইফন (Sifon)';
+
+                bodyEl.innerHTML = `
+                    <div class="fade-slide grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
+                        <div class="md:col-span-5 rounded-2xl bg-slate-100 border border-slate-200 min-h-[210px] overflow-hidden relative flex items-center justify-center">
+                            ${renderImageBox('sifon.jpg', 'Sifon', 'Sifon', isEn)}
+                        </div>
+                        <div class="md:col-span-7 rounded-2xl border border-slate-200 p-5 sm:p-6 bg-white flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    <h4 class="text-lg font-extrabold text-slate-900">${isEn ? 'Sifon' : 'সাইফন (Sifon)'}</h4>
+                                    <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold px-2.5 py-1 rounded-full">${isEn ? 'In Store' : 'দোকানে উপলব্ধ'}</span>
+                                </div>
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    ${isEn
+                                        ? 'Quality sifon units available in store for sanitary and drainage installations.'
+                                        : 'স্যানিটারি ও ড্রেনেজ কাজের জন্য মানসম্মত সাইফন দোকানে উপলব্ধ।'}
+                                </p>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-5 pt-3 border-t border-slate-100">
+                                <i class="fas fa-store text-blue-600 mr-1"></i>
+                                ${isEn ? 'Available at Das Enterprise, Maldah, Khejuri.' : 'Das Enterprise, মালদহ, খেজুরী দোকানে পাওয়া যাচ্ছে।'}
+                            </p>
                         </div>
                     </div>
                 `;
@@ -1045,7 +1162,6 @@
                         </div>
 
                         <div class="md:col-span-8 space-y-4">
-                            <!-- HDPE Pipe -->
                             <div class="rounded-2xl border border-slate-200 p-5 bg-white">
                                 <div class="flex items-center justify-between mb-3">
                                     <h4 class="font-extrabold text-slate-900 text-base">${isEn ? 'HDPE Pipe' : 'HDPE পাইপ'}</h4>
@@ -1057,7 +1173,6 @@
                                 </div>
                             </div>
 
-                            <!-- HDPE Fittings -->
                             <div class="rounded-2xl border border-slate-200 p-5 bg-white">
                                 <div class="flex items-center justify-between mb-3">
                                     <h4 class="font-extrabold text-slate-900 text-base">${isEn ? 'HDPE Fittings' : 'HDPE ফিটিংস'}</h4>
@@ -1101,10 +1216,8 @@
                         </div>
 
                         <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
-                            <div class="md:col-span-4 rounded-2xl bg-gradient-to-br from-slate-100 to-slate-200/80 border border-slate-200 min-h-[190px] flex flex-col items-center justify-center text-slate-400 p-5 text-center">
-                                <i class="fas fa-image text-3xl mb-2"></i>
-                                <span class="text-xs font-bold text-slate-600">${selectedTankCompany} Water Tank</span>
-                                <span class="text-[11px] mt-0.5">${isEn ? 'Photo Coming Soon' : 'ছবি শীঘ্রই আসছে'}</span>
+                            <div class="md:col-span-4 rounded-2xl bg-slate-100 border border-slate-200 min-h-[190px] overflow-hidden relative flex items-center justify-center">
+                                ${renderImageBox('tank.jpg', selectedTankCompany + ' Water Tank', selectedTankCompany + ' Water Tank', isEn)}
                             </div>
 
                             <div class="md:col-span-8 rounded-2xl border border-slate-200 p-5 sm:p-6 bg-white flex flex-col justify-between">
@@ -1145,16 +1258,12 @@
                             <p class="text-xs sm:text-sm text-slate-600 font-medium">
                                 ${isEn ? 'Showing all 5 tap brands available in store:' : 'দোকানে উপলব্ধ ৫টি ট্যাপ কোম্পানি:'}
                             </p>
-                            <span class="text-[11px] bg-white border border-slate-200 text-slate-500 font-semibold px-2.5 py-1 rounded-lg">
-                                <i class="fas fa-camera mr-1"></i> ${isEn ? 'Photos Coming Soon' : 'ছবি শীঘ্রই আসছে'}
-                            </span>
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                             ${tapCompanies.map(item => `
                                 <div class="rounded-2xl border border-slate-200 overflow-hidden bg-white shadow-sm hover:shadow-md transition flex flex-col">
-                                    <div class="h-36 bg-gradient-to-br from-slate-100 to-slate-200/80 flex flex-col items-center justify-center text-slate-400 relative">
-                                        <i class="fas fa-image text-2xl mb-1"></i>
-                                        <span class="text-[10px] font-medium">${isEn ? 'Photo Coming Soon' : 'ছবি শীঘ্রই আসছে'}</span>
+                                    <div class="h-36 bg-gradient-to-br from-slate-100 to-slate-200/80 flex items-center justify-center relative overflow-hidden">
+                                        ${renderImageBox(item.img, item.en + ' Tap', item.en, isEn)}
                                         <span class="absolute top-2.5 right-2.5 bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold px-2 py-0.5 rounded-full">
                                             ${isEn ? 'In Store' : 'উপলব্ধ'}
                                         </span>
@@ -1193,11 +1302,7 @@
                                 <div class="rounded-2xl border border-slate-200 overflow-hidden bg-white shadow-sm hover:shadow-md transition flex flex-col">
                                     <div class="h-36 bg-gradient-to-br from-slate-100 to-slate-200/80 flex flex-col items-center justify-center text-slate-400 relative overflow-hidden">
                                         ${!isCommode ? `
-                                            <img src="pan.jpg" alt="${item.en} Sanitary Pan" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                                            <div class="hidden flex-col items-center justify-center text-slate-400">
-                                                <i class="fas fa-image text-2xl mb-1"></i>
-                                                <span class="text-[10px] font-medium">pan.jpg</span>
-                                            </div>
+                                            ${renderImageBox('pan.jpg', item.en + ' Sanitary Pan', item.en, isEn)}
                                         ` : `
                                             <i class="fas fa-image text-2xl mb-1"></i>
                                             <span class="text-[10px] font-medium">${isEn ? 'Photo Coming Soon' : 'ছবি শীঘ্রই আসছে'}</span>
@@ -1223,12 +1328,7 @@
                 bodyEl.innerHTML = `
                     <div class="fade-slide grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
                         <div class="md:col-span-4 rounded-2xl bg-slate-100 border border-slate-200 min-h-[200px] overflow-hidden relative flex items-center justify-center">
-                            <img src="pillar.jpg" alt="Concrete Pillar" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="hidden flex-col items-center justify-center text-slate-400 p-5 text-center">
-                                <i class="fas fa-image text-3xl mb-2"></i>
-                                <span class="text-xs font-bold text-slate-600">Concrete Pillar</span>
-                                <span class="text-[11px] mt-0.5">pillar.jpg</span>
-                            </div>
+                            ${renderImageBox('pillar.jpg', 'Concrete Pillar', 'Concrete Pillar', isEn)}
                         </div>
 
                         <div class="md:col-span-8 rounded-2xl border border-slate-200 p-5 sm:p-6 bg-white flex flex-col justify-between">
@@ -1265,12 +1365,7 @@
                 bodyEl.innerHTML = `
                     <div class="fade-slide grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
                         <div class="md:col-span-4 rounded-2xl bg-slate-100 border border-slate-200 min-h-[200px] overflow-hidden relative flex items-center justify-center">
-                            <img src="land pillar.jpg" alt="Land Determine Pillar" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="hidden flex-col items-center justify-center text-slate-400 p-5 text-center">
-                                <i class="fas fa-image text-3xl mb-2"></i>
-                                <span class="text-xs font-bold text-slate-600">Land Boundary Pillar</span>
-                                <span class="text-[11px] mt-0.5">land pillar.jpg</span>
-                            </div>
+                            ${renderImageBox('land pillar.jpg', 'Land Determine Pillar', 'Land Boundary Pillar', isEn)}
                         </div>
 
                         <div class="md:col-span-8 rounded-2xl border border-slate-200 p-5 sm:p-6 bg-white flex flex-col justify-between">
@@ -1307,12 +1402,7 @@
                 bodyEl.innerHTML = `
                     <div class="fade-slide grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
                         <div class="md:col-span-4 rounded-2xl bg-slate-100 border border-slate-200 min-h-[200px] overflow-hidden relative flex items-center justify-center">
-                            <img src="ventilator.jpg" alt="Cement Ventilator" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="hidden flex-col items-center justify-center text-slate-400 p-5 text-center">
-                                <i class="fas fa-image text-3xl mb-2"></i>
-                                <span class="text-xs font-bold text-slate-600">Cement Ventilator</span>
-                                <span class="text-[11px] mt-0.5">ventilator.jpg</span>
-                            </div>
+                            ${renderImageBox('ventilator.jpg', 'Cement Ventilator', 'Cement Ventilator', isEn)}
                         </div>
 
                         <div class="md:col-span-8 rounded-2xl border border-slate-200 p-5 sm:p-6 bg-white flex flex-col justify-between">
