@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Das Enterprise | Building Materials & Hardware Supply</title>
+    <title>Das Enterprise | Building Materials, Plumbing & Hardware</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -16,11 +16,11 @@
             font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
         }
         .glass-nav {
-            background: rgba(255, 255, 255, 0.94);
-            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(14px);
         }
         @keyframes modalPop {
-            from { opacity: 0; transform: scale(0.95) translateY(10px); }
+            from { opacity: 0; transform: scale(0.96) translateY(10px); }
             to { opacity: 1; transform: scale(1) translateY(0); }
         }
         .modal-animate {
@@ -33,65 +33,63 @@
         .fade-slide {
             animation: fadeSlide 0.2s ease-out forwards;
         }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-600 selection:text-white">
+<body class="bg-[#f8fafc] text-slate-800 antialiased selection:bg-blue-600 selection:text-white">
 
-    <!-- Top Info Bar -->
-    <div class="bg-slate-900 text-slate-300 text-xs py-2 border-b border-slate-800">
+    <!-- Slim Corporate Top Bar -->
+    <div class="bg-slate-950 text-slate-300 text-[11px] sm:text-xs py-2 border-b border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-2">
             <div class="flex items-center gap-4">
                 <span class="flex items-center gap-1.5">
                     <i class="fas fa-location-dot text-amber-400"></i>
-                    <span data-en="Tentultala Bazar, Maldaha, Baratala, Khejuri, Purba Medinipur, 721431" data-bn="তেঁতুলতলা বাজার, মালদহ, বারাতলা, খেজুরী, পূর্ব মেদিনীপুর, ৭২১৪৩১">Tentultala Bazar, Maldaha, Baratala, Khejuri, Purba Medinipur, 721431</span>
+                    <span data-en="Tentultala Bazar, Maldaha, Baratala, Khejuri, 721431" data-bn="তেঁতুলতলা বাজার, মালদহ, বরাতলা, খেজুরী, ৭২১৪৩১">Tentultala Bazar, Maldaha, Baratala, Khejuri, 721431</span>
                 </span>
-                <span class="hidden sm:inline text-slate-600">|</span>
-                <a href="mailto:dasdebasis4879@gmail.com" class="hidden sm:flex items-center gap-1.5 hover:text-white transition">
-                    <i class="fas fa-envelope text-amber-400"></i>
-                    <span>dasdebasis4879@gmail.com</span>
+                <span class="hidden md:inline text-slate-700">|</span>
+                <a href="tel:+918927147888" class="hidden md:flex items-center gap-1.5 hover:text-white transition">
+                    <i class="fas fa-phone text-amber-400"></i>
+                    <span>+91 89271 47888</span>
                 </a>
             </div>
-            <div class="flex items-center gap-3">
-                <span class="text-slate-400 hidden md:inline" data-en="Open: 8:00 AM – 9:00 PM" data-bn="খোলার সময়: সকাল ৮:০০ – রাত ৯:০০">Open: 8:00 AM – 9:00 PM</span>
+            <div class="flex items-center gap-4">
+                <span class="text-slate-400 hidden sm:inline" data-en="Open Daily: 8:00 AM – 9:00 PM" data-bn="প্রতিদিন খোলা: সকাল ৮:০০ – রাত ৯:০০">Open Daily: 8:00 AM – 9:00 PM</span>
             </div>
         </div>
     </div>
 
-    <!-- Main Navbar -->
+    <!-- Clean Sticky Header -->
     <nav class="glass-nav border-b border-slate-200/80 sticky top-0 z-40">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex justify-between items-center">
-            <!-- Brand with logo2.png -->
             <a href="#home" class="flex items-center gap-3 group">
-                <div class="w-10 h-10 rounded-xl overflow-hidden bg-gradient-to-br from-blue-700 to-indigo-900 text-white flex items-center justify-center font-extrabold text-lg shadow-md group-hover:scale-105 transition shrink-0">
+                <div class="w-10 h-10 rounded-xl overflow-hidden bg-white border border-slate-200 flex items-center justify-center shadow-sm shrink-0">
                     <img src="logo2.png" alt="Das Enterprise Logo" class="w-full h-full object-contain p-1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                    <span class="hidden w-full h-full items-center justify-center">DE</span>
+                    <span class="hidden w-full h-full bg-slate-900 text-white font-extrabold text-sm items-center justify-center">DE</span>
                 </div>
                 <div>
-                    <span class="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900 block leading-none">Das Enterprise</span>
-                    <span class="text-[11px] font-medium text-slate-500 tracking-wide uppercase" data-en="Building Materials & Hardware" data-bn="নির্মাণ সামগ্রী ও হার্ডওয়্যার">Building Materials & Hardware</span>
+                    <span class="text-lg sm:text-xl font-extrabold tracking-tight text-slate-950 block leading-none">Das Enterprise</span>
+                    <span class="text-[10px] font-semibold text-slate-500 tracking-widest uppercase mt-0.5 block" data-en="Building Materials & Hardware" data-bn="নির্মাণ সামগ্রী ও হার্ডওয়্যার">Building Materials & Hardware</span>
                 </div>
             </a>
 
-            <!-- Desktop Menu -->
             <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
-                <a href="#home" class="hover:text-blue-700 transition" data-en="Home" data-bn="হোম">Home</a>
-                <a href="#catalogue" class="hover:text-blue-700 transition" data-en="Product Catalogue" data-bn="পণ্যের তালিকা">Product Catalogue</a>
-                <a href="#about" class="hover:text-blue-700 transition" data-en="About Store" data-bn="আমাদের সম্পর্কে">About Store</a>
-                <a href="#contact" class="hover:text-blue-700 transition" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+                <a href="#home" class="hover:text-slate-950 transition" data-en="Home" data-bn="হোম">Home</a>
+                <a href="#catalogue" class="hover:text-slate-950 transition" data-en="Catalogue" data-bn="পণ্যের তালিকা">Catalogue</a>
+                <a href="#about" class="hover:text-slate-950 transition" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
+                <a href="#contact" class="hover:text-slate-950 transition" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
             </div>
 
-            <!-- Language Toggle & Mobile Menu Button -->
             <div class="flex items-center gap-2.5">
-                <div class="bg-slate-100 p-1 rounded-lg border border-slate-200 flex items-center text-xs font-bold">
-                    <button id="btn-en" onclick="setLanguage('en')" class="px-2.5 py-1 rounded-md bg-white text-blue-700 shadow-sm transition">
-                        EN
-                    </button>
-                    <button id="btn-bn" onclick="setLanguage('bn')" class="px-2.5 py-1 rounded-md text-slate-600 hover:text-slate-900 transition">
-                        বাংলা
-                    </button>
+                <div class="bg-slate-100 p-1 rounded-lg border border-slate-200/80 flex items-center text-xs font-bold">
+                    <button id="btn-en" onclick="setLanguage('en')" class="px-2.5 py-1 rounded-md bg-white text-slate-900 shadow-sm transition">EN</button>
+                    <button id="btn-bn" onclick="setLanguage('bn')" class="px-2.5 py-1 rounded-md text-slate-500 hover:text-slate-900 transition">বাংলা</button>
                 </div>
-
-                <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+                <a href="https://wa.me/918670197271" target="_blank" class="hidden sm:inline-flex items-center gap-1.5 bg-slate-950 hover:bg-slate-800 text-white text-xs font-bold px-3.5 py-2 rounded-lg transition">
+                    <i class="fab fa-whatsapp text-emerald-400 text-sm"></i>
+                    <span data-en="Enquire" data-bn="জিজ্ঞাসা">Enquire</span>
+                </a>
+                <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100" aria-label="Menu">
                     <i class="fas fa-bars text-lg"></i>
                 </button>
             </div>
@@ -100,763 +98,859 @@
         <!-- Mobile Dropdown -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 py-3 space-y-2 text-sm font-semibold text-slate-700 shadow-lg">
             <a href="#home" onclick="toggleMobileMenu()" class="block py-2 hover:text-blue-700" data-en="Home" data-bn="হোম">Home</a>
-            <a href="#catalogue" onclick="toggleMobileMenu()" class="block py-2 hover:text-blue-700" data-en="Product Catalogue" data-bn="পণ্যের তালিকা">Product Catalogue</a>
-            <a href="#about" onclick="toggleMobileMenu()" class="block py-2 hover:text-blue-700" data-en="About Store" data-bn="আমাদের সম্পর্কে">About Store</a>
+            <a href="#catalogue" onclick="toggleMobileMenu()" class="block py-2 hover:text-blue-700" data-en="Catalogue" data-bn="পণ্যের তালিকা">Catalogue</a>
+            <a href="#about" onclick="toggleMobileMenu()" class="block py-2 hover:text-blue-700" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
             <a href="#contact" onclick="toggleMobileMenu()" class="block py-2 hover:text-blue-700" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="relative overflow-hidden bg-slate-950 text-white py-16 lg:py-24">
-        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-blue-900/40 via-slate-950 to-slate-950"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="max-w-3xl">
-                <div class="inline-flex items-center gap-2 bg-blue-500/10 border border-blue-400/20 text-blue-300 text-xs font-semibold px-3.5 py-1.5 rounded-full mb-5">
-                    <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-                    <span data-en="Official Digital Product Catalogue" data-bn="অফিসিয়াল ডিজিটাল পণ্য ক্যাটালগ">Official Digital Product Catalogue</span>
+    <!-- Corporate Split-Screen Hero with Real Product Showcase -->
+    <section id="home" class="bg-white border-b border-slate-200/80 py-14 lg:py-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Left Copy -->
+                <div class="lg:col-span-6">
+                    <div class="inline-flex items-center gap-2 bg-blue-50 border border-blue-200/70 text-blue-800 text-xs font-bold px-3.5 py-1.5 rounded-full mb-5">
+                        <span class="w-2 h-2 rounded-full bg-blue-600"></span>
+                        <span data-en="Authorized Building Materials & Plumbing Store" data-bn="বিশ্বস্ত নির্মাণ সামগ্রী ও প্লাম্বিং প্রতিষ্ঠান">Authorized Building Materials & Plumbing Store</span>
+                    </div>
+                    <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-950 tracking-tight leading-[1.12] mb-5" data-en="Everything You Need to Build, Under One Roof." data-bn="বাড়ি ও নির্মাণের সমস্ত আসল সামগ্রী, এক ছাদের নিচে।">
+                        Everything You Need to Build, Under One Roof.
+                    </h1>
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-8" data-en="Browse genuine Cements, TMT Bars, UPVC/CPVC/SWR Pipes & Fittings, Water Pumps, Tanks, Sanitaryware, and Hardware at transparent market rates in Khejuri." data-bn="খেজুরীতে ন্যায্য বাজারদরে আসল সিমেন্ট, টিএমটি বার, UPVC/CPVC/SWR পাইপ ও ফিটিংস, ওয়াটার পাম্প, ট্যাংক, স্যানিটারি ও হার্ডওয়্যার সামগ্রীর সম্পূর্ণ ডিজিটাল ক্যাটালগ দেখুন।">
+                        Browse genuine Cements, TMT Bars, UPVC/CPVC/SWR Pipes & Fittings, Water Pumps, Tanks, Sanitaryware, and Hardware at transparent market rates in Khejuri.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-3.5">
+                        <a href="#catalogue" class="bg-slate-950 hover:bg-blue-700 text-white font-bold px-6 py-3.5 rounded-xl transition shadow-md flex items-center gap-2 text-sm">
+                            <span data-en="Explore 34 Categories" data-bn="৩৪টি ক্যাটাগরি দেখুন">Explore 34 Categories</span>
+                            <i class="fas fa-arrow-down text-xs"></i>
+                        </a>
+                        <a href="https://wa.me/918670197271" target="_blank" class="bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-800 font-bold px-6 py-3.5 rounded-xl transition flex items-center gap-2 text-sm">
+                            <i class="fab fa-whatsapp text-emerald-600 text-base"></i>
+                            <span data-en="Ask Rate on WhatsApp" data-bn="হোয়াটসঅ্যাপে দাম জানুন">Ask Rate on WhatsApp</span>
+                        </a>
+                    </div>
+
+                    <!-- Clean Trust Metrics -->
+                    <div class="grid grid-cols-3 gap-4 mt-10 pt-8 border-t border-slate-100">
+                        <div>
+                            <span class="text-2xl font-extrabold text-slate-950 block">34+</span>
+                            <span class="text-xs text-slate-500 font-medium" data-en="Categories" data-bn="ক্যাটাগরি">Categories</span>
+                        </div>
+                        <div>
+                            <span class="text-2xl font-extrabold text-slate-950 block">100%</span>
+                            <span class="text-xs text-slate-500 font-medium" data-en="Genuine Brands" data-bn="আসল ব্র্যান্ড">Genuine Brands</span>
+                        </div>
+                        <div>
+                            <span class="text-2xl font-extrabold text-slate-950 block">7 Days</span>
+                            <span class="text-xs text-slate-500 font-medium" data-en="8 AM – 9 PM" data-bn="সকাল ৮ – রাত ৯">8 AM – 9 PM</span>
+                        </div>
+                    </div>
                 </div>
-                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.15] mb-5" data-en="Trusted Building Materials & Hardware at Das Enterprise" data-bn="Das Enterprise-এ বিশ্বস্ত নির্মাণ সামগ্রী ও হার্ডওয়্যার">
-                    Trusted Building Materials & Hardware at Das Enterprise
-                </h1>
-                <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl" data-en="Explore our complete range of Cements, Cement Pipes, TMT Bars, Asbestos, PVC, UPVC, Suction & HDPE Pipes & Fittings, Water Pumps, Water Tanks, Sanitaryware, Taps, Pillars, and Ventilators." data-bn="আমাদের দোকানে উপলব্ধ সিমেন্ট, সিমেন্ট পাইপ, টিএমটি বার, অ্যাসবেস্টস, পিভিসি, ইউপিভিসি, সাকশন ও এইচডিপিই পাইপ ও ফিটিংস, ওয়াটার পাম্প, ওয়াটার ট্যাংক, স্যানিটারি সামগ্রী, ট্যাপ, পিলার ও ভেন্টিলেটরের তালিকা দেখুন।">
-                    Explore our complete range of Cements, Cement Pipes, TMT Bars, Asbestos, PVC, UPVC, Suction & HDPE Pipes & Fittings, Water Pumps, Water Tanks, Sanitaryware, Taps, Pillars, and Ventilators.
-                </p>
-                <div class="flex flex-wrap items-center gap-4">
-                    <a href="#catalogue" class="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-6 py-3.5 rounded-xl transition shadow-lg shadow-blue-600/25 flex items-center gap-2">
-                        <span data-en="Browse Catalogue" data-bn="ক্যাটালগ দেখুন">Browse Catalogue</span>
-                        <i class="fas fa-arrow-down text-sm"></i>
-                    </a>
-                    <a href="#contact" class="bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold px-6 py-3.5 rounded-xl transition flex items-center gap-2">
-                        <i class="fas fa-store text-amber-400"></i>
-                        <span data-en="Store Location" data-bn="দোকানের ঠিকানা">Store Location</span>
-                    </a>
+
+                <!-- Right Real Product Bento Showcase -->
+                <div class="lg:col-span-6">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div onclick="openModal('cements')" class="cursor-pointer bg-slate-50 border border-slate-200/80 rounded-2xl p-4 hover:border-blue-400 transition group">
+                            <div class="h-32 sm:h-36 flex items-center justify-center mb-3">
+                                <img src="a.jpg" alt="Cements" class="w-full h-full object-contain group-hover:scale-105 transition">
+                            </div>
+                            <span class="text-xs font-extrabold text-slate-900 block" data-en="Cements" data-bn="সিমেন্ট">Cements</span>
+                            <span class="text-[11px] text-slate-500">Ambuja, UltraTech, ACC</span>
+                        </div>
+                        <div onclick="openModal('tmt')" class="cursor-pointer bg-slate-50 border border-slate-200/80 rounded-2xl p-4 hover:border-blue-400 transition group">
+                            <div class="h-32 sm:h-36 flex items-center justify-center mb-3">
+                                <img src="tata.jpg" alt="TMT Bars" class="w-full h-full object-contain group-hover:scale-105 transition">
+                            </div>
+                            <span class="text-xs font-extrabold text-slate-900 block" data-en="TMT Bars" data-bn="টিএমটি বার">TMT Bars</span>
+                            <span class="text-[11px] text-slate-500">Tata, Adhunik, JSW One</span>
+                        </div>
+                        <div onclick="openModal('water_tanks')" class="cursor-pointer bg-slate-50 border border-slate-200/80 rounded-2xl p-4 hover:border-blue-400 transition group">
+                            <div class="h-32 sm:h-36 flex items-center justify-center mb-3">
+                                <img src="tank.jpg" alt="Water Tanks" class="w-full h-full object-contain group-hover:scale-105 transition">
+                            </div>
+                            <span class="text-xs font-extrabold text-slate-900 block" data-en="Water Tanks" data-bn="ওয়াটার ট্যাংক">Water Tanks</span>
+                            <span class="text-[11px] text-slate-500">Supreme, Skipper, P4</span>
+                        </div>
+                        <div onclick="openModal('commode')" class="cursor-pointer bg-slate-50 border border-slate-200/80 rounded-2xl p-4 hover:border-blue-400 transition group">
+                            <div class="h-32 sm:h-36 flex items-center justify-center mb-3">
+                                <img src="jaq.jpg" alt="Sanitaryware" class="w-full h-full object-contain group-hover:scale-105 transition">
+                            </div>
+                            <span class="text-xs font-extrabold text-slate-900 block" data-en="Sanitaryware" data-bn="স্যানিটারি সামগ্রী">Sanitaryware</span>
+                            <span class="text-[11px] text-slate-500">Jaquar, Hindware, Altra</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Notice Banner (In-Store Purchase Only) -->
-    <div class="bg-amber-50 border-b border-amber-200/80">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-center gap-2.5 text-center text-xs sm:text-sm text-amber-900 font-medium">
-            <i class="fas fa-circle-info text-amber-600 shrink-0"></i>
-            <span data-en="Note: Online ordering is unavailable. This catalogue is strictly for checking available products, brands, and sizes. Please visit our store or call us." data-bn="বিঃদ্রঃ: অনলাইনে অর্ডার নেওয়া হয় না। এখানে শুধুমাত্র দোকানের উপলব্ধ পণ্য, ব্র্যান্ড ও সাইজ দেখা যাবে। কেনাকাটার জন্য দোকানে আসুন বা ফোনে যোগাযোগ করুন।">
-                Note: Online ordering is unavailable. This catalogue is strictly for checking available products, brands, and sizes. Please visit our store or call us.
-            </span>
+    <!-- Brands Strip -->
+    <div class="bg-slate-900 text-slate-300 py-3.5 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-center gap-x-7 gap-y-2 text-[11px] font-bold tracking-widest uppercase">
+            <span>AMBUJA</span><span class="text-slate-600">•</span>
+            <span>ULTRATECH</span><span class="text-slate-600">•</span>
+            <span>ACC</span><span class="text-slate-600">•</span>
+            <span>TATA</span><span class="text-slate-600">•</span>
+            <span>JSW ONE</span><span class="text-slate-600">•</span>
+            <span>SUPREME</span><span class="text-slate-600">•</span>
+            <span>SKIPPER</span><span class="text-slate-600">•</span>
+            <span>HINDWARE</span><span class="text-slate-600">•</span>
+            <span>ESSCO JAQUAR</span><span class="text-slate-600">•</span>
+            <span>KONARK</span>
         </div>
     </div>
 
     <!-- Product Catalogue Section -->
-    <section id="catalogue" class="py-16 lg:py-24">
+    <section id="catalogue" class="py-16 lg:py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8 gap-4">
                 <div>
-                    <span class="text-blue-700 font-bold text-xs uppercase tracking-wider" data-en="Product Catalogue" data-bn="পণ্য ক্যাটালগ">Product Catalogue</span>
-                    <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-1" data-en="Explore Our Product Categories" data-bn="আমাদের পণ্যের ক্যাটাগরিসমূহ">Explore Our Product Categories</h2>
-                    <p class="text-sm sm:text-base text-slate-500 mt-1.5" data-en="Click on any category card below to open a window with available brands, companies, and sizes." data-bn="ব্র্যান্ড, কোম্পানি ও সাইজ দেখার জন্য নিচের যেকোনো ক্যাটাগরি কার্ডে ক্লিক করুন।">
-                        Click on any category card below to open a window with available brands, companies, and sizes.
+                    <span class="text-blue-700 font-bold text-xs uppercase tracking-wider" data-en="Digital Catalogue" data-bn="ডিজিটাল ক্যাটালগ">Digital Catalogue</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-950 mt-1" data-en="Browse by Category" data-bn="ক্যাটাগরি অনুযায়ী পণ্য দেখুন">Browse by Category</h2>
+                    <p class="text-sm text-slate-500 mt-1" data-en="Click any product category to view available brands, sizes, and enquire on WhatsApp." data-bn="ব্র্যান্ড, সাইজ দেখতে এবং হোয়াটসঅ্যাপে জিজ্ঞাসা করতে যেকোনো কার্ডে ক্লিক করুন।">
+                        Click any product category to view available brands, sizes, and enquire on WhatsApp.
                     </p>
                 </div>
 
-                <!-- Quick Search for Categories -->
-                <div class="relative w-full md:w-72">
+                <div class="relative w-full lg:w-80">
                     <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
-                    <input type="text" id="catSearch" onkeyup="filterCategories()" placeholder="Search category..." class="w-full pl-9 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-blue-600 shadow-sm">
+                    <input type="text" id="catSearch" onkeyup="filterCategories()" placeholder="Search category..." class="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-blue-600 shadow-sm">
                 </div>
             </div>
 
-            <!-- Category Cards Grid -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5" id="categoryGrid">
+            <!-- Filter Tabs -->
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-7" id="filterTabs">
+                <button onclick="setGroupFilter('all', this)" class="filter-tab active shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-slate-950 text-white shadow-sm transition" data-en="All Products (34)" data-bn="সব পণ্য (৩৪)">All Products (34)</button>
+                <button onclick="setGroupFilter('construction', this)" class="filter-tab shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-600 hover:border-slate-400 transition" data-en="Construction & Cement" data-bn="নির্মাণ ও সিমেন্ট">Construction & Cement</button>
+                <button onclick="setGroupFilter('pipes', this)" class="filter-tab shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-600 hover:border-slate-400 transition" data-en="Pipes, Fittings & Pumps" data-bn="পাইপ, ফিটিংস ও পাম্প">Pipes, Fittings & Pumps</button>
+                <button onclick="setGroupFilter('sanitary', this)" class="filter-tab shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-600 hover:border-slate-400 transition" data-en="Sanitary, Taps & Bath" data-bn="স্যানিটারি ও বাথরুম">Sanitary, Taps & Bath</button>
+                <button onclick="setGroupFilter('hardware', this)" class="filter-tab shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-600 hover:border-slate-400 transition" data-en="Hardware & Tools" data-bn="হার্ডওয়্যার ও টুলস">Hardware & Tools</button>
+            </div>
 
-                <!-- 1. Cements -->
-                <div onclick="openModal('cements')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+            <!-- Real-Photo Product Category Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5" id="categoryGrid">
+                <div onclick="openModal('cements')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                     <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-cubes-stacked"></i>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="a.jpg" alt="Cements" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Cements</span>
                             </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="9 Variants" data-bn="৯টি ধরন">9 Variants</span>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="9 Variants" data-bn="৯টি ধরন">9 Variants</span>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Cements" data-bn="সিমেন্ট (Cements)">Cements</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Ambuja Plain, Plus, Compocem, Kawach, Rashmi Vrmitech, UltraTech Premium, ACC, ACC F2R & ACC Gold." data-bn="অম্বুজা প্লেন, প্লাস, কম্পোসেম, কবচ, রশ্মি ভার্মিটেক, আল্ট্রাটেক প্রিমিয়াম, এসিসি, এফ২আর ও গোল্ড।">
-                            Ambuja Plain, Plus, Compocem, Kawach, Rashmi Vrmitech, UltraTech Premium, ACC, ACC F2R & ACC Gold.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Brands" data-bn="ব্র্যান্ড দেখুন">View Brands</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 2. White Cement -->
-                <div onclick="openModal('white_cement')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-fill-drip"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="Birla White" data-bn="বিড়লা হোয়াইট">Birla White</span>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Cements" data-bn="সিমেন্ট (Cements)">Cements</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Ambuja, UltraTech, ACC & Rashmi</p>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="White Cement" data-bn="হোয়াইট সিমেন্ট">White Cement</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Birla White Cement available in 1kg and 5kg packs." data-bn="বিড়লা হোয়াইট (Birla White) সিমেন্ট 1kg এবং 5kg প্যাকে উপলব্ধ।">
-                            Birla White Cement available in 1kg and 5kg packs.
-                        </p>
                     </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Pack Sizes" data-bn="প্যাক সাইজ দেখুন">View Pack Sizes</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 3. Cement Chemical -->
-                <div onclick="openModal('cement_chemical')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-cyan-50 text-cyan-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-flask"></i>
-                            </div>
-                            <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Cement Chemical" data-bn="সিমেন্ট কেমিক্যাল">Cement Chemical</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Waterproofing and concrete admixture cement chemical available in store." data-bn="ওয়াটারপ্রুফিং ও ঢালাইয়ের কাজের সিমেন্ট কেমিক্যাল উপলব্ধ।">
-                            Waterproofing and concrete admixture cement chemical available in store.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
                         <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
                     </div>
                 </div>
 
-                <!-- 4. TMT Bars -->
-                <div onclick="openModal('tmt')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div onclick="openModal('white_cement')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                     <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-bars-staggered"></i>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="bia.jpg" alt="White Cement" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>White Cement</span>
                             </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="3 Companies" data-bn="৩টি কোম্পানি">3 Companies</span>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="Birla White" data-bn="বিড়লা হোয়াইট">Birla White</span>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="TMT Bars" data-bn="টিএমটি বার (রড)">TMT Bars</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Tata, Adhunik, and JSW One TMT Bars in 6mm, 8mm, 10mm, 12mm, and 16mm." data-bn="টাটা, আধুনিক ও জেএসডব্লিউ ওয়ান কোম্পানির 6mm থেকে 16mm রড।">
-                            Tata, Adhunik, and JSW One TMT Bars in 6mm, 8mm, 10mm, 12mm, and 16mm.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="Select Company & Sizes" data-bn="কোম্পানি ও সাইজ দেখুন">Select Company & Sizes</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 5. Wires -->
-                <div onclick="openModal('wires')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-ring"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="2 Types" data-bn="২টি ধরন">2 Types</span>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="White Cement" data-bn="হোয়াইট সিমেন্ট">White Cement</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Birla White 1kg & 5kg packs</p>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Wires (GI & Binding)" data-bn="তার (GI ও বাইন্ডিং তার)">Wires (GI & Binding)</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="GI Wire and Binding Wire available for construction and fencing." data-bn="নির্মাণ ও বাঁধাইয়ের কাজের জন্য জিআই (GI) এবং বাইন্ডিং তার।">
-                            GI Wire and Binding Wire available for construction and fencing.
-                        </p>
                     </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Wires" data-bn="তার দেখুন">View Wires</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 6. Asbestos -->
-                <div onclick="openModal('asbestos')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-sky-50 text-sky-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-layer-group"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="Konark • 7 Sizes" data-bn="কোনার্ক • ৭টি সাইজ">Konark • 7 Sizes</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Asbestos" data-bn="অ্যাসবেস্টস">Asbestos</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Konark roofing sheets in 3', 4', 5', 5'9&quot;, 8', 9', and 10' sizes." data-bn="কোনার্ক কোম্পানির 3', 4', 5', 5'9&quot;, 8', 9' ও 10' সাইজের শিট।">
-                            Konark roofing sheets in 3', 4', 5', 5'9", 8', 9', and 10' sizes.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Sheet Sizes" data-bn="শিটের সাইজ দেখুন">View Sheet Sizes</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 7. Cement Pipes -->
-                <div onclick="openModal('cement_pipes')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-zinc-100 text-zinc-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-database"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="Multiple Sizes" data-bn="একাধিক সাইজ">Multiple Sizes</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Cement Pipes" data-bn="সিমেন্ট পাইপ">Cement Pipes</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="RCC / Cement pipes available in multiple sizes for drainage and culverts." data-bn="ড্রেনেজ ও কালভার্টের কাজের জন্য একাধিক সাইজের সিমেন্ট পাইপ উপলব্ধ।">
-                            RCC / Cement pipes available in multiple sizes for drainage and culverts.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Pipe" data-bn="পাইপ দেখুন">View Pipe</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 8. PVC Pipes -->
-                <div onclick="openModal('pvc_pipes')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-teal-50 text-teal-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-grip-lines"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="UPVC & SWR" data-bn="UPVC ও SWR">UPVC & SWR</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="PVC Pipes" data-bn="পিভিসি পাইপ">PVC Pipes</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Supreme, Skipper & Quality UPVC (½&quot;–1½&quot;) and SWR (40mm–110mm) pipes." data-bn="সুপ্রিম, স্কিপার ও কোয়ালিটি কোম্পানির UPVC এবং SWR পাইপ।">
-                            Supreme, Skipper & Quality UPVC (½"–1½") and SWR (40mm–110mm) pipes.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="Select Company & Sizes" data-bn="কোম্পানি ও সাইজ দেখুন">Select Company & Sizes</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 9. UPVC Fittings -->
-                <div onclick="openModal('upvc_fittings')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-wrench"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="20 Items" data-bn="২০টি আইটেম">20 Items</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="UPVC Fittings" data-bn="ইউপিভিসি ফিটিংস (UPVC Fittings)">UPVC Fittings</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Supreme, Skipper & Baishali — Elbow, Tee, Socket, Bush, MTA, FTA, Reducer, End Cap, Passover & more (½&quot;–2&quot;)." data-bn="সুপ্রিম, স্কিপার ও বৈশালী — এলবো, টি, সকেট, বুশ, এমটিএ, এফটিএ, রিডিউসার, এন্ড ক্যাপ, পাসওভার ইত্যাদি (½&quot;–2&quot;)।">
-                            Supreme, Skipper & Baishali — Elbow, Tee, Socket, Bush, MTA, FTA, Reducer, End Cap, Passover & more (½"–2").
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="Select Company & Sizes" data-bn="কোম্পানি ও সাইজ দেখুন">Select Company & Sizes</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 10. CPVC Fittings -->
-                <div onclick="openModal('cpvc_fittings')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-screwdriver-wrench"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="20 Items" data-bn="২০টি আইটেম">20 Items</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="CPVC Fittings" data-bn="সিপিভিসি ফিটিংস (CPVC Fittings)">CPVC Fittings</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Supreme, Skipper & Baishali — Elbow, Tee, Socket, Bush, MTA, FTA, Reducer, End Cap, Passover & more (½&quot;–2&quot;)." data-bn="সুপ্রিম, স্কিপার ও বৈশালী — এলবো, টি, সকেট, বুশ, এমটিএ, এফটিএ, রিডিউসার, এন্ড ক্যাপ, পাসওভার ইত্যাদি (½&quot;–2&quot;)।">
-                            Supreme, Skipper & Baishali — Elbow, Tee, Socket, Bush, MTA, FTA, Reducer, End Cap, Passover & more (½"–2").
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="Select Company & Sizes" data-bn="কোম্পানি ও সাইজ দেখুন">Select Company & Sizes</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 11. SWR Accessories / Fittings -->
-                <div onclick="openModal('swr_fittings')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-gears"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="10 Items" data-bn="১০টি আইটেম">10 Items</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="SWR Fittings" data-bn="এসডব্লিউআর ফিটিংস (SWR Fittings)">SWR Fittings</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Elbow, Tee, Y, Door Band, Cross T, Reducer, Passover, End Cap (2 types) & Clamp (40mm–110mm)." data-bn="এলবো, টি, ওয়াই, ডোর ব্যান্ড, ক্রস টি, রিডিউসার, পাসওভার, এন্ড ক্যাপ ও ক্ল্যাম্প (40mm–110mm)।">
-                            Elbow, Tee, Y, Door Band, Cross T, Reducer, Passover, End Cap (2 types) & Clamp (40mm–110mm).
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Fittings" data-bn="ফিটিংস দেখুন">View Fittings</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 12. PVC Accessories (Teflon Tape) -->
-                <div onclick="openModal('pvc_asc')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-teal-50 text-teal-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-tape"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="Teflon Tape" data-bn="টেফলন টেপ">Teflon Tape</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="PVC Accessories" data-bn="পিভিসি অ্যাক্সেসরিজ (Teflon Tape)">PVC Accessories</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Teflon Tape available in Branded and Local variants." data-bn="ব্র্যান্ডেড এবং লোকাল টেফলন টেপ (Teflon Tape) উপলব্ধ।">
-                            Teflon Tape available in Branded and Local variants.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Variants" data-bn="ধরন দেখুন">View Variants</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 13. Solvent -->
-                <div onclick="openModal('solvent')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-rose-50 text-rose-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-bottle-droplet"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="5 Sizes" data-bn="৫টি সাইজ">5 Sizes</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Solvent" data-bn="সলভেন্ট (Solvent)">Solvent</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="UPVC & CPVC pipe adhesive solvent in 10, 20, 50, 100, and 200 ml packs." data-bn="UPVC ও CPVC পাইপ জোড়ার সলভেন্ট 10, 20, 50, 100 এবং 200 ml সাইজে উপলব্ধ।">
-                            UPVC & CPVC pipe adhesive solvent in 10, 20, 50, 100, and 200 ml packs.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Sizes" data-bn="সাইজ দেখুন">View Sizes</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 14. Suction Pipe -->
-                <div onclick="openModal('suction_pipe')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-sky-50 text-sky-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-wind"></i>
-                            </div>
-                            <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Suction Pipe" data-bn="সাকশন পাইপ (Suction Pipe)">Suction Pipe</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Heavy-duty suction pipes available for water pumping and agricultural use." data-bn="জল তোলা ও সেচের কাজের জন্য মজবুত সাকশন পাইপ উপলব্ধ।">
-                            Heavy-duty suction pipes available for water pumping and agricultural use.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
                         <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
                     </div>
                 </div>
 
-                <!-- 15. Waste Pipe -->
-                <div onclick="openModal('waste_pipe')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div onclick="openModal('cement_chemical')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                     <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-wave-square"></i>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="conchem.jpg" alt="Cement Chemical" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Cement Chemical</span>
                             </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="2 Companies" data-bn="২টি কোম্পানি">2 Companies</span>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Waste Pipe" data-bn="ওয়েস্ট পাইপ (Waste Pipe)">Waste Pipe</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Flexible basin & sink waste pipes from Supreme and Local brands." data-bn="সুপ্রিম এবং লোকাল কোম্পানির ওয়েস্ট পাইপ উপলব্ধ।">
-                            Flexible basin & sink waste pipes from Supreme and Local brands.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Brands" data-bn="ব্র্যান্ড দেখুন">View Brands</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 16. Connecting Pipe -->
-                <div onclick="openModal('connecting_pipe')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-link"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="Supreme, Skipper & Local" data-bn="সুপ্রিম, স্কিপার ও লোকাল">Supreme, Skipper & Local</span>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Cement Chemical" data-bn="সিমেন্ট কেমিক্যাল">Cement Chemical</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Waterproofing & concrete admixture</p>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Connecting Pipe" data-bn="কানেক্টিং পাইপ (Connecting Pipe)">Connecting Pipe</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Supreme, Skipper, and Local plumbing connecting pipes." data-bn="সুপ্রিম, স্কিপার এবং লোকাল কানেক্টিং পাইপ উপলব্ধ।">
-                            Supreme, Skipper, and Local plumbing connecting pipes.
-                        </p>
                     </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Brands" data-bn="ব্র্যান্ড দেখুন">View Brands</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 17. Sifon -->
-                <div onclick="openModal('sifon')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-violet-50 text-violet-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-sink"></i>
-                            </div>
-                            <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Sifon" data-bn="সাইফন (Sifon)">Sifon</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Sanitary and plumbing sifon traps available in store." data-bn="স্যানিটারি ও প্লাম্বিংয়ের জন্য সাইফন (Sifon) দোকানে উপলব্ধ।">
-                            Sanitary and plumbing sifon traps available in store.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
                         <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
                     </div>
                 </div>
 
-                <!-- 18. HDPE Pipe & Fittings -->
-                <div onclick="openModal('hdpe')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div onclick="openModal('tmt')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                     <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-circle-notch"></i>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="tata.jpg" alt="TMT Bars" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>TMT Bars</span>
                             </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full">HDPE & Fittings</span>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="3 Companies" data-bn="৩টি কোম্পানি">3 Companies</span>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="HDPE Pipe & Fittings" data-bn="HDPE পাইপ ও ফিটিংস">HDPE Pipe & Fittings</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="HDPE Pipe, Elbow, Tee, Metal Elbow, Metal Tee & Ground Elbow." data-bn="HDPE পাইপ, এলবো, টি, মেটাল এলবো, মেটাল টি এবং গ্রাউন্ড এলবো।">
-                            HDPE Pipe, Elbow, Tee, Metal Elbow, Metal Tee & Ground Elbow.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Pipe & Fittings" data-bn="পাইপ ও ফিটিংস দেখুন">View Pipe & Fittings</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 19. Water Pump -->
-                <div onclick="openModal('water_pump')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-sky-50 text-sky-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-gauge-high"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="4 Powers" data-bn="৪টি পাওয়ার">4 Powers</span>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="TMT Bars" data-bn="টিএমটি বার (রড)">TMT Bars</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Tata, Adhunik & JSW One (6–16mm)</p>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Water Pump" data-bn="ওয়াটার পাম্প (Water Pump)">Water Pump</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Water pumps available in 500W, 750W, 1000W, and 2000W." data-bn="500, 750, 1000 এবং 2000 ওয়াট (Watt) পাওয়ারের ওয়াটার পাম্প।">
-                            Water pumps available in 500W, 750W, 1000W, and 2000W.
-                        </p>
                     </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Watt Options" data-bn="ওয়াট তালিকা দেখুন">View Watt Options</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 20. Water Tanks -->
-                <div onclick="openModal('water_tanks')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-cyan-50 text-cyan-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-water"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="4 Companies" data-bn="৪টি কোম্পানি">4 Companies</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Water Tanks" data-bn="ওয়াটার ট্যাংক">Water Tanks</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Supreme, Skipper, P4 & Baishali tanks in 200, 300, 500, 750, and 1000 Ltr." data-bn="সুপ্রিম, স্কিপার, P4 ও বৈশালী কোম্পানির ২০০ থেকে ১০০০ লিটার ট্যাংক।">
-                            Supreme, Skipper, P4 & Baishali tanks in 200, 300, 500, 750, and 1000 Ltr.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="Select Company & Litres" data-bn="কোম্পানি ও লিটার দেখুন">Select Company & Litres</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 21. Taps -->
-                <div onclick="openModal('taps')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-faucet"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="5 Companies" data-bn="৫টি কোম্পানি">5 Companies</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Taps" data-bn="জলের ট্যাপ (Taps)">Taps</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Supreme, Skipper, Polo, Vinayak, and Sanituf water taps." data-bn="সুপ্রিম, স্কিপার, পোলো, বিনায়ক এবং স্যানিটাফ কোম্পানির ট্যাপ।">
-                            Supreme, Skipper, Polo, Vinayak, and Sanituf water taps.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Tap Companies" data-bn="কোম্পানিগুলো দেখুন">View Tap Companies</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 22. Commode & Accessories -->
-                <div onclick="openModal('commode')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-purple-50 text-purple-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-toilet"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="4 Brands + Jet Spray" data-bn="৪টি ব্র্যান্ড + জেট স্প্রে">4 Brands + Jet Spray</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Commode & Accessories" data-bn="কমোড ও অ্যাক্সেসরিজ">Commode & Accessories</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Essco by Jaquar, Altra, Hindware, Local commodes & Jet Spray." data-bn="Essco by Jaquar, Altra, Hindware, লোকাল কমোড এবং জেট স্প্রে।">
-                            Essco by Jaquar, Altra, Hindware, Local commodes & Jet Spray.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Brands" data-bn="ব্র্যান্ডগুলো দেখুন">View Brands</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 23. Pan -->
-                <div onclick="openModal('pan')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-violet-50 text-violet-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-restroom"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="5 Brands" data-bn="৫টি ব্র্যান্ড">5 Brands</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Sanitary Pan" data-bn="প্যান (Sanitary Pan)">Sanitary Pan</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Essco by Jaquar, Altra, Hindware, Krizel, and Local sanitary pans." data-bn="Essco by Jaquar, Altra, Hindware, Krizel এবং লোকাল প্যান উপলব্ধ।">
-                            Essco by Jaquar, Altra, Hindware, Krizel, and Local sanitary pans.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Brands" data-bn="ব্র্যান্ডগুলো দেখুন">View Brands</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 24. Basin & Sink + Accessories -->
-                <div onclick="openModal('basin_sink')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-cyan-50 text-cyan-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-sink"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="Basin, Sink & Asc" data-bn="বেসিন, সিংক ও অ্যাক্সেসরিজ">Basin, Sink & Asc</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Basin & Sink" data-bn="বেসিন ও সিংক (Basin & Sink)">Basin & Sink</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Basin (Krizel, Altra), Basin Accessories (various companies) & Kitchen Sink (P4)." data-bn="বেসিন (Krizel, Altra), বেসিন অ্যাক্সেসরিজ এবং সিংক (P4) দোকানে উপলব্ধ।">
-                            Basin (Krizel, Altra), Basin Accessories (various companies) & Kitchen Sink (P4).
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Brands" data-bn="ব্র্যান্ড দেখুন">View Brands</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 25. Bathroom Tray -->
-                <div onclick="openModal('bathroom_tray')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-purple-50 text-purple-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-bath"></i>
-                            </div>
-                            <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Bathroom Tray" data-bn="বাথরুম ট্রে (Bathroom Tray)">Bathroom Tray</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Durable bathroom corner & wall trays available in store." data-bn="মজবুত বাথরুম ট্রে ও শেলফ দোকানে উপলব্ধ।">
-                            Durable bathroom corner & wall trays available in store.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
                         <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
                     </div>
                 </div>
 
-                <!-- 26. Pigments -->
-                <div onclick="openModal('pigments')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div onclick="openModal('wires')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                     <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-red-50 text-red-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-palette"></i>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="bw.jpg" alt="Wires (GI & Binding)" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Wires (GI & Binding)</span>
                             </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="2 Colors" data-bn="২টি রঙ">2 Colors</span>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="2 Types" data-bn="২টি ধরন">2 Types</span>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Pigments" data-bn="পিগমেন্ট (রঙ)">Pigments</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Tata Red and Tata Black oxide floor pigments available." data-bn="টাটা লাল (Tata Red) এবং টাটা কালো (Tata Black) পিগমেন্ট।">
-                            Tata Red and Tata Black oxide floor pigments available.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Colors" data-bn="রঙ দেখুন">View Colors</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 27. Cutters -->
-                <div onclick="openModal('cutters')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-orange-50 text-orange-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-compact-disc"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="3 Types" data-bn="৩টি ধরন">3 Types</span>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Wires (GI & Binding)" data-bn="তার (GI ও বাইন্ডিং)">Wires (GI & Binding)</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">GI Wire & Binding Wire</p>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Cutters" data-bn="কাটার ব্লেড (Cutters)">Cutters</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Iron Cutter (Diamond), Wood Cutter, and Wall Cutter blades." data-bn="আয়রন কাটার (ডায়মন্ড), উড কাটার এবং ওয়াল কাটার।">
-                            Iron Cutter (Diamond), Wood Cutter, and Wall Cutter blades.
-                        </p>
                     </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Cutters" data-bn="কাটার দেখুন">View Cutters</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 28. Dhalai Polythene -->
-                <div onclick="openModal('dhalai_polythene')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-scroll"></i>
-                            </div>
-                            <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Dhalai Polythene" data-bn="ঢালাই পলিথিন">Dhalai Polythene</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Heavy-duty polythene sheets for roof casting and dhalai work." data-bn="ছাদ ঢালাইয়ের কাজের জন্য মজবুত ঢালাই পলিথিন উপলব্ধ।">
-                            Heavy-duty polythene sheets for roof casting and dhalai work.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
                         <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
                     </div>
                 </div>
 
-                <!-- 29. Dhalai Kadhai -->
-                <div onclick="openModal('dhalai_kadhai')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div onclick="openModal('asbestos')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                     <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-stone-100 text-stone-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-bowl-food"></i>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="asbestos.jpg" alt="Asbestos Sheets" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Asbestos Sheets</span>
                             </div>
-                            <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="Konark • 7 Sizes" data-bn="কোনার্ক • ৭টি সাইজ">Konark • 7 Sizes</span>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Dhalai Kadhai" data-bn="ঢালাই কড়াই (Dhalai Kadhai)">Dhalai Kadhai</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Strong construction mortar pan / dhalai kadhai available." data-bn="নির্মাণ ও ঢালাইয়ের কাজের জন্য মজবুত কড়াই উপলব্ধ।">
-                            Strong construction mortar pan / dhalai kadhai available.
-                        </p>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Asbestos Sheets" data-bn="অ্যাসবেস্টস শিট">Asbestos Sheets</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Konark roofing sheets (3' to 10')</p>
+                        </div>
                     </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
                         <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
                     </div>
                 </div>
 
-                <!-- 30. Pillar -->
-                <div onclick="openModal('pillar')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div onclick="openModal('cement_pipes')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                     <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-stone-100 text-stone-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-monument"></i>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="cementpipe.jpg" alt="Cement Pipes" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Cement Pipes</span>
                             </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="5 Sizes" data-bn="৫টি সাইজ">5 Sizes</span>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="Multiple Sizes" data-bn="একাধিক সাইজ">Multiple Sizes</span>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Pillar" data-bn="পিলার (Pillar)">Pillar</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Ready-made concrete pillars in 6', 7', 8', 10', and 12' heights." data-bn="রেডিমেড পিলার 6', 7', 8', 10' এবং 12' সাইজে উপলব্ধ।">
-                            Ready-made concrete pillars in 6', 7', 8', 10', and 12' heights.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Pillar Sizes" data-bn="পিলারের সাইজ দেখুন">View Pillar Sizes</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 31. Land Demarcation Pillar -->
-                <div onclick="openModal('land_pillar')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-orange-50 text-orange-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-map-pin"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="4 Sizes" data-bn="৪টি সাইজ">4 Sizes</span>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Cement Pipes" data-bn="সিমেন্ট পাইপ">Cement Pipes</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">RCC pipes for drainage & culverts</p>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Land Boundary Pillar" data-bn="জমির সীমানা পিলার">Land Boundary Pillar</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Land determine pillars in 1', 1½', 2', and 3' sizes." data-bn="জমির সীমানা নির্ধারণের পিলার 1', 1½', 2' ও 3' সাইজে উপলব্ধ।">
-                            Land determine pillars in 1', 1½', 2', and 3' sizes.
-                        </p>
                     </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Sizes" data-bn="সাইজ দেখুন">View Sizes</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 32. Cement Ventilator -->
-                <div onclick="openModal('ventilator')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-border-all"></i>
-                            </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="5 Sizes" data-bn="৫টি সাইজ">5 Sizes</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Cement Ventilator" data-bn="সিমেন্ট ভেন্টিলেটর">Cement Ventilator</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Available in 6×6, 6×9, 9×9, 1'×1', and 2'×2' sizes." data-bn="6×6, 6×9, 9×9, 1'×1' এবং 2'×2' সাইজের সিমেন্ট ভেন্টিলেটর।">
-                            Available in 6×6, 6×9, 9×9, 1'×1', and 2'×2' sizes.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Sizes" data-bn="সাইজ দেখুন">View Sizes</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </div>
-                </div>
-
-                <!-- 33. Rice Drums -->
-                <div onclick="openModal('rice_drums')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-amber-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-600 group-hover:bg-amber-500 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-drum-steelpan"></i>
-                            </div>
-                            <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-amber-700 transition" data-en="Rice Drums" data-bn="রাইস ড্রাম (Rice Drums)">Rice Drums</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Strong storage rice drums available in store." data-bn="চাল রাখার মজবুত রাইস ড্রাম দোকানে উপলব্ধ।">
-                            Strong storage rice drums available in store.
-                        </p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-amber-700">
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
                         <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
                     </div>
                 </div>
 
-                <!-- 34. Garden Pipe -->
-                <div onclick="openModal('garden_pipe')" class="cat-card cursor-pointer bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div onclick="openModal('pvc_pipes')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                     <div>
-                        <div class="flex items-start justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-green-50 text-green-700 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center text-xl transition-colors">
-                                <i class="fas fa-seedling"></i>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="upvc.jpg" alt="PVC Pipes" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>PVC Pipes</span>
                             </div>
-                            <span class="bg-slate-100 text-slate-600 text-[11px] font-bold px-2.5 py-1 rounded-full" data-en="2 Companies" data-bn="২টি কোম্পানি">2 Companies</span>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="UPVC & SWR" data-bn="UPVC ও SWR">UPVC & SWR</span>
                         </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 transition" data-en="Garden Pipe" data-bn="গার্ডেন পাইপ (Garden Pipe)">Garden Pipe</h3>
-                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed" data-en="Flexible garden pipes from Supreme and Local brands." data-bn="সুপ্রিম এবং লোকাল কোম্পানির মজবুত গার্ডেন পাইপ।">
-                            Flexible garden pipes from Supreme and Local brands.
-                        </p>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="PVC Pipes" data-bn="পিভিসি পাইপ">PVC Pipes</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Supreme, Skipper & Quality</p>
+                        </div>
                     </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span data-en="View Brands" data-bn="ব্র্যান্ড দেখুন">View Brands</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
                     </div>
                 </div>
 
+                <div onclick="openModal('upvc_fittings')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="elbn.jpg" alt="UPVC Fittings" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>UPVC Fittings</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="20 Items" data-bn="২০টি আইটেম">20 Items</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="UPVC Fittings" data-bn="ইউপিভিসি ফিটিংস">UPVC Fittings</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Supreme, Skipper & Baishali (½"–2")</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('cpvc_fittings')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="tgb.jpg" alt="CPVC Fittings" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>CPVC Fittings</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="20 Items" data-bn="২০টি আইটেম">20 Items</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="CPVC Fittings" data-bn="সিপিভিসি ফিটিংস">CPVC Fittings</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Supreme, Skipper & Baishali (½"–2")</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('swr_fittings')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="sl.jpg" alt="SWR Fittings" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>SWR Fittings</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="10 Items" data-bn="১০টি আইটেম">10 Items</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="SWR Fittings" data-bn="এসডব্লিউআর ফিটিংস">SWR Fittings</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Elbow, Tee, Y, Clamp (40–110mm)</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('pvc_asc')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="ttb.jpg" alt="PVC Accessories" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>PVC Accessories</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="Teflon Tape" data-bn="টেফলন টেপ">Teflon Tape</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="PVC Accessories" data-bn="পিভিসি অ্যাক্সেসরিজ">PVC Accessories</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Branded & Local Teflon Tape</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('solvent')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="ups.jpg" alt="Solvent" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Solvent</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="5 Sizes" data-bn="৫টি সাইজ">5 Sizes</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Solvent" data-bn="সলভেন্ট (Solvent)">Solvent</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">UPVC & CPVC (10ml to 200ml)</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('suction_pipe')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="suction.jpg" alt="Suction Pipe" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Suction Pipe</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Suction Pipe" data-bn="সাকশন পাইপ">Suction Pipe</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Heavy-duty pumping & agri pipes</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('waste_pipe')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="wps.jpg" alt="Waste Pipe" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Waste Pipe</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="2 Companies" data-bn="২টি কোম্পানি">2 Companies</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Waste Pipe" data-bn="ওয়েস্ট পাইপ">Waste Pipe</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Supreme & Local waste pipes</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('connecting_pipe')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="cps.jpg" alt="Connecting Pipe" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Connecting Pipe</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="3 Brands" data-bn="৩টি ব্র্যান্ড">3 Brands</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Connecting Pipe" data-bn="কানেক্টিং পাইপ">Connecting Pipe</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Supreme, Skipper & Local</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('sifon')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="sifon.jpg" alt="Sifon" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Sifon</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Sifon" data-bn="সাইফন (Sifon)">Sifon</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Sanitary & drainage sifon traps</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('hdpe')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="hdpe.jpg" alt="HDPE Pipe & Fittings" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>HDPE Pipe & Fittings</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="Pipe & Fittings" data-bn="পাইপ ও ফিটিংস">Pipe & Fittings</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="HDPE Pipe & Fittings" data-bn="HDPE পাইপ ও ফিটিংস">HDPE Pipe & Fittings</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">HDPE Pipe, Elbow, Tee & Metal</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('water_pump')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="1.jpg" alt="Water Pump" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Water Pump</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="4 Powers" data-bn="৪টি পাওয়ার">4 Powers</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Water Pump" data-bn="ওয়াটার পাম্প">Water Pump</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">500W, 750W, 1000W & 2000W</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('water_tanks')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="tank.jpg" alt="Water Tanks" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Water Tanks</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="4 Companies" data-bn="৪টি কোম্পানি">4 Companies</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Water Tanks" data-bn="ওয়াটার ট্যাংক">Water Tanks</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Supreme, Skipper, P4 & Baishali</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('taps')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="supreme.jpg" alt="Water Taps" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Water Taps</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="5 Companies" data-bn="৫টি কোম্পানি">5 Companies</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Water Taps" data-bn="জলের ট্যাপ (Taps)">Water Taps</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Supreme, Skipper, Polo, Vinayak, Sanituf</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('commode')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="jaq.jpg" alt="Commode & Asc" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Commode & Asc</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="4 Brands + Jet" data-bn="৪টি ব্র্যান্ড + জেট">4 Brands + Jet</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Commode & Asc" data-bn="কমোড ও অ্যাক্সেসরিজ">Commode & Asc</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Jaquar, Altra, Hindware, Local & Jet</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('pan')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="pan.jpg" alt="Sanitary Pan" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Sanitary Pan</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="5 Brands" data-bn="৫টি ব্র্যান্ড">5 Brands</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Sanitary Pan" data-bn="প্যান (Sanitary Pan)">Sanitary Pan</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Jaquar, Altra, Hindware, Krizel, Local</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('basin_sink')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="kz.jpg" alt="Basin & Sink" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Basin & Sink</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="Basin & Sink" data-bn="বেসিন ও সিংক">Basin & Sink</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Basin & Sink" data-bn="বেসিন ও সিংক">Basin & Sink</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Krizel, Altra Basins & P4 Sink</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('bathroom_tray')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="sh.img" alt="Bathroom Tray" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Bathroom Tray</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Bathroom Tray" data-bn="বাথরুম ট্রে">Bathroom Tray</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Durable corner & wall trays</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('pigments')" data-group="hardware" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="tr.jpg" alt="Pigments" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Pigments</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="2 Colors" data-bn="২টি রঙ">2 Colors</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Pigments" data-bn="পিগমেন্ট (রঙ)">Pigments</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Tata Red & Tata Black oxide</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('cutters')" data-group="hardware" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="diamond.jpg" alt="Cutter Blades" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Cutter Blades</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="3 Types" data-bn="৩টি ধরন">3 Types</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Cutter Blades" data-bn="কাটার ব্লেড">Cutter Blades</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Iron (Diamond), Wood & Wall</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('dhalai_polythene')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="dp.jpg" alt="Dhalai Polythene" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Dhalai Polythene</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Dhalai Polythene" data-bn="ঢালাই পলিথিন">Dhalai Polythene</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Heavy-duty roof casting sheets</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('dhalai_kadhai')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="ck.jpg" alt="Dhalai Kadhai" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Dhalai Kadhai</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Dhalai Kadhai" data-bn="ঢালাই কড়াই">Dhalai Kadhai</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Strong construction mortar pan</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('pillar')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="pillar.jpg" alt="Concrete Pillar" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Concrete Pillar</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="5 Sizes" data-bn="৫টি সাইজ">5 Sizes</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Concrete Pillar" data-bn="পিলার (Pillar)">Concrete Pillar</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Ready-made 6' to 12' heights</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('land_pillar')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="land%20pillar.jpg" alt="Land Boundary Pillar" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Land Boundary Pillar</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="4 Sizes" data-bn="৪টি সাইজ">4 Sizes</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Land Boundary Pillar" data-bn="জমির সীমানা পিলার">Land Boundary Pillar</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">1', 1½', 2' & 3' demarcation pillars</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('ventilator')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="ventilator.jpg" alt="Cement Ventilator" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Cement Ventilator</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="5 Sizes" data-bn="৫টি সাইজ">5 Sizes</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Cement Ventilator" data-bn="সিমেন্ট ভেন্টিলেটর">Cement Ventilator</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">6×6 to 2'×2' concrete ventilators</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('rice_drums')" data-group="hardware" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="rice.jpg" alt="Rice Drums" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Rice Drums</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="In Store" data-bn="উপলব্ধ">In Store</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Rice Drums" data-bn="রাইস ড্রাম">Rice Drums</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Strong grain storage drums</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openModal('garden_pipe')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_2px_10px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_30px_rgba(15,23,42,0.10)] hover:border-blue-500/60 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50/80 border-b border-slate-100 p-3 flex items-center justify-center relative overflow-hidden">
+                            <img src="sg.jpg" alt="Garden Pipe" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 text-xs">
+                                <i class="fas fa-box-open text-2xl mb-1"></i>
+                                <span>Garden Pipe</span>
+                            </div>
+                            <span class="absolute top-2.5 right-2.5 bg-white/95 backdrop-blur-sm text-slate-700 border border-slate-200/80 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-sm" data-en="2 Companies" data-bn="২টি কোম্পানি">2 Companies</span>
+                        </div>
+                        <div class="p-4 pb-2">
+                            <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition leading-snug" data-en="Garden Pipe" data-bn="গার্ডেন পাইপ">Garden Pipe</h3>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-1">Supreme & Local garden pipes</p>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 mt-1 border-t border-slate-100/80 flex items-center justify-between text-xs font-bold text-slate-700 group-hover:text-blue-700 transition">
+                        <span data-en="View Details" data-bn="বিস্তারিত দেখুন">View Details</span>
+                        <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- POPUP MODAL WINDOW (Opens on Category Click) -->
+    <!-- POPUP MODAL WINDOW -->
     <div id="productModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-slate-950/70 backdrop-blur-sm" onclick="closeModalOnBackdrop(event)">
         <div class="modal-animate bg-white w-full max-w-4xl max-h-[90vh] rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden" onclick="event.stopPropagation()">
-            
-            <!-- Modal Header -->
-            <div class="px-6 py-4 sm:px-8 sm:py-5 bg-slate-900 text-white flex items-center justify-between shrink-0">
+            <div class="px-6 py-4 sm:px-8 sm:py-5 bg-slate-950 text-white flex items-center justify-between shrink-0">
                 <div class="flex items-center gap-3">
                     <div id="modal-icon" class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center text-lg">
                         <i class="fas fa-cubes-stacked"></i>
@@ -871,61 +965,53 @@
                 </button>
             </div>
 
-            <!-- Modal Body (Scrollable) -->
-            <div id="modal-body" class="p-6 sm:p-8 overflow-y-auto flex-1 bg-slate-50/50">
-                <!-- Dynamic content injected here -->
-            </div>
+            <div id="modal-body" class="p-5 sm:p-8 overflow-y-auto flex-1 bg-slate-50/70"></div>
 
-            <!-- Modal Footer -->
             <div class="px-6 py-3.5 sm:px-8 bg-white border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 shrink-0 text-xs text-slate-500">
                 <span>
                     <i class="fas fa-store text-blue-600 mr-1"></i>
-                    <span data-en="Available at Das Enterprise, Tentultala Bazar, Maldaha, Baratala, Khejuri, 721431" data-bn="Das Enterprise, তেঁতুলতলা বাজার, মালদহ, বরাতলা, খেজুরী, ৭২১৪৩১ দোকানে উপলব্ধ">Available at Das Enterprise, Tentultala Bazar, Maldaha, Baratala, Khejuri, 721431</span>
+                    <span data-en="In-Store Purchase Only • Tentultala Bazar, Khejuri, 721431" data-bn="শুধুমাত্র দোকানে কেনাকাটা • তেঁতুলতলা বাজার, খেজুরী, ৭২১৪৩১">In-Store Purchase Only • Tentultala Bazar, Khejuri, 721431</span>
                 </span>
-                <button onclick="closeModal()" class="bg-slate-900 hover:bg-slate-800 text-white font-bold px-5 py-2 rounded-xl transition">
-                    <span data-en="Close Window" data-bn="বন্ধ করুন">Close Window</span>
+                <button onclick="closeModal()" class="bg-slate-950 hover:bg-slate-800 text-white font-bold px-5 py-2 rounded-xl transition">
+                    <span data-en="Close" data-bn="বন্ধ করুন">Close</span>
                 </button>
             </div>
         </div>
     </div>
 
-    <!-- About & Value Proposition -->
+    <!-- About Section -->
     <section id="about" class="py-16 bg-white border-y border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                 <div class="lg:col-span-7">
-                    <span class="text-blue-700 font-bold text-xs uppercase tracking-wider" data-en="About Us" data-bn="আমাদের পরিচয়">About Us</span>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1 mb-4" data-en="Committed to Quality & Fair Pricing" data-bn="গুণমান ও ন্যায্য মূল্যের প্রতিশ্রুতি">
-                        Committed to Quality & Fair Pricing
+                    <span class="text-blue-700 font-bold text-xs uppercase tracking-wider" data-en="About Das Enterprise" data-bn="আমাদের পরিচয়">About Das Enterprise</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-950 mt-1 mb-4" data-en="Genuine Materials. Fair Market Rates." data-bn="আসল সামগ্রী এবং ন্যায্য বাজারদরের নিশ্চয়তা।">
+                        Genuine Materials. Fair Market Rates.
                     </h2>
-                    <p class="text-slate-600 leading-relaxed mb-6" data-en="Das Enterprise is dedicated to serving customers and contractors in Tentultala Bazar, Maldaha, Baratala, Khejuri and surrounding areas with genuine building materials, cements, cement pipes, TMT bars, asbestos sheets, PVC, UPVC, suction & HDPE pipes and fittings, water pumps, water tanks, sanitaryware, and plumbing supplies at transparent market rates." data-bn="Das Enterprise তেঁতুলতলা বাজার, মালদহ, বরাতলা, খেজুরী ও পার্শ্ববর্তী এলাকার ক্রেতা ও কন্ট্রাক্টরদের সঠিক বাজারদরে আসল নির্মাণ সামগ্রী—যেমন সিমেন্ট, সিমেন্ট পাইপ, টিএমটি বার, অ্যাসবেস্টস শিট, পিভিসি, ইউপিভিসি, সাকশন ও এইচডিপিই পাইপ ও ফিটিংস, ওয়াটার পাম্প, ওয়াটার ট্যাংক, স্যানিটারি ও প্লাম্বিং সামগ্রী সরবরাহ করতে প্রতিশ্রুতিবদ্ধ।">
-                        Das Enterprise is dedicated to serving customers and contractors in Tentultala Bazar, Maldaha, Baratala, Khejuri and surrounding areas with genuine building materials, cements, cement pipes, TMT bars, asbestos sheets, PVC, UPVC, suction & HDPE pipes and fittings, water pumps, water tanks, sanitaryware, and plumbing supplies at transparent market rates.
+                    <p class="text-slate-600 leading-relaxed mb-6 text-sm sm:text-base" data-en="Das Enterprise serves homeowners, builders, and contractors across Tentultala Bazar, Maldaha, Baratala, and Khejuri with authentic cements, TMT bars, plumbing pipes & fittings, water tanks, pumps, sanitaryware, and hardware." data-bn="Das Enterprise তেঁতুলতলা বাজার, মালদহ, বরাতলা ও খেজুরী এলাকার ক্রেতা ও কন্ট্রাক্টরদের আসল সিমেন্ট, টিএমটি বার, প্লাম্বিং পাইপ ও ফিটিংস, ওয়াটার ট্যাংক, পাম্প, স্যানিটারি ও হার্ডওয়্যার সামগ্রী ন্যায্য দামে সরবরাহ করে।">
+                        Das Enterprise serves homeowners, builders, and contractors across Tentultala Bazar, Maldaha, Baratala, and Khejuri with authentic cements, TMT bars, plumbing pipes & fittings, water tanks, pumps, sanitaryware, and hardware.
                     </p>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <div class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 border border-slate-100">
-                            <div class="w-9 h-9 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center shrink-0">
-                                <i class="fas fa-shield-halved"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-sm text-slate-900" data-en="Authentic Brands" data-bn="আসল ও ব্র্যান্ডেড সামগ্রী">Authentic Brands</h4>
-                                <p class="text-xs text-slate-500 mt-0.5" data-en="Trusted quality across all materials" data-bn="প্রতিটি নির্মাণ সামগ্রীতে সঠিক মানের নিশ্চয়তা">Trusted quality across all materials</p>
-                            </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
+                            <i class="fas fa-shield-halved text-blue-700 text-lg mb-2 block"></i>
+                            <h4 class="font-bold text-sm text-slate-900" data-en="100% Authentic" data-bn="১০০% আসল পণ্য">100% Authentic</h4>
+                            <p class="text-xs text-slate-500 mt-0.5" data-en="Trusted top brands" data-bn="সেরা ও বিশ্বস্ত ব্র্যান্ড">Trusted top brands</p>
                         </div>
-                        <div class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 border border-slate-100">
-                            <div class="w-9 h-9 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
-                                <i class="fas fa-hand-holding-dollar"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-sm text-slate-900" data-en="Fair Market Rates" data-bn="ন্যায্য বাজারদর">Fair Market Rates</h4>
-                                <p class="text-xs text-slate-500 mt-0.5" data-en="Competitive retail & bulk pricing" data-bn="খুচরো ও পাইকারি ক্ষেত্রে সঠিক দাম">Competitive retail & bulk pricing</p>
-                            </div>
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
+                            <i class="fas fa-tags text-amber-600 text-lg mb-2 block"></i>
+                            <h4 class="font-bold text-sm text-slate-900" data-en="Fair Pricing" data-bn="সঠিক বাজারদর">Fair Pricing</h4>
+                            <p class="text-xs text-slate-500 mt-0.5" data-en="Retail & bulk rates" data-bn="খুচরো ও পাইকারি দাম">Retail & bulk rates</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
+                            <i class="fas fa-boxes-stacked text-emerald-600 text-lg mb-2 block"></i>
+                            <h4 class="font-bold text-sm text-slate-900" data-en="Complete Range" data-bn="সম্পূর্ণ কালেকশন">Complete Range</h4>
+                            <p class="text-xs text-slate-500 mt-0.5" data-en="34+ categories in stock" data-bn="৩৪+ ক্যাটাগরি উপলব্ধ">34+ categories in stock</p>
                         </div>
                     </div>
                 </div>
-
                 <div class="lg:col-span-5">
-                    <div class="bg-slate-900 text-white p-8 rounded-2xl shadow-xl">
-                        <h3 class="text-xl font-bold mb-4 flex items-center gap-2">
+                    <div class="bg-slate-950 text-white p-7 sm:p-8 rounded-2xl shadow-xl">
+                        <h3 class="text-lg font-bold mb-4 flex items-center gap-2">
                             <i class="fas fa-clock text-amber-400"></i>
                             <span data-en="Store Hours & Info" data-bn="দোকান খোলার সময় ও তথ্য">Store Hours & Info</span>
                         </h3>
@@ -949,99 +1035,66 @@
         </div>
     </section>
 
-    <!-- Contact & Google Map Section -->
+    <!-- Contact & Google Map Footer -->
     <section id="contact" class="py-16 lg:py-20 bg-slate-950 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-2xl mb-12">
-                <span class="text-amber-400 font-bold text-xs uppercase tracking-wider" data-en="Get In Touch" data-bn="যোগাযোগ করুন">Get In Touch</span>
-                <h2 class="text-2xl sm:text-3xl font-extrabold mt-1" data-en="Visit or Contact Das Enterprise" data-bn="Das Enterprise-এর সাথে যোগাযোগ করুন">
-                    Visit or Contact Das Enterprise
-                </h2>
-                <p class="text-slate-400 text-sm sm:text-base mt-2" data-en="Have a question about stock or current rates? Reach out via phone, WhatsApp, or email." data-bn="স্টক বা বর্তমান দাম সম্পর্কে জানতে ফোন, হোয়াটসঅ্যাপ বা ইমেইলে যোগাযোগ করুন।">
-                    Have a question about stock or current rates? Reach out via phone, WhatsApp, or email.
-                </p>
+            <div class="max-w-2xl mb-10">
+                <span class="text-amber-400 font-bold text-xs uppercase tracking-wider" data-en="Contact & Location" data-bn="যোগাযোগ ও ঠিকানা">Contact & Location</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold mt-1" data-en="Visit Das Enterprise" data-bn="Das Enterprise-এ আসুন">Visit Das Enterprise</h2>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
-                <!-- Address -->
-                <div class="bg-slate-900/90 border border-slate-800 p-6 rounded-2xl">
-                    <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-4">
-                        <i class="fas fa-location-dot text-lg"></i>
-                    </div>
-                    <h3 class="font-bold text-base mb-1" data-en="Store Address" data-bn="দোকানের ঠিকানা">Store Address</h3>
-                    <p class="text-sm text-slate-400 leading-relaxed" data-en="Tentultala Bazar, Maldaha, Baratala, Khejuri, Purba Medinipur, 721431" data-bn="তেঁতুলতলা বাজার, মালদহ, বরাতলা, খেজুরী, পূর্ব মেদিনীপুর, ৭২১৪৩১">
-                        Tentultala Bazar, Maldaha, Baratala, Khejuri, Purba Medinipur, 721431
-                    </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
+                <div class="bg-slate-900 border border-slate-800 p-5 rounded-2xl">
+                    <i class="fas fa-location-dot text-blue-400 text-lg mb-3 block"></i>
+                    <h3 class="font-bold text-sm mb-1" data-en="Store Address" data-bn="দোকানের ঠিকানা">Store Address</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed" data-en="Tentultala Bazar, Maldaha, Baratala, Khejuri, Purba Medinipur, 721431" data-bn="তেঁতুলতলা বাজার, মালদহ, বরাতলা, খেজুরী, পূর্ব মেদিনীপুর, ৭২১৪৩১">Tentultala Bazar, Maldaha, Baratala, Khejuri, Purba Medinipur, 721431</p>
                 </div>
-
-                <!-- Contact Number -->
-                <div class="bg-slate-900/90 border border-slate-800 p-6 rounded-2xl">
-                    <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-4">
-                        <i class="fas fa-phone text-lg"></i>
-                    </div>
-                    <h3 class="font-bold text-base mb-1" data-en="Contact Number" data-bn="যোগাযোগের নম্বর">Contact Number</h3>
-                    <a href="tel:+918927147888" class="text-sm text-slate-300 hover:text-amber-400 transition font-medium block">
-                        +91 89271 47888
-                    </a>
+                <div class="bg-slate-900 border border-slate-800 p-5 rounded-2xl">
+                    <i class="fas fa-phone text-amber-400 text-lg mb-3 block"></i>
+                    <h3 class="font-bold text-sm mb-1" data-en="Contact Number" data-bn="যোগাযোগের নম্বর">Contact Number</h3>
+                    <a href="tel:+918927147888" class="text-sm text-slate-300 hover:text-amber-400 transition font-semibold block">+91 89271 47888</a>
                 </div>
-
-                <!-- WhatsApp -->
-                <div class="bg-slate-900/90 border border-slate-800 p-6 rounded-2xl">
-                    <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-4">
-                        <i class="fab fa-whatsapp text-xl"></i>
-                    </div>
-                    <h3 class="font-bold text-base mb-1" data-en="WhatsApp Number" data-bn="হোয়াটসঅ্যাপ নম্বর">WhatsApp Number</h3>
-                    <a href="https://wa.me/918670197271" target="_blank" class="text-sm text-emerald-400 hover:text-emerald-300 transition font-medium inline-flex items-center gap-1.5">
-                        <span>+91 86701 97271</span>
-                        <i class="fas fa-arrow-up-right-from-square text-xs"></i>
-                    </a>
+                <div class="bg-slate-900 border border-slate-800 p-5 rounded-2xl">
+                    <i class="fab fa-whatsapp text-emerald-400 text-xl mb-3 block"></i>
+                    <h3 class="font-bold text-sm mb-1" data-en="WhatsApp" data-bn="হোয়াটসঅ্যাপ">WhatsApp</h3>
+                    <a href="https://wa.me/918670197271" target="_blank" class="text-sm text-emerald-400 hover:text-emerald-300 transition font-semibold inline-flex items-center gap-1.5">+91 86701 97271 <i class="fas fa-arrow-up-right-from-square text-xs"></i></a>
                 </div>
-
-                <!-- Email -->
-                <div class="bg-slate-900/90 border border-slate-800 p-6 rounded-2xl">
-                    <div class="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center mb-4">
-                        <i class="fas fa-envelope text-lg"></i>
-                    </div>
-                    <h3 class="font-bold text-base mb-1" data-en="Email Address" data-bn="ইমেইল আইডি">Email Address</h3>
-                    <a href="mailto:dasdebasis4879@gmail.com" class="text-sm text-slate-300 hover:text-white transition font-medium break-all">
-                        dasdebasis4879@gmail.com
-                    </a>
+                <div class="bg-slate-900 border border-slate-800 p-5 rounded-2xl">
+                    <i class="fas fa-envelope text-purple-400 text-lg mb-3 block"></i>
+                    <h3 class="font-bold text-sm mb-1" data-en="Email" data-bn="ইমেইল">Email</h3>
+                    <a href="mailto:dasdebasis4879@gmail.com" class="text-xs sm:text-sm text-slate-300 hover:text-white transition font-medium break-all">dasdebasis4879@gmail.com</a>
                 </div>
             </div>
 
-            <!-- Google Map Box -->
-            <div class="bg-slate-900/90 border border-slate-800 rounded-2xl overflow-hidden">
-                <div class="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800">
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
+                <div class="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800">
                     <div>
-                        <h3 class="font-bold text-base sm:text-lg flex items-center gap-2">
+                        <h3 class="font-bold text-sm sm:text-base flex items-center gap-2">
                             <i class="fas fa-map-location-dot text-amber-400"></i>
                             <span data-en="Store Location on Google Maps" data-bn="গুগল ম্যাপে দোকানের অবস্থান">Store Location on Google Maps</span>
                         </h3>
-                        <p class="text-xs sm:text-sm text-slate-400 mt-0.5" data-en="Tentultala Bazar, Maldaha, Baratala, Khejuri, Purba Medinipur, 721431" data-bn="তেঁতুলতলা বাজার, মালদহ, বরাতলা, খেজুরী, পূর্ব মেদিনীপুর, ৭২১৪৩১">
-                            Tentultala Bazar, Maldaha, Baratala, Khejuri, Purba Medinipur, 721431
-                        </p>
                     </div>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Tentultala%20Bazar%2C%20Maldaha%2C%20Baratala%2C%20Khejuri%2C%20Purba%20Medinipur%2C%20721431" target="_blank" class="bg-blue-600 hover:bg-blue-500 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl transition inline-flex items-center justify-center gap-2 shrink-0">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Tentultala%20Bazar%2C%20Maldaha%2C%20Baratala%2C%20Khejuri%2C%20Purba%20Medinipur%2C%20721431" target="_blank" class="bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold px-4 py-2 rounded-lg transition inline-flex items-center justify-center gap-2 shrink-0">
                         <i class="fas fa-location-arrow"></i>
                         <span data-en="Open in Google Maps" data-bn="গুগল ম্যাপে খুলুন">Open in Google Maps</span>
                     </a>
                 </div>
-                <div class="w-full h-72 sm:h-80 bg-slate-900">
-                    <iframe
-                        class="w-full h-full border-0"
-                        loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade"
-                        src="https://maps.google.com/maps?q=Tentultala%20Bazar,Maldaha,Baratala,Khejuri,Purba%20Medinipur,721431&t=&z=14&ie=UTF8&iwloc=&output=embed">
-                    </iframe>
+                <div class="w-full h-72 bg-slate-900">
+                    <iframe class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Tentultala%20Bazar,Maldaha,Baratala,Khejuri,Purba%20Medinipur,721431&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
                 </div>
             </div>
 
-            <div class="border-t border-slate-800/80 mt-14 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-2">
+            <div class="border-t border-slate-800/80 mt-12 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-2">
                 <p>&copy; 2026 Das Enterprise. <span data-en="All rights reserved." data-bn="সর্বস্বত্ব সংরক্ষিত।">All rights reserved.</span></p>
                 <p data-en="Tentultala Bazar, Khejuri • Purba Medinipur, 721431" data-bn="তেঁতুলতলা বাজার, খেজুরী • পূর্ব মেদিনীপুর, ৭২১৪৩১">Tentultala Bazar, Khejuri • Purba Medinipur, 721431</p>
             </div>
         </div>
     </section>
+
+    <!-- Floating WhatsApp Quick Button -->
+    <a href="https://wa.me/918670197271" target="_blank" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 bg-emerald-600 hover:bg-emerald-500 text-white w-14 h-14 rounded-full shadow-xl shadow-emerald-600/30 flex items-center justify-center text-2xl transition hover:scale-110">
+        <i class="fab fa-whatsapp"></i>
+    </a>
 
     <script>
         let currentLang = 'en';
@@ -2661,12 +2714,26 @@
             }
         }
 
+        let activeGroupFilter = 'all';
+
+        function setGroupFilter(group, btnEl) {
+            activeGroupFilter = group;
+            document.querySelectorAll('.filter-tab').forEach(btn => {
+                btn.className = 'filter-tab shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-600 hover:border-slate-400 transition';
+            });
+            btnEl.className = 'filter-tab active shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-slate-900 text-white shadow-sm transition';
+            filterCategories();
+        }
+
         function filterCategories() {
             const query = document.getElementById('catSearch').value.toLowerCase();
             const cards = document.querySelectorAll('.cat-card');
             cards.forEach(card => {
                 const text = card.textContent.toLowerCase();
-                card.style.display = text.includes(query) ? 'flex' : 'none';
+                const group = card.getAttribute('data-group');
+                const matchesGroup = (activeGroupFilter === 'all' || group === activeGroupFilter);
+                const matchesSearch = text.includes(query);
+                card.style.display = (matchesGroup && matchesSearch) ? 'flex' : 'none';
             });
         }
 
