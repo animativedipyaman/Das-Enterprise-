@@ -3,7 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Das Enterprise | Building Materials, Plumbing & Hardware | Khejuri</title>
+    <title>Das Enterprise | Building Materials, Plumbing &amp; Hardware | Khejuri</title>
+    <meta name="description" content="Das Enterprise, Tentultala Bazar, Khejuri — Genuine Cements, TMT Bars, UPVC/CPVC/SWR Pipes &amp; Fittings, Water Tanks, Pumps, Sanitaryware &amp; Hardware at fair market rates.">
+    <meta name="theme-color" content="#040814">
+    <link rel="icon" type="image/png" href="logo2.png">
+    <link rel="apple-touch-icon" href="logo2.png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Das Enterprise">
+
+    <link rel="canonical" href="https://das-enterprise-gamma.vercel.app/">
+
+    <!-- WhatsApp & Social Share Link Preview (Open Graph) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://das-enterprise-gamma.vercel.app/">
+    <meta property="og:site_name" content="Das Enterprise">
+    <meta property="og:title" content="Das Enterprise | Building Materials, Plumbing &amp; Hardware">
+    <meta property="og:description" content="40+ Categories • Ambuja, UltraTech, Tata TMT, Supreme, Skipper, Jaquar &amp; more. Tentultala Bazar, Khejuri (7 AM–1 PM &amp; 4 PM–9 PM).">
+    <meta property="og:image" content="https://das-enterprise-gamma.vercel.app/logo2.png">
+    <meta property="og:image:secure_url" content="https://das-enterprise-gamma.vercel.app/logo2.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:alt" content="Das Enterprise Logo">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://das-enterprise-gamma.vercel.app/">
+    <meta name="twitter:title" content="Das Enterprise | Building Materials &amp; Hardware | Khejuri">
+    <meta name="twitter:description" content="Genuine Cements, TMT Bars, Pipes &amp; Fittings, Water Tanks, Sanitaryware &amp; Hardware at Tentultala Bazar, Khejuri.">
+    <meta name="twitter:image" content="https://das-enterprise-gamma.vercel.app/logo2.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -309,7 +336,7 @@
                 </a>
                 <span id="liveStoreStatus" class="inline-flex items-center gap-1.5 font-semibold text-emerald-400">
                     <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                    <span data-en="Open Now • 8 AM – 9 PM" data-bn="এখন খোলা • সকাল ৮ – রাত ৯">Open Now • 8 AM – 9 PM</span>
+                    <span data-en="Open • 7 AM – 1 PM &amp; 4 PM – 9 PM" data-bn="খোলা • সকাল ৭–১ ও বিকাল ৪–৯">Open • 7 AM – 1 PM &amp; 4 PM – 9 PM</span>
                 </span>
             </div>
         </div>
@@ -338,6 +365,11 @@
             </div>
 
             <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                <button id="navInstallBtn" onclick="triggerPwaInstall()" class="h-8 sm:h-9 px-2.5 sm:px-3 rounded-lg bg-amber-50 hover:bg-amber-100 border border-amber-300/90 text-amber-900 text-[11px] sm:text-xs font-extrabold flex items-center gap-1.5 transition shadow-2xs" aria-label="Install App" title="Install Das Enterprise App">
+                    <i class="fas fa-download text-amber-600 text-[11px]"></i>
+                    <span class="hidden sm:inline" data-en="Install App" data-bn="অ্যাপ ইনস্টল">Install App</span>
+                    <span class="sm:hidden" data-en="App" data-bn="অ্যাপ">App</span>
+                </button>
                 <button id="themeToggle" onclick="toggleTheme()" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-slate-100 border border-slate-200/80 text-slate-700 hover:text-amber-500 flex items-center justify-center transition" aria-label="Toggle Dark Mode" title="Toggle Dark / Light Mode">
                     <i id="themeIcon" class="fas fa-moon text-xs sm:text-sm"></i>
                 </button>
@@ -382,6 +414,8 @@
         <div class="pt-4 border-t border-slate-100 space-y-2.5">
             <a href="tel:+918927147888" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 text-white text-xs font-bold flex items-center justify-center gap-2"><i class="fas fa-phone text-amber-400"></i> +91 89271 47888</a>
             <a href="https://wa.me/918670197271" target="_blank" class="w-full py-2.5 px-4 rounded-xl bg-emerald-600 text-white text-xs font-bold flex items-center justify-center gap-2"><i class="fab fa-whatsapp text-sm"></i> WhatsApp Enquiry</a>
+            <button onclick="saveShopContact()" class="w-full py-2.5 px-4 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 text-xs font-extrabold flex items-center justify-center gap-2 transition"><i class="fas fa-address-card"></i> <span data-en="Save Shop Contact" data-bn="দোকানের নম্বর সেভ করুন">Save Shop Contact</span></button>
+            <button id="drawerInstallBtn" onclick="toggleMobileMenu(); triggerPwaInstall();" class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-amber-500 to-amber-400 hover:from-amber-400 hover:to-amber-300 text-slate-950 text-xs font-extrabold flex items-center justify-center gap-2 shadow-sm transition"><i class="fas fa-mobile-screen-button"></i> <span data-en="Install as App" data-bn="মোবাইল অ্যাপ ইনস্টল করুন">Install as App</span></button>
         </div>
     </aside>
 
@@ -445,7 +479,7 @@
                         </div>
                         <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-3.5">
                             <span class="font-display text-2xl font-extrabold text-emerald-400 block">7 Days</span>
-                            <span class="text-[11px] text-slate-300 font-semibold" data-en="8 AM – 9 PM" data-bn="সকাল ৮ – রাত ৯">8 AM – 9 PM</span>
+                            <span class="text-[11px] text-slate-300 font-semibold" data-en="7 AM–1 PM • 4–9 PM" data-bn="সকাল ৭–১ • বিকাল ৪–৯">7 AM–1 PM • 4–9 PM</span>
                         </div>
                     </div>
                 </div>
@@ -1662,6 +1696,33 @@
                     </div>
                 </div>
             </div>
+
+            <!-- Handwritten List / Photo Enquiry Banner -->
+            <div class="mt-12 bg-gradient-to-r from-[#040814] via-[#0f1c3f] to-[#062a23] border border-emerald-400/30 rounded-3xl p-6 sm:p-8 text-white shadow-xl relative overflow-hidden">
+                <div class="pointer-events-none absolute -right-12 -top-12 w-48 h-48 rounded-full bg-emerald-500/15 blur-2xl"></div>
+                <div class="pointer-events-none absolute -left-10 -bottom-12 w-40 h-40 rounded-full bg-amber-400/15 blur-2xl"></div>
+                <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                    <div class="flex items-start sm:items-center gap-4">
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 flex items-center justify-center text-2xl shrink-0 shadow-md">
+                            <i class="fas fa-file-pen"></i>
+                        </div>
+                        <div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-extrabold uppercase tracking-widest text-amber-300 bg-white/10 border border-amber-400/30 px-2.5 py-0.5 rounded-full mb-1.5">
+                                <i class="fas fa-camera"></i>
+                                <span data-en="Quick Photo Enquiry" data-bn="ছবি পাঠিয়ে দাম জানুন">Quick Photo Enquiry</span>
+                            </span>
+                            <h3 class="font-display text-lg sm:text-2xl font-extrabold text-white leading-snug" data-en="Have a Handwritten Material List?" data-bn="কাগজে মালের লিস্ট লেখা আছে?">Have a Handwritten Material List?</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-1 max-w-2xl leading-relaxed" data-en="No need to search every item! Just take a clear photo of your mason or contractor's paper list and send it directly on WhatsApp for today's best rates." data-bn="প্রতিটি পণ্য আলাদা করে খোঁজার দরকার নেই! মিস্ত্রি বা কন্ট্রাক্টরের লেখা কাগজের লিস্টের ছবি তুলে সরাসরি হোয়াটসঅ্যাপে পাঠান আর আজকের সেরা দাম জেনে নিন।">
+                                No need to search every item! Just take a clear photo of your mason or contractor's paper list and send it directly on WhatsApp for today's best rates.
+                            </p>
+                        </div>
+                    </div>
+                    <button onclick="sendHandwrittenListWhatsApp()" class="btn-shimmer shrink-0 bg-gradient-to-r from-emerald-500 to-emerald-400 hover:from-emerald-400 hover:to-emerald-300 text-slate-950 font-extrabold text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-lg shadow-emerald-500/25 inline-flex items-center justify-center gap-2 transition">
+                        <i class="fab fa-whatsapp text-lg"></i>
+                        <span data-en="Send List Photo on WhatsApp" data-bn="হোয়াটসঅ্যাপে লিস্টের ছবি পাঠান">Send List Photo on WhatsApp</span>
+                    </button>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -1828,6 +1889,10 @@
                                     <span data-en="WhatsApp" data-bn="হোয়াটসঅ্যাপ">WhatsApp</span>
                                 </a>
                             </div>
+                            <button onclick="saveShopContact()" class="mt-3 w-full py-2.5 px-4 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-800 border border-blue-200/90 text-xs font-extrabold flex items-center justify-center gap-2 transition">
+                                <i class="fas fa-address-card text-blue-600"></i>
+                                <span data-en="Save Contact to Phone (vCard)" data-bn="ফোনে কন্টাক্ট সেভ করুন">Save Contact to Phone (vCard)</span>
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -1868,7 +1933,7 @@
                             </div>
                             <div>
                                 <span class="text-slate-400 block mb-0.5" data-en="Store Hours" data-bn="দোকান খোলার সময়">Store Hours</span>
-                                <span class="font-bold text-white">8:00 AM – 9:00 PM (All Days)</span>
+                                <span class="font-bold text-white" data-en="7:00 AM – 1:00 PM &amp; 4:00 PM – 9:00 PM (All Days)" data-bn="সকাল ৭:০০ – দুপুর ১:০০ ও বিকাল ৪:০০ – রাত ৯:০০ (প্রতিদিন)">7:00 AM – 1:00 PM &amp; 4:00 PM – 9:00 PM (All Days)</span>
                             </div>
                             <div>
                                 <span class="text-slate-400 block mb-0.5" data-en="Purchase Mode" data-bn="কেনাকাটার মাধ্যম">Purchase Mode</span>
@@ -1877,6 +1942,23 @@
                             <div>
                                 <span class="text-slate-400 block mb-0.5" data-en="Location" data-bn="অবস্থান">Location</span>
                                 <span class="font-bold text-white" data-en="Tentultala Bazar, Khejuri, 721431" data-bn="তেঁতুলতলা বাজার, খেজুরী, ৭২১৪৩১">Tentultala Bazar, Khejuri, 721431</span>
+                            </div>
+                        </div>
+                        <div class="mt-5 pt-4 border-t border-white/10">
+                            <span class="text-slate-400 text-[11px] font-bold uppercase tracking-wider block mb-2.5" data-en="Accepted Payment Modes" data-bn="পেমেন্টের মাধ্যমসমূহ">Accepted Payment Modes</span>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="inline-flex items-center gap-1.5 bg-white/10 border border-white/15 text-emerald-300 text-xs font-bold px-3 py-1.5 rounded-lg">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                    <span data-en="Cash" data-bn="নগদ (Cash)">Cash</span>
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 bg-white/10 border border-white/15 text-amber-300 text-xs font-bold px-3 py-1.5 rounded-lg">
+                                    <i class="fas fa-mobile-screen-button"></i>
+                                    <span data-en="UPI (GPay, PhonePe, Paytm, Navi, super.money, MobiKwik, YONO SBI, PNB One &amp; any other UPI app)" data-bn="ইউপিআই (GPay, PhonePe, Paytm, Navi, super.money, MobiKwik, YONO SBI, PNB One এবং অন্যান্য সব UPI অ্যাপ)">UPI (GPay, PhonePe, Paytm, Navi, super.money, MobiKwik, YONO SBI, PNB One &amp; any other UPI app)</span>
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 bg-white/10 border border-white/15 text-sky-300 text-xs font-bold px-3 py-1.5 rounded-lg">
+                                    <i class="fas fa-building-columns"></i>
+                                    <span data-en="Bank Transfer" data-bn="ব্যাংক ট্রান্সফার">Bank Transfer</span>
+                                </span>
                             </div>
                         </div>
                     </div>
@@ -1929,8 +2011,8 @@
                         <span data-en="What are your store timings?" data-bn="দোকান কখন খোলা থাকে?">What are your store timings?</span>
                         <i class="fas fa-chevron-down text-xs text-slate-400 group-open:rotate-180 group-open:text-blue-600 transition-transform"></i>
                     </summary>
-                    <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed border-t border-slate-100 pt-3" data-en="Das Enterprise is open all 7 days of the week from 8:00 AM to 9:00 PM at Tentultala Bazar, Maldaha, Baratala, Khejuri." data-bn="Das Enterprise সপ্তাহের ৭ দিনই সকাল ৮:০০ টা থেকে রাত ৯:০০ টা পর্যন্ত তেঁতুলতলা বাজার, মালদহ, বরাতলা, খেজুরীতে খোলা থাকে।">
-                        Das Enterprise is open all 7 days of the week from 8:00 AM to 9:00 PM at Tentultala Bazar, Maldaha, Baratala, Khejuri.
+                    <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed border-t border-slate-100 pt-3" data-en="Das Enterprise is open all 7 days of the week: Morning 7:00 AM – 1:00 PM and Evening 4:00 PM – 9:00 PM at Tentultala Bazar, Maldaha, Baratala, Khejuri." data-bn="Das Enterprise সপ্তাহের ৭ দিনই সকাল ৭:০০ টা থেকে দুপুর ১:০০ টা এবং বিকাল ৪:০০ টা থেকে রাত ৯:০০ টা পর্যন্ত তেঁতুলতলা বাজার, মালদহ, বরাতলা, খেজুরীতে খোলা থাকে।">
+                        Das Enterprise is open all 7 days of the week: Morning 7:00 AM – 1:00 PM and Evening 4:00 PM – 9:00 PM at Tentultala Bazar, Maldaha, Baratala, Khejuri.
                     </p>
                 </details>
             </div>
@@ -1940,9 +2022,15 @@
     <!-- Contact & Google Map Footer -->
     <section id="contact" class="py-16 lg:py-20 bg-[#040814] text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-2xl mb-10">
-                <span class="text-amber-400 font-bold text-xs uppercase tracking-widest" data-en="Contact & Location" data-bn="যোগাযোগ ও ঠিকানা">Contact & Location</span>
-                <h2 class="text-2xl sm:text-4xl font-extrabold mt-1" data-en="Visit Das Enterprise" data-bn="Das Enterprise-এ আসুন">Visit Das Enterprise</h2>
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                <div class="max-w-2xl">
+                    <span class="text-amber-400 font-bold text-xs uppercase tracking-widest" data-en="Contact & Location" data-bn="যোগাযোগ ও ঠিকানা">Contact & Location</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold mt-1" data-en="Visit Das Enterprise" data-bn="Das Enterprise-এ আসুন">Visit Das Enterprise</h2>
+                </div>
+                <button onclick="saveShopContact()" class="btn-shimmer self-start sm:self-auto bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white text-xs sm:text-sm font-extrabold px-5 py-3 rounded-xl shadow-lg shadow-blue-600/25 inline-flex items-center gap-2 transition border border-white/15">
+                    <i class="fas fa-address-card text-amber-300"></i>
+                    <span data-en="One-Tap Save Contact" data-bn="এক ক্লিকে নম্বর সেভ করুন">One-Tap Save Contact</span>
+                </button>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 mb-10">
@@ -2055,16 +2143,25 @@
 
         <div id="enquiryListBody" class="flex-1 overflow-y-auto p-5 space-y-3 bg-slate-50/70"></div>
 
-        <div class="p-5 bg-white border-t border-slate-200 space-y-3 shrink-0">
-            <div class="grid grid-cols-2 gap-2.5">
-                <input type="text" id="enqCustomerName" placeholder="Your Name (optional)" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs focus:outline-none focus:border-blue-600">
-                <input type="text" id="enqCustomerArea" placeholder="Village / Area" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs focus:outline-none focus:border-blue-600">
+        <div class="p-4 sm:p-5 bg-white border-t border-slate-200 space-y-2.5 shrink-0">
+            <div class="flex items-center justify-between">
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500" data-en="Your Details (Required)" data-bn="আপনার বিবরণ (আবশ্যক)">Your Details (Required)</span>
+                <span id="enqFormError" class="hidden text-[11px] font-bold text-rose-600"></span>
             </div>
-            <div class="flex gap-2.5">
-                <button onclick="clearEnquiryList()" class="px-4 py-3 rounded-xl bg-slate-100 hover:bg-rose-50 hover:text-rose-600 text-slate-600 text-xs font-bold transition" data-en="Clear" data-bn="মুছুন">Clear</button>
-                <button onclick="sendFullEnquiryWhatsApp()" class="flex-1 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-extrabold flex items-center justify-center gap-2 shadow-md transition">
-                    <i class="fab fa-whatsapp text-base"></i>
-                    <span data-en="Send Full List on WhatsApp" data-bn="পুরো তালিকা হোয়াটসঅ্যাপে পাঠান">Send Full List on WhatsApp</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <input type="text" id="enqCustomerName" oninput="saveEnqCustomerMeta()" placeholder="Your Full Name *" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs focus:outline-none focus:border-blue-600">
+                <input type="tel" id="enqCustomerPhone" oninput="saveEnqCustomerMeta()" placeholder="Contact Number *" maxlength="15" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs focus:outline-none focus:border-blue-600">
+            </div>
+            <input type="text" id="enqCustomerArea" oninput="saveEnqCustomerMeta()" placeholder="Full Address / Village *" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs focus:outline-none focus:border-blue-600">
+            <div class="grid grid-cols-12 gap-2 pt-1">
+                <button onclick="clearEnquiryList()" class="col-span-3 py-2.5 px-2 rounded-xl bg-slate-100 hover:bg-rose-50 hover:text-rose-600 text-slate-600 text-xs font-bold transition" data-en="Clear" data-bn="মুছুন">Clear</button>
+                <button onclick="printEnquiryList()" class="col-span-4 py-2.5 px-2 rounded-xl bg-slate-900 hover:bg-blue-700 text-white text-xs font-extrabold flex items-center justify-center gap-1.5 shadow-sm transition">
+                    <i class="fas fa-print text-amber-400"></i>
+                    <span data-en="Print / PDF" data-bn="প্রিন্ট / PDF">Print / PDF</span>
+                </button>
+                <button onclick="sendFullEnquiryWhatsApp()" class="col-span-5 py-2.5 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold flex items-center justify-center gap-1.5 shadow-md transition">
+                    <i class="fab fa-whatsapp text-sm"></i>
+                    <span data-en="WhatsApp" data-bn="হোয়াটসঅ্যাপ">WhatsApp</span>
                 </button>
             </div>
         </div>
@@ -2108,6 +2205,13 @@
         let selectedTankCompany = 'Supreme';
 
         const WHATSAPP_NUMBER = '918670197271';
+
+        function sendHandwrittenListWhatsApp() {
+            const msg = currentLang === 'bn'
+                ? 'নমস্কার Das Enterprise,\nআমি আমার হাতে লেখা মালের লিস্টের ছবি পাঠাচ্ছি। অনুগ্রহ করে আজকের দাম ও উপলব্ধতা জানাবেন।\n(ছবিটি এখানে অ্যাটাচ করছি)'
+                : 'Hello Das Enterprise,\nI am sending a photo of my handwritten material list. Please share today\'s best rates & availability.\n(Attaching the list photo here)';
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+        }
 
         function askWhatsApp(productName, details, imgFile) {
             let msg = `Hello Das Enterprise,\nI want to enquire about this product:\n*Product:* ${productName}`;
@@ -4094,6 +4198,13 @@
             const searchInput = document.getElementById('catSearch');
             searchInput.placeholder = lang === 'en' ? 'Search category...' : 'ক্যাটাগরি খুঁজুন...';
 
+            const nameInput = document.getElementById('enqCustomerName');
+            const phoneInput = document.getElementById('enqCustomerPhone');
+            const areaInput = document.getElementById('enqCustomerArea');
+            if (nameInput) nameInput.placeholder = lang === 'en' ? 'Your Full Name *' : 'আপনার পুরো নাম *';
+            if (phoneInput) phoneInput.placeholder = lang === 'en' ? 'Contact Number *' : 'ফোন নম্বর *';
+            if (areaInput) areaInput.placeholder = lang === 'en' ? 'Full Address / Village *' : 'সম্পূর্ণ ঠিকানা / গ্রাম *';
+
             const btnEn = document.getElementById('btn-en');
             const btnBn = document.getElementById('btn-bn');
 
@@ -4108,6 +4219,7 @@
             }
 
             updateStoreStatus();
+            loadEnqCustomerMeta();
             updateEnquiryBadges();
             updateActiveNav();
             filterCategories();
@@ -4157,11 +4269,25 @@
             if (!el) return;
             const now = new Date();
             const istHour = (now.getUTCHours() + 5 + (now.getUTCMinutes() + 30 >= 60 ? 1 : 0)) % 24;
-            const isOpen = istHour >= 8 && istHour < 21;
+            const isMorningOpen = istHour >= 7 && istHour < 13;
+            const isEveningOpen = istHour >= 16 && istHour < 21;
+            const isOpen = isMorningOpen || isEveningOpen;
             const dotClass = isOpen ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400';
             el.className = `inline-flex items-center gap-1.5 font-semibold ${isOpen ? 'text-emerald-400' : 'text-amber-400'}`;
-            const textEn = isOpen ? 'Open Now • 8 AM – 9 PM' : 'Closed • Opens 8:00 AM';
-            const textBn = isOpen ? 'এখন খোলা • সকাল ৮ – রাত ৯' : 'এখন বন্ধ • সকাল ৮টায় খুলবে';
+            let textEn, textBn;
+            if (isMorningOpen) {
+                textEn = 'Open Now • 7 AM – 1 PM';
+                textBn = 'এখন খোলা • সকাল ৭ – দুপুর ১';
+            } else if (isEveningOpen) {
+                textEn = 'Open Now • 4 PM – 9 PM';
+                textBn = 'এখন খোলা • বিকাল ৪ – রাত ৯';
+            } else if (istHour >= 13 && istHour < 16) {
+                textEn = 'Closed (Break) • Opens 4:00 PM';
+                textBn = 'এখন বন্ধ • বিকাল ৪টায় খুলবে';
+            } else {
+                textEn = 'Closed • Opens 7:00 AM';
+                textBn = 'এখন বন্ধ • সকাল ৭টায় খুলবে';
+            }
             el.innerHTML = `<span class="w-2 h-2 rounded-full ${dotClass}"></span><span data-en="${textEn}" data-bn="${textBn}">${currentLang === 'en' ? textEn : textBn}</span>`;
         }
 
@@ -4355,26 +4481,257 @@
             `).join('');
         }
 
-        function sendFullEnquiryWhatsApp() {
-            if (!enquiryList.length) {
-                showToast(currentLang === 'en' ? 'Add at least one item first!' : 'আগে অন্তত একটি পণ্য যোগ করুন!');
-                return;
-            }
-            const name = document.getElementById('enqCustomerName').value.trim();
-            const area = document.getElementById('enqCustomerArea').value.trim();
-            let msg = `Hello Das Enterprise,
-I would like to enquire about the current rates & availability for this material list:
+        // ===== One-Tap Save Contact (vCard .vcf) =====
+        function saveShopContact() {
+            const vcard = [
+                'BEGIN:VCARD',
+                'VERSION:3.0',
+                'N:Das;Debasis Goutam;;;',
+                'FN:Das Enterprise (Debasis Goutam Das)',
+                'ORG:Das Enterprise',
+                'TITLE:Proprietor - Building Materials & Hardware',
+                'TEL;TYPE=WORK,VOICE:+918927147888',
+                'TEL;TYPE=CELL,VOICE:+918670197271',
+                'EMAIL;TYPE=WORK:dasdebasis4879@gmail.com',
+                'ADR;TYPE=WORK:;;Tentultala Bazar, Maldaha, Baratala;Khejuri, Purba Medinipur;West Bengal;721431;India',
+                'NOTE:Building Materials, Plumbing & Hardware | Open 7 AM - 1 PM & 4 PM - 9 PM (All Days)',
+                'END:VCARD'
+            ].join('\r\n');
 
-`;
+            const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Das_Enterprise_Khejuri.vcf';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+            showToast(currentLang === 'en' ? 'Contact card downloaded! Open to save.' : 'কন্টাক্ট কার্ড ডাউনলোড হয়েছে! সেভ করতে ওপেন করুন।');
+        }
+
+        // ===== Persist & Validate Enquirer Details =====
+        function saveEnqCustomerMeta() {
+            const errEl = document.getElementById('enqFormError');
+            if (errEl) errEl.classList.add('hidden');
+            try {
+                localStorage.setItem('das_enq_customer', JSON.stringify({
+                    name: (document.getElementById('enqCustomerName')?.value || '').trim(),
+                    phone: (document.getElementById('enqCustomerPhone')?.value || '').trim(),
+                    area: (document.getElementById('enqCustomerArea')?.value || '').trim()
+                }));
+            } catch (e) {}
+        }
+
+        function loadEnqCustomerMeta() {
+            try {
+                const raw = localStorage.getItem('das_enq_customer');
+                if (!raw) return;
+                const d = JSON.parse(raw);
+                if (d.name && document.getElementById('enqCustomerName')) document.getElementById('enqCustomerName').value = d.name;
+                if (d.phone && document.getElementById('enqCustomerPhone')) document.getElementById('enqCustomerPhone').value = d.phone;
+                if (d.area && document.getElementById('enqCustomerArea')) document.getElementById('enqCustomerArea').value = d.area;
+            } catch (e) {}
+        }
+
+        function escHtml(str) {
+            return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+        }
+
+        function validateEnquirySubmission() {
+            const errEl = document.getElementById('enqFormError');
+            const isEn = currentLang === 'en';
+            if (!enquiryList.length) {
+                showToast(isEn ? 'Add at least one item first!' : 'আগে অন্তত একটি পণ্য যোগ করুন!');
+                return null;
+            }
+            const nameEl = document.getElementById('enqCustomerName');
+            const phoneEl = document.getElementById('enqCustomerPhone');
+            const areaEl = document.getElementById('enqCustomerArea');
+            const name = nameEl.value.trim();
+            const phone = phoneEl.value.trim();
+            const area = areaEl.value.trim();
+            const digitsOnly = phone.replace(/\D/g, '');
+
+            if (!name) {
+                errEl.textContent = isEn ? 'Enter your name' : 'আপনার নাম লিখুন';
+                errEl.classList.remove('hidden');
+                nameEl.focus();
+                return null;
+            }
+            if (digitsOnly.length < 10) {
+                errEl.textContent = isEn ? 'Enter valid 10-digit phone' : 'সঠিক ১০ সংখ্যার ফোন নম্বর দিন';
+                errEl.classList.remove('hidden');
+                phoneEl.focus();
+                return null;
+            }
+            if (!area) {
+                errEl.textContent = isEn ? 'Enter your address' : 'আপনার ঠিকানা লিখুন';
+                errEl.classList.remove('hidden');
+                areaEl.focus();
+                return null;
+            }
+            errEl.classList.add('hidden');
+            saveEnqCustomerMeta();
+            return { name, phone, area };
+        }
+
+        function sendFullEnquiryWhatsApp() {
+            const customer = validateEnquirySubmission();
+            if (!customer) return;
+            let msg = `Hello Das Enterprise,\nI would like to enquire about the current rates & availability for this material list:\n\n`;
             enquiryList.forEach((item, i) => {
-                msg += `${i + 1}. *${item.name}* × ${item.qty}${item.details ? ` (${item.details})` : ''}
-`;
+                msg += `${i + 1}. *${item.name}* × ${item.qty}${item.details ? ` (${item.details})` : ''}\n`;
             });
-            if (name) msg += `
-*Name:* ${name}`;
-            if (area) msg += `
-*Area:* ${area}`;
+            msg += `\n*Customer Details:*\n*Name:* ${customer.name}\n*Contact:* ${customer.phone}\n*Address:* ${customer.area}`;
             window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+
+        // ===== Printable / Downloadable PDF Enquiry Slip =====
+        function printEnquiryList() {
+            const customer = validateEnquirySubmission();
+            if (!customer) return;
+
+            const now = new Date();
+            const dateStr = now.toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
+            const timeStr = now.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
+            const slipNo = 'DE-' + String(now.getTime()).slice(-6);
+            const totalQty = enquiryList.reduce((acc, item) => acc + item.qty, 0);
+            const origin = (window.location.origin && window.location.origin !== 'null') ? window.location.origin + '/' : '';
+
+            const rowsHtml = enquiryList.map((item, idx) => `
+                <tr>
+                    <td style="text-align:center;font-weight:700;">${idx + 1}</td>
+                    <td style="font-weight:700;color:#0f172a;">${escHtml(item.name)}</td>
+                    <td style="color:#475569;">${escHtml(item.details || '—')}</td>
+                    <td style="text-align:center;font-weight:800;color:#0f172a;">${item.qty}</td>
+                </tr>
+            `).join('');
+
+            const slipHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enquiry Slip - ${slipNo} | Das Enterprise</title>
+<style>
+    * { box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+    body { margin: 0; padding: 24px; background: #f1f5f9; color: #1e293b; }
+    .sheet { max-width: 780px; margin: 0 auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 16px; overflow: hidden; box-shadow: 0 12px 30px rgba(15,23,42,0.08); }
+    .hdr { background: #040814; color: #ffffff; padding: 22px 28px; display: flex; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 4px solid #f59e0b; }
+    .hdr-left { display: flex; align-items: center; gap: 14px; }
+    .hdr-logo { width: 54px; height: 54px; background: #ffffff; border-radius: 12px; padding: 4px; object-fit: contain; }
+    .hdr h1 { margin: 0; font-size: 22px; letter-spacing: 0.3px; }
+    .hdr p { margin: 3px 0 0; font-size: 12px; color: #cbd5e1; }
+    .hdr-right { text-align: right; font-size: 12px; line-height: 1.55; }
+    .badge { display: inline-block; background: #f59e0b; color: #040814; font-weight: 800; font-size: 11px; padding: 3px 10px; border-radius: 999px; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.6px; }
+    .body { padding: 24px 28px; }
+    .meta-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 14px; margin-bottom: 20px; }
+    .box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 16px; font-size: 13px; line-height: 1.6; }
+    .box h3 { margin: 0 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; color: #1d4ed8; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13px; }
+    th { background: #0f172a; color: #ffffff; padding: 10px 12px; text-align: left; font-size: 12px; }
+    td { padding: 10px 12px; border-bottom: 1px solid #e2e8f0; }
+    tr:nth-child(even) td { background: #f8fafc; }
+    .tot-row td { background: #eff6ff !important; font-weight: 800; border-top: 2px solid #1d4ed8; color: #0f172a; }
+    .note { margin-top: 18px; padding: 12px 14px; background: #fffbeb; border: 1px solid #fde68a; border-radius: 10px; font-size: 12px; color: #92400e; }
+    .foot { margin-top: 22px; padding-top: 14px; border-top: 1px dashed #cbd5e1; display: flex; justify-content: space-between; font-size: 12px; color: #64748b; }
+    .actions { max-width: 780px; margin: 0 auto 16px; display: flex; justify-content: flex-end; gap: 10px; }
+    .btn { padding: 10px 18px; border: none; border-radius: 10px; font-weight: 700; font-size: 13px; cursor: pointer; }
+    .btn-print { background: #1d4ed8; color: #ffffff; }
+    .btn-close { background: #e2e8f0; color: #0f172a; }
+    @media print {
+        body { background: #ffffff; padding: 0; }
+        .actions { display: none !important; }
+        .sheet { box-shadow: none; border: none; border-radius: 0; max-width: 100%; }
+    }
+</style>
+</head>
+<body>
+    <div class="actions">
+        <button class="btn btn-close" onclick="window.close()">Close</button>
+        <button class="btn btn-print" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+    <div class="sheet">
+        <div class="hdr">
+            <div class="hdr-left">
+                <img src="${origin}logo2.png" alt="Das Enterprise" class="hdr-logo" onerror="this.style.display='none'">
+                <div>
+                    <h1>Das Enterprise</h1>
+                    <p>Building Materials, Plumbing &amp; Hardware</p>
+                    <p>Tentultala Bazar, Maldaha, Baratala, Khejuri, 721431</p>
+                </div>
+            </div>
+            <div class="hdr-right">
+                <span class="badge">Material Enquiry Slip</span><br>
+                <strong>GSTIN:</strong> 19CADPD7522D1Z1<br>
+                <strong>Call:</strong> +91 89271 47888<br>
+                <strong>WhatsApp:</strong> +91 86701 97271
+            </div>
+        </div>
+        <div class="body">
+            <div class="meta-grid">
+                <div class="box">
+                    <h3>Customer / Enquirer Details</h3>
+                    <div><strong>Name:</strong> ${escHtml(customer.name)}</div>
+                    <div><strong>Contact:</strong> ${escHtml(customer.phone)}</div>
+                    <div><strong>Address:</strong> ${escHtml(customer.area)}</div>
+                </div>
+                <div class="box">
+                    <h3>Slip Information</h3>
+                    <div><strong>Slip No.:</strong> ${slipNo}</div>
+                    <div><strong>Date:</strong> ${dateStr}</div>
+                    <div><strong>Time:</strong> ${timeStr}</div>
+                </div>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width:55px;text-align:center;">Sl.</th>
+                        <th>Product / Material</th>
+                        <th>Brand / Size Details</th>
+                        <th style="width:75px;text-align:center;">Qty</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    ${rowsHtml}
+                    <tr class="tot-row">
+                        <td colspan="3" style="text-align:right;">Total Items (${enquiryList.length} types)</td>
+                        <td style="text-align:center;">${totalQty}</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="note">
+                <strong>Note:</strong> This is a Material Enquiry Slip (not a tax invoice). Please show this slip at Das Enterprise, Tentultala Bazar, or share it on WhatsApp (+91 86701 97271) for today's best rates &amp; availability.
+            </div>
+            <div class="foot">
+                <span>Proprietor: Debasis Goutam Das</span>
+                <span>Payment Modes: Cash • UPI • Bank Transfer</span>
+            </div>
+        </div>
+    </div>
+    <script>window.onload = function(){ setTimeout(function(){ window.print(); }, 350); };<\/script>
+</body>
+</html>`;
+
+            const win = window.open('', '_blank', 'width=860,height=780');
+            if (win) {
+                win.document.open();
+                win.document.write(slipHtml);
+                win.document.close();
+            } else {
+                // Fallback: download as printable HTML file if popup blocked
+                const blob = new Blob([slipHtml], { type: 'text/html;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `Das_Enterprise_Enquiry_${slipNo}.html`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                setTimeout(() => URL.revokeObjectURL(url), 1000);
+                showToast(currentLang === 'en' ? 'Enquiry slip downloaded!' : 'এনকোয়ারি স্লিপ ডাউনলোড হয়েছে!');
+            }
         }
 
         // ScrollSpy Active Nav Highlighting
@@ -4408,6 +4765,148 @@ I would like to enquire about the current rates & availability for this material
             document.getElementById('catalogue').scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
 
+    </script>
+    <!-- PWA Floating Bottom Install Banner (Auto-shows when browser supports 1-tap install) -->
+    <div id="pwaInstallBanner" class="hidden fixed bottom-4 left-3 right-3 sm:left-auto sm:right-5 sm:max-w-sm z-40 bg-slate-950/95 backdrop-blur-md text-white p-4 rounded-2xl shadow-2xl border border-amber-400/40 transition-all duration-300">
+        <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-xl bg-white p-1.5 shrink-0 flex items-center justify-center shadow-sm">
+                <img src="logo2.png" alt="Das Enterprise App" class="w-full h-full object-contain">
+            </div>
+            <div class="flex-1 min-w-0">
+                <h4 class="font-display font-extrabold text-sm text-white leading-tight" data-en="Install Das Enterprise App" data-bn="Das Enterprise অ্যাপ ইনস্টল করুন">Install Das Enterprise App</h4>
+                <p class="text-[11px] text-slate-300 mt-0.5 leading-snug" data-en="Quick access to 40+ categories &amp; WhatsApp rates from your home screen." data-bn="হোম স্ক্রিন থেকে সরাসরি ৪০+ পণ্য ও আজকের দাম দেখুন।">Quick access to 40+ categories &amp; WhatsApp rates from your home screen.</p>
+            </div>
+            <button onclick="dismissPwaBanner()" class="text-slate-400 hover:text-white p-1 text-sm shrink-0" aria-label="Dismiss"><i class="fas fa-xmark"></i></button>
+        </div>
+        <div class="flex items-center justify-end gap-2 mt-3 pt-2.5 border-t border-white/10">
+            <button onclick="dismissPwaBanner()" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition" data-en="Later" data-bn="পরে">Later</button>
+            <button onclick="triggerPwaInstall()" class="px-4 py-1.5 rounded-lg bg-gradient-to-r from-amber-500 to-amber-400 hover:from-amber-400 hover:to-amber-300 text-slate-950 text-xs font-extrabold flex items-center gap-1.5 shadow-sm transition">
+                <i class="fas fa-download"></i>
+                <span data-en="Install Now" data-bn="এখনই ইনস্টল করুন">Install Now</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Step-by-Step Install App Guide Modal (Fallback for iOS Safari / Manual Install) -->
+    <div id="installGuideModal" onclick="if(event.target.id==='installGuideModal') closeInstallGuide()" class="fixed inset-0 z-[75] hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
+        <div class="modal-animate bg-white w-full max-w-md rounded-3xl shadow-2xl border border-slate-200 overflow-hidden" onclick="event.stopPropagation()">
+            <div class="px-6 py-4 bg-gradient-to-r from-slate-950 via-[#0f1c3f] to-slate-950 text-white flex items-center justify-between border-b border-amber-400/20">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-white p-1 flex items-center justify-center shrink-0">
+                        <img src="logo2.png" alt="Das Enterprise" class="w-full h-full object-contain">
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-amber-400 block" data-en="Add to Home Screen" data-bn="হোম স্ক্রিনে সেভ করুন">Add to Home Screen</span>
+                        <h3 class="font-display font-extrabold text-base sm:text-lg leading-tight" data-en="Install Das Enterprise App" data-bn="Das Enterprise অ্যাপ ইনস্টল করুন">Install Das Enterprise App</h3>
+                    </div>
+                </div>
+                <button onclick="closeInstallGuide()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition"><i class="fas fa-xmark"></i></button>
+            </div>
+            <div class="p-6 space-y-4 text-xs sm:text-sm text-slate-700">
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
+                    <div class="font-extrabold text-slate-950 flex items-center gap-2">
+                        <i class="fab fa-android text-emerald-600 text-base"></i>
+                        <span data-en="Android (Chrome Browser)" data-bn="অ্যান্ড্রয়েড (Chrome ব্রাউজার)">Android (Chrome Browser)</span>
+                    </div>
+                    <ol class="list-decimal list-inside space-y-1 text-xs text-slate-600 leading-relaxed">
+                        <li data-en="Tap the three dots (⋮) at the top-right corner of Chrome." data-bn="Chrome-এর উপরে ডানদিকে তিনটি ডট (⋮) মেনুতে ট্যাপ করুন।">Tap the three dots (⋮) at the top-right corner of Chrome.</li>
+                        <li data-en="Select 'Add to Home screen' or 'Install app'." data-bn="'Add to Home screen' অথবা 'Install app' সিলেক্ট করুন।">Select 'Add to Home screen' or 'Install app'.</li>
+                        <li data-en="Tap 'Install' — the Das Enterprise icon will appear on your home screen." data-bn="'Install'-এ ট্যাপ করলেই ফোনের হোম স্ক্রিনে অ্যাপ আইকন চলে আসবে।">Tap 'Install' — the Das Enterprise icon will appear on your home screen.</li>
+                    </ol>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
+                    <div class="font-extrabold text-slate-950 flex items-center gap-2">
+                        <i class="fab fa-apple text-slate-900 text-base"></i>
+                        <span data-en="iPhone / iPad (Safari)" data-bn="আইফোন / আইপ্যাড (Safari)">iPhone / iPad (Safari)</span>
+                    </div>
+                    <ol class="list-decimal list-inside space-y-1 text-xs text-slate-600 leading-relaxed">
+                        <li data-en="Tap the Share icon (□↑) at the bottom of Safari." data-bn="Safari-র নিচে Share আইকনে (□↑) ট্যাপ করুন।">Tap the Share icon (□↑) at the bottom of Safari.</li>
+                        <li data-en="Scroll down and tap 'Add to Home Screen'." data-bn="নিচে স্ক্রল করে 'Add to Home Screen'-এ ট্যাপ করুন।">Scroll down and tap 'Add to Home Screen'.</li>
+                        <li data-en="Tap 'Add' at the top right." data-bn="উপরে ডানদিকে 'Add'-এ ট্যাপ করুন।">Tap 'Add' at the top right.</li>
+                    </ol>
+                </div>
+            </div>
+            <div class="px-6 py-3.5 bg-slate-50 border-t border-slate-200 flex justify-end">
+                <button onclick="closeInstallGuide()" class="bg-slate-950 hover:bg-slate-800 text-white text-xs font-bold px-5 py-2.5 rounded-xl transition" data-en="Got It" data-bn="ঠিক আছে">Got It</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ===== PWA Service Worker & Install Prompt Handling =====
+        let deferredPwaPrompt = null;
+
+        function isAppInstalled() {
+            return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+        }
+
+        function hideInstallButtons() {
+            const navBtn = document.getElementById('navInstallBtn');
+            const drawerBtn = document.getElementById('drawerInstallBtn');
+            const banner = document.getElementById('pwaInstallBanner');
+            if (navBtn) navBtn.classList.add('hidden');
+            if (drawerBtn) drawerBtn.classList.add('hidden');
+            if (banner) banner.classList.add('hidden');
+        }
+
+        if (isAppInstalled()) {
+            document.addEventListener('DOMContentLoaded', hideInstallButtons);
+        }
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPwaPrompt = e;
+            if (!isAppInstalled() && !sessionStorage.getItem('das_pwa_dismissed')) {
+                const banner = document.getElementById('pwaInstallBanner');
+                if (banner) banner.classList.remove('hidden');
+            }
+        });
+
+        window.addEventListener('appinstalled', () => {
+            deferredPwaPrompt = null;
+            hideInstallButtons();
+            showToast(currentLang === 'en' ? 'Das Enterprise App installed!' : 'Das Enterprise অ্যাপ ইনস্টল হয়েছে!');
+        });
+
+        async function triggerPwaInstall() {
+            const banner = document.getElementById('pwaInstallBanner');
+            if (banner) banner.classList.add('hidden');
+
+            if (deferredPwaPrompt) {
+                deferredPwaPrompt.prompt();
+                const { outcome } = await deferredPwaPrompt.userChoice;
+                deferredPwaPrompt = null;
+                if (outcome === 'accepted') {
+                    hideInstallButtons();
+                }
+            } else {
+                const modal = document.getElementById('installGuideModal');
+                if (modal) {
+                    modal.classList.remove('hidden');
+                    modal.classList.add('flex');
+                }
+            }
+        }
+
+        function dismissPwaBanner() {
+            const banner = document.getElementById('pwaInstallBanner');
+            if (banner) banner.classList.add('hidden');
+            try { sessionStorage.setItem('das_pwa_dismissed', '1'); } catch (e) {}
+        }
+
+        function closeInstallGuide() {
+            const modal = document.getElementById('installGuideModal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js').catch(() => {});
+            });
+        }
     </script>
 </body>
 </html>
