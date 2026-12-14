@@ -308,7 +308,7 @@
     <!-- Opening Animation Splash Screen -->
     <div id="openingSplash" aria-hidden="true">
         <div class="splash-logo-wrap w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-white p-2.5 flex items-center justify-center mb-5 border-2 border-amber-400/50">
-            <img src="logo2.png" alt="Das Enterprise" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <img src="logo2.png" alt="Das Enterprise" class="w-full h-full object-contain" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
             <span class="hidden w-full h-full rounded-2xl bg-slate-900 text-amber-400 font-display font-extrabold text-3xl items-center justify-center">DE</span>
         </div>
         <h2 class="splash-title font-display text-3xl sm:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-amber-200 to-amber-400">
@@ -350,7 +350,7 @@
         <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 flex justify-between items-center gap-2">
             <a href="#home" class="flex items-center gap-2 sm:gap-3 group min-w-0 flex-1 md:flex-none">
                 <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden bg-white border border-slate-200 flex items-center justify-center shadow-sm shrink-0 group-hover:border-amber-400 transition">
-                    <img src="logo2.png" alt="Das Enterprise Logo" class="w-full h-full object-contain p-1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img src="logo2.png" alt="Das Enterprise Logo" class="w-full h-full object-contain p-1" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                     <span class="hidden w-full h-full bg-slate-900 text-amber-400 font-extrabold text-sm items-center justify-center">DE</span>
                 </div>
                 <div class="min-w-0">
@@ -463,9 +463,9 @@
                             <i class="fab fa-whatsapp text-emerald-400 text-lg"></i>
                             <span data-en="Get Today's Rate" data-bn="আজকের দাম জানুন">Get Today's Rate</span>
                         </a>
-                        <a href="#promo-video" onclick="startPromoPlayback()" class="bg-blue-600/25 hover:bg-blue-600/40 backdrop-blur-md border border-blue-400/40 text-blue-100 font-bold px-5 py-3.5 rounded-xl transition flex items-center gap-2 text-sm">
+                        <a href="#store-video" onclick="startStoreVideoPlayback()" class="bg-blue-600/25 hover:bg-blue-600/40 backdrop-blur-md border border-blue-400/40 text-blue-100 font-bold px-5 py-3.5 rounded-xl transition flex items-center gap-2 text-sm">
                             <i class="fas fa-circle-play text-amber-400 text-base"></i>
-                            <span data-en="Watch Promo" data-bn="প্রোমো ভিডিও">Watch Promo</span>
+                            <span data-en="Explore Products Video" data-bn="পণ্যের ভিডিও দেখুন">Explore Products Video</span>
                         </a>
                     </div>
 
@@ -494,45 +494,77 @@
                     </div>
                 </div>
 
-                <!-- Right Flagship Glass Product Stage -->
+                <!-- Right Top AI Promo Showcase (promo.webm + 60fps AI Motion Reel) -->
                 <div class="lg:col-span-6">
-                    <div class="bg-white/5 backdrop-blur-xl border border-white/15 rounded-3xl p-4 sm:p-5 shadow-2xl">
-                        <div class="flex items-center justify-between mb-4 px-1">
-                            <span class="text-xs font-extrabold uppercase tracking-widest text-amber-300 flex items-center gap-2">
+                    <div class="bg-white/5 backdrop-blur-xl border border-amber-400/30 rounded-3xl p-3.5 sm:p-4 shadow-2xl">
+                        <div class="flex items-center justify-between mb-3 px-1">
+                            <span class="text-[11px] sm:text-xs font-extrabold uppercase tracking-widest text-amber-300 flex items-center gap-2">
                                 <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
-                                <span data-en="Top Showroom Picks" data-bn="সেরা ও জনপ্রিয় পণ্য">Top Showroom Picks</span>
+                                <span data-en="Das Enterprise • AI Promo" data-bn="দাস এন্টারপ্রাইজ • এআই প্রোমো">Das Enterprise • AI Promo</span>
                             </span>
-                            <span class="text-[11px] text-slate-400 font-semibold" data-en="Tap any card" data-bn="কার্ডে ক্লিক করুন">Tap any card</span>
+                            <a href="#store-video" onclick="startStoreVideoPlayback()" class="text-[11px] text-sky-300 hover:text-amber-300 font-bold inline-flex items-center gap-1 transition">
+                                <span data-en="Explore Products" data-bn="পণ্য দেখুন">Explore Products</span>
+                                <i class="fas fa-arrow-down text-[10px]"></i>
+                            </a>
                         </div>
-                        <div class="grid grid-cols-2 gap-3.5 sm:gap-4 items-stretch">
-                            <div onclick="openModal('cements')" class="float-card-1 cursor-pointer bg-white rounded-2xl p-3.5 shadow-lg hover:shadow-blue-500/25 border-2 border-transparent hover:border-amber-400 transition group flex flex-col justify-between h-full">
-                                <div class="flex-1 flex items-center justify-center mb-2.5 bg-slate-50 rounded-2xl p-1.5 overflow-hidden">
-                                    <img src="a.jpg" alt="Cements" class="max-h-36 sm:max-h-40 w-auto max-w-full h-auto rounded-xl group-hover:scale-105 transition duration-300 block">
+
+                        <!-- Top-Right 16:9 AI Promo Cinema Frame -->
+                        <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-[#040814] border border-white/15 shadow-xl">
+                            <video id="aiPromoVideo" class="hidden w-full h-full object-cover" autoplay muted loop playsinline preload="metadata" poster="og-preview.jpg">
+                                <source src="promo.webm" type="video/webm">
+                            </video>
+
+                            <!-- 60fps Canvas AI Promo Reel (Runs seamlessly if promo.webm is loading or unavailable) -->
+                            <div id="promoCanvasWrap" class="w-full h-full relative select-none">
+                                <canvas id="promoShowroomCanvas" width="1280" height="720" class="w-full h-full object-cover block"></canvas>
+
+                                <button id="promoBigPlayBtn" onclick="togglePromoCanvasPlay()" aria-label="Play AI Promo" class="hidden absolute inset-0 z-20 bg-slate-950/45 backdrop-blur-[2px] flex items-center justify-center transition">
+                                    <span class="w-14 h-14 rounded-full bg-gradient-to-r from-amber-500 to-amber-400 text-slate-950 flex items-center justify-center text-xl shadow-2xl">
+                                        <i class="fas fa-play ml-0.5"></i>
+                                    </span>
+                                </button>
+
+                                <div class="absolute bottom-0 inset-x-0 z-20 bg-gradient-to-t from-slate-950/95 via-slate-950/65 to-transparent px-3 pt-5 pb-2.5">
+                                    <div id="promoScrubber" onclick="seekPromoCanvas(event)" class="w-full h-1.5 bg-white/20 rounded-full overflow-hidden cursor-pointer mb-2">
+                                        <div id="promoProgressFill" class="h-full bg-gradient-to-r from-blue-500 via-amber-400 to-emerald-400 rounded-full" style="width: 0%"></div>
+                                    </div>
+                                    <div class="flex items-center justify-between text-white text-[11px]">
+                                        <div class="flex items-center gap-2">
+                                            <button onclick="togglePromoCanvasPlay()" class="w-7 h-7 rounded-lg bg-white/15 hover:bg-amber-400 hover:text-slate-950 flex items-center justify-center transition" aria-label="Play or Pause">
+                                                <i id="promoPlayIcon" class="fas fa-pause text-[10px]"></i>
+                                            </button>
+                                            <span id="promoTimeLabel" class="font-mono text-[10px] text-slate-300">00:00 / 00:20</span>
+                                        </div>
+                                        <div class="flex items-center gap-1">
+                                            <button onclick="jumpPromoScene(0)" data-scene="0" class="promo-scene-btn px-2 py-0.5 rounded text-[10px] font-bold bg-amber-400 text-slate-950 transition">1</button>
+                                            <button onclick="jumpPromoScene(1)" data-scene="1" class="promo-scene-btn px-2 py-0.5 rounded text-[10px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition">2</button>
+                                            <button onclick="jumpPromoScene(2)" data-scene="2" class="promo-scene-btn px-2 py-0.5 rounded text-[10px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition">3</button>
+                                            <button onclick="jumpPromoScene(3)" data-scene="3" class="promo-scene-btn px-2 py-0.5 rounded text-[10px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition">4</button>
+                                            <button onclick="jumpPromoScene(4)" data-scene="4" class="promo-scene-btn px-2 py-0.5 rounded text-[10px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition">5</button>
+                                        </div>
+                                    </div>
                                 </div>
-                                <span class="text-xs sm:text-sm font-extrabold text-slate-950 block" data-en="Cements" data-bn="সিমেন্ট">Cements</span>
-                                <span class="text-[11px] text-slate-500 block truncate">Ambuja, UltraTech, ACC</span>
                             </div>
-                            <div onclick="openModal('tmt')" class="float-card-2 cursor-pointer bg-white rounded-2xl p-3.5 shadow-lg hover:shadow-amber-500/25 border-2 border-transparent hover:border-blue-500 transition group flex flex-col justify-between h-full">
-                                <div class="flex-1 flex items-center justify-center mb-2.5 bg-slate-50 rounded-2xl p-1.5 overflow-hidden">
-                                    <img src="tata.jpg" alt="TMT Bars" class="max-h-36 sm:max-h-40 w-auto max-w-full h-auto rounded-xl group-hover:scale-105 transition duration-300 block">
-                                </div>
-                                <span class="text-xs sm:text-sm font-extrabold text-slate-950 block" data-en="TMT Bars" data-bn="টিএমটি বার">TMT Bars</span>
-                                <span class="text-[11px] text-slate-500 block truncate">Tata, Adhunik, JSW One</span>
-                            </div>
-                            <div onclick="openModal('water_tanks')" class="float-card-2 cursor-pointer bg-white rounded-2xl p-3.5 shadow-lg hover:shadow-amber-500/25 border-2 border-transparent hover:border-blue-500 transition group flex flex-col justify-between h-full">
-                                <div class="flex-1 flex items-center justify-center mb-2.5 bg-slate-50 rounded-2xl p-1.5 overflow-hidden">
-                                    <img src="tank.jpg" alt="Water Tanks" class="max-h-36 sm:max-h-40 w-auto max-w-full h-auto rounded-xl group-hover:scale-105 transition duration-300 block">
-                                </div>
-                                <span class="text-xs sm:text-sm font-extrabold text-slate-950 block" data-en="Water Tanks" data-bn="ওয়াটার ট্যাংক">Water Tanks</span>
-                                <span class="text-[11px] text-slate-500 block truncate">Supreme, Skipper, P4</span>
-                            </div>
-                            <div onclick="openModal('commode')" class="float-card-1 cursor-pointer bg-white rounded-2xl p-3.5 shadow-lg hover:shadow-blue-500/25 border-2 border-transparent hover:border-amber-400 transition group flex flex-col justify-between h-full">
-                                <div class="flex-1 flex items-center justify-center mb-2.5 bg-slate-50 rounded-2xl p-1.5 overflow-hidden">
-                                    <img src="jaq.jpg" alt="Sanitaryware" class="max-h-36 sm:max-h-40 w-auto max-w-full h-auto rounded-xl group-hover:scale-105 transition duration-300 block">
-                                </div>
-                                <span class="text-xs sm:text-sm font-extrabold text-slate-950 block" data-en="Sanitaryware" data-bn="স্যানিটারি সামগ্রী">Sanitaryware</span>
-                                <span class="text-[11px] text-slate-500 block truncate">Jaquar, Hindware, Altra</span>
-                            </div>
+                        </div>
+
+                        <!-- Compact Quick-Tap Top Categories Strip below Top-Right Video -->
+                        <div class="grid grid-cols-4 gap-2 mt-3">
+                            <button onclick="openModal('cements')" class="bg-white/10 hover:bg-white/15 border border-white/10 hover:border-amber-400/50 rounded-xl p-2 text-center transition">
+                                <span class="text-[11px] font-extrabold text-white block truncate" data-en="Cements" data-bn="সিমেন্ট">Cements</span>
+                                <span class="text-[9px] text-amber-300 block truncate">9 Brands</span>
+                            </button>
+                            <button onclick="openModal('tmt')" class="bg-white/10 hover:bg-white/15 border border-white/10 hover:border-amber-400/50 rounded-xl p-2 text-center transition">
+                                <span class="text-[11px] font-extrabold text-white block truncate" data-en="TMT Bars" data-bn="টিএমটি রড">TMT Bars</span>
+                                <span class="text-[9px] text-sky-300 block truncate">Tata • JSW</span>
+                            </button>
+                            <button onclick="openModal('water_tanks')" class="bg-white/10 hover:bg-white/15 border border-white/10 hover:border-amber-400/50 rounded-xl p-2 text-center transition">
+                                <span class="text-[11px] font-extrabold text-white block truncate" data-en="Tanks" data-bn="ট্যাংক">Tanks</span>
+                                <span class="text-[9px] text-emerald-300 block truncate">200–1000L</span>
+                            </button>
+                            <button onclick="openModal('commode')" class="bg-white/10 hover:bg-white/15 border border-white/10 hover:border-amber-400/50 rounded-xl p-2 text-center transition">
+                                <span class="text-[11px] font-extrabold text-white block truncate" data-en="Sanitary" data-bn="স্যানিটারি">Sanitary</span>
+                                <span class="text-[9px] text-purple-300 block truncate">Jaquar</span>
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -618,91 +650,6 @@
         </div>
     </section>
 
-    <!-- AI Showroom Video Showcase Section -->
-    <section id="promo-video" class="py-12 sm:py-16 bg-gradient-to-b from-white via-slate-50/80 to-transparent border-b border-slate-200/70">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
-                <div>
-                    <span class="inline-flex items-center gap-2 text-blue-700 font-extrabold text-xs uppercase tracking-widest">
-                        <i class="fas fa-film text-amber-500"></i>
-                        <span data-en="AI Showroom Tour" data-bn="এআই শোরুম প্রোমো ভিডিও">AI Showroom Tour</span>
-                    </span>
-                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-950 mt-1" data-en="Experience Das Enterprise in Motion" data-bn="এক নজরে দেখুন আমাদের ডিজিটাল শোরুম">Experience Das Enterprise in Motion</h2>
-                </div>
-                <div class="flex flex-wrap items-center gap-2">
-                    <label class="cursor-pointer inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 text-xs font-bold px-3.5 py-2 rounded-xl shadow-2xs transition" title="Preview your own MP4/WebM AI video locally">
-                        <i class="fas fa-upload text-blue-600"></i>
-                        <span data-en="Preview Custom Video" data-bn="নিজের ভিডিও চালান">Preview Custom Video</span>
-                        <input type="file" accept="video/*" onchange="previewCustomPromoVideo(event)" class="hidden">
-                    </label>
-                    <a href="https://wa.me/918670197271" target="_blank" class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold px-4 py-2 rounded-xl shadow-sm transition">
-                        <i class="fab fa-whatsapp text-sm"></i>
-                        <span data-en="Ask Rate on WhatsApp" data-bn="হোয়াটসঅ্যাপে দাম জানুন">Ask Rate on WhatsApp</span>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Widescreen Cinema Frame -->
-            <div class="rounded-3xl overflow-hidden bg-[#040814] border-2 border-slate-800/90 shadow-2xl relative group">
-                <div class="relative w-full aspect-video bg-[#040814] overflow-hidden">
-                    <!-- Mode A: Native Video (plays promo.mp4 / promo.webm or user-selected file if available) -->
-                    <video id="promoNativeVideo" class="hidden w-full h-full object-cover" playsinline muted loop controls poster="og-preview.jpg">
-                        <source src="promo.mp4" type="video/mp4">
-                        <source src="promo.webm" type="video/webm">
-                    </video>
-
-                    <!-- Mode B: Built-in 60fps Interactive AI Showroom Motion Film (Auto-runs if no MP4/WebM is hosted yet) -->
-                    <div id="promoCanvasWrap" class="w-full h-full relative select-none">
-                        <canvas id="promoShowroomCanvas" width="1280" height="720" class="w-full h-full object-cover block"></canvas>
-
-                        <!-- Top Floating Live Badge -->
-                        <div class="absolute top-3 left-3 sm:top-4 sm:left-4 z-20 flex items-center gap-2 pointer-events-none">
-                            <span class="inline-flex items-center gap-1.5 bg-slate-950/80 backdrop-blur-md border border-amber-400/40 text-amber-300 text-[10px] sm:text-xs font-extrabold px-3 py-1 rounded-full">
-                                <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
-                                <span data-en="AI SHOWROOM REEL • HD" data-bn="এআই শোরুম ভিডিও • HD">AI SHOWROOM REEL • HD</span>
-                            </span>
-                        </div>
-
-                        <!-- Center Big Play Overlay (shown when paused) -->
-                        <button id="promoBigPlayBtn" onclick="togglePromoCanvasPlay()" aria-label="Play AI Showroom Video" class="hidden absolute inset-0 z-20 bg-slate-950/45 backdrop-blur-[2px] flex items-center justify-center transition">
-                            <span class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-amber-500 to-amber-400 text-slate-950 flex items-center justify-center text-2xl sm:text-3xl shadow-2xl shadow-amber-500/40 hover:scale-110 transition">
-                                <i class="fas fa-play ml-1"></i>
-                            </span>
-                        </button>
-
-                        <!-- Bottom Cinema Control Bar -->
-                        <div class="absolute bottom-0 inset-x-0 z-20 bg-gradient-to-t from-slate-950/95 via-slate-950/75 to-transparent px-3.5 sm:px-6 pt-8 pb-3 sm:pb-4">
-                            <!-- Clickable Progress Scrubber -->
-                            <div id="promoScrubber" onclick="seekPromoCanvas(event)" class="w-full h-1.5 sm:h-2 bg-white/20 rounded-full overflow-hidden cursor-pointer mb-2.5">
-                                <div id="promoProgressFill" class="h-full bg-gradient-to-r from-blue-500 via-amber-400 to-emerald-400 rounded-full" style="width: 0%"></div>
-                            </div>
-                            <div class="flex items-center justify-between gap-2 text-white text-xs">
-                                <div class="flex items-center gap-2 sm:gap-3">
-                                    <button onclick="togglePromoCanvasPlay()" class="w-8 h-8 rounded-lg bg-white/15 hover:bg-amber-400 hover:text-slate-950 flex items-center justify-center transition" aria-label="Play or Pause">
-                                        <i id="promoPlayIcon" class="fas fa-pause text-xs"></i>
-                                    </button>
-                                    <button onclick="restartPromoCanvas()" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center transition" aria-label="Restart" title="Replay">
-                                        <i class="fas fa-rotate-right text-xs"></i>
-                                    </button>
-                                    <span id="promoTimeLabel" class="font-mono text-[11px] sm:text-xs text-slate-300">00:00 / 00:20</span>
-                                </div>
-
-                                <!-- Scene Chapter Pills -->
-                                <div class="hidden sm:flex items-center gap-1.5">
-                                    <button onclick="jumpPromoScene(0)" data-scene="0" class="promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-amber-400 text-slate-950 transition">1. Intro</button>
-                                    <button onclick="jumpPromoScene(1)" data-scene="1" class="promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition">2. Cement &amp; TMT</button>
-                                    <button onclick="jumpPromoScene(2)" data-scene="2" class="promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition">3. Tanks &amp; Pumps</button>
-                                    <button onclick="jumpPromoScene(3)" data-scene="3" class="promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition">4. Sanitaryware</button>
-                                    <button onclick="jumpPromoScene(4)" data-scene="4" class="promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition">5. Visit Khejuri</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Product Catalogue Section -->
     <section id="catalogue" class="py-16 lg:py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -754,7 +701,7 @@
                 <div onclick="openModal('cements')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="a.jpg" alt="Cements" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="a.jpg" alt="Cements" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Cements</span>
@@ -780,7 +727,7 @@
                 <div onclick="openModal('white_cement')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="bia.jpg" alt="White Cement" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="bia.jpg" alt="White Cement" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>White Cement</span>
@@ -806,7 +753,7 @@
                 <div onclick="openModal('cement_chemical')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="conchem.jpg" alt="Cement Chemical" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="conchem.jpg" alt="Cement Chemical" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Cement Chemical</span>
@@ -832,7 +779,7 @@
                 <div onclick="openModal('tmt')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="tata.jpg" alt="TMT Bars" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="tata.jpg" alt="TMT Bars" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>TMT Bars</span>
@@ -858,7 +805,7 @@
                 <div onclick="openModal('wires')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="bw.jpg" alt="Wires (GI & Binding)" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="bw.jpg" alt="Wires (GI & Binding)" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Wires (GI & Binding)</span>
@@ -884,7 +831,7 @@
                 <div onclick="openModal('asbestos')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="asbestos.jpg" alt="Asbestos Sheets" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="asbestos.jpg" alt="Asbestos Sheets" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Asbestos Sheets</span>
@@ -910,7 +857,7 @@
                 <div onclick="openModal('cement_pipes')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="cementpipe.jpg" alt="Cement Pipes" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="cementpipe.jpg" alt="Cement Pipes" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Cement Pipes</span>
@@ -936,7 +883,7 @@
                 <div onclick="openModal('pvc_pipes')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="upvc.jpg" alt="PVC Pipes" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="upvc.jpg" alt="PVC Pipes" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>PVC Pipes</span>
@@ -962,7 +909,7 @@
                 <div onclick="openModal('upvc_fittings')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="elbn.jpg" alt="UPVC Fittings" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="elbn.jpg" alt="UPVC Fittings" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>UPVC Fittings</span>
@@ -988,7 +935,7 @@
                 <div onclick="openModal('cpvc_fittings')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="tgb.jpg" alt="CPVC Fittings" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="tgb.jpg" alt="CPVC Fittings" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>CPVC Fittings</span>
@@ -1014,7 +961,7 @@
                 <div onclick="openModal('swr_fittings')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="sl.jpg" alt="SWR Fittings" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="sl.jpg" alt="SWR Fittings" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>SWR Fittings</span>
@@ -1040,7 +987,7 @@
                 <div onclick="openModal('pvc_asc')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="ttb.jpg" alt="PVC Accessories" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="ttb.jpg" alt="PVC Accessories" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>PVC Accessories</span>
@@ -1066,7 +1013,7 @@
                 <div onclick="openModal('solvent')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="ups.jpg" alt="Solvent" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="ups.jpg" alt="Solvent" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Solvent</span>
@@ -1092,7 +1039,7 @@
                 <div onclick="openModal('suction_pipe')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="suction.jpg" alt="Suction Pipe" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="suction.jpg" alt="Suction Pipe" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Suction Pipe</span>
@@ -1118,7 +1065,7 @@
                 <div onclick="openModal('waste_pipe')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="wps.jpg" alt="Waste Pipe" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="wps.jpg" alt="Waste Pipe" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Waste Pipe</span>
@@ -1144,7 +1091,7 @@
                 <div onclick="openModal('connecting_pipe')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="cps.jpg" alt="Connecting Pipe" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="cps.jpg" alt="Connecting Pipe" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Connecting Pipe</span>
@@ -1170,7 +1117,7 @@
                 <div onclick="openModal('sifon')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="sifon.jpg" alt="Sifon" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="sifon.jpg" alt="Sifon" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Sifon</span>
@@ -1196,7 +1143,7 @@
                 <div onclick="openModal('hdpe')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="hdpe.jpg" alt="HDPE Pipe & Fittings" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="hdpe.jpg" alt="HDPE Pipe & Fittings" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>HDPE Pipe & Fittings</span>
@@ -1222,7 +1169,7 @@
                 <div onclick="openModal('water_pump')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="1.jpg" alt="Water Pump" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="1.jpg" alt="Water Pump" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Water Pump</span>
@@ -1248,7 +1195,7 @@
                 <div onclick="openModal('water_tanks')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="tank.jpg" alt="Water Tanks" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="tank.jpg" alt="Water Tanks" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Water Tanks</span>
@@ -1274,7 +1221,7 @@
                 <div onclick="openModal('taps')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="supreme.jpg" alt="Water Taps" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="supreme.jpg" alt="Water Taps" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Water Taps</span>
@@ -1300,7 +1247,7 @@
                 <div onclick="openModal('commode')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="jaq.jpg" alt="Commode & Asc" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="jaq.jpg" alt="Commode & Asc" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Commode & Asc</span>
@@ -1326,7 +1273,7 @@
                 <div onclick="openModal('pan')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="pan.jpg" alt="Sanitary Pan" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="pan.jpg" alt="Sanitary Pan" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Sanitary Pan</span>
@@ -1352,7 +1299,7 @@
                 <div onclick="openModal('basin_sink')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="kz.jpg" alt="Basin & Sink" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="kz.jpg" alt="Basin & Sink" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Basin & Sink</span>
@@ -1378,7 +1325,7 @@
                 <div onclick="openModal('bathroom_rack')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="rack.png" alt="Bathroom Rack" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="rack.png" alt="Bathroom Rack" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Bathroom Rack</span>
@@ -1404,7 +1351,7 @@
                 <div onclick="openModal('pigments')" data-group="hardware" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="tr.jpg" alt="Pigments" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="tr.jpg" alt="Pigments" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Pigments</span>
@@ -1430,7 +1377,7 @@
                 <div onclick="openModal('cutters')" data-group="hardware" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="diamond.jpg" alt="Cutter Blades" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="diamond.jpg" alt="Cutter Blades" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Cutter Blades</span>
@@ -1456,7 +1403,7 @@
                 <div onclick="openModal('dhalai_polythene')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="dp.jpg" alt="Dhalai Polythene" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="dp.jpg" alt="Dhalai Polythene" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Dhalai Polythene</span>
@@ -1482,7 +1429,7 @@
                 <div onclick="openModal('dhalai_kadhai')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="ck.jpg" alt="Dhalai Kadhai" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="ck.jpg" alt="Dhalai Kadhai" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Dhalai Kadhai</span>
@@ -1508,7 +1455,7 @@
                 <div onclick="openModal('pillar')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="pillar.jpg" alt="Concrete Pillar" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="pillar.jpg" alt="Concrete Pillar" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Concrete Pillar</span>
@@ -1534,7 +1481,7 @@
                 <div onclick="openModal('land_pillar')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="land%20pillar.jpg" alt="Land Boundary Pillar" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="land%20pillar.jpg" alt="Land Boundary Pillar" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Land Boundary Pillar</span>
@@ -1560,7 +1507,7 @@
                 <div onclick="openModal('ventilator')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="ventilator.jpg" alt="Cement Ventilator" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="ventilator.jpg" alt="Cement Ventilator" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Cement Ventilator</span>
@@ -1586,7 +1533,7 @@
                 <div onclick="openModal('rice_drums')" data-group="hardware" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="rice.jpg" alt="Rice Drums" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="rice.jpg" alt="Rice Drums" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Rice Drums</span>
@@ -1612,7 +1559,7 @@
                 <div onclick="openModal('garden_pipe')" data-group="pipes" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="sg.jpg" alt="Garden Pipe" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="sg.jpg" alt="Garden Pipe" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Garden Pipe</span>
@@ -1638,7 +1585,7 @@
                 <div onclick="openModal('sand_stone')" data-group="construction" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="sand.jpg" alt="Sand & Stone Chips" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="sand.jpg" alt="Sand & Stone Chips" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Sand & Stone Chips</span>
@@ -1664,7 +1611,7 @@
                 <div onclick="openModal('cistern_box')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="siss.jpg" alt="Cistern Box" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="siss.jpg" alt="Cistern Box" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Cistern Box</span>
@@ -1690,7 +1637,7 @@
                 <div onclick="openModal('hanger_towel')" data-group="sanitary" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="hanger.jpg" alt="Wall Hanger & Towel Holder" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="hanger.jpg" alt="Wall Hanger & Towel Holder" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Wall Hanger & Towel Holder</span>
@@ -1716,7 +1663,7 @@
                 <div onclick="openModal('nail')" data-group="hardware" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="nail.jpg" alt="Nails" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="nail.jpg" alt="Nails" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Nails</span>
@@ -1742,7 +1689,7 @@
                 <div onclick="openModal('screw_asc')" data-group="hardware" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="screw.jpg" alt="Screw & Bullet" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="screw.jpg" alt="Screw & Bullet" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Screw & Bullet</span>
@@ -1768,7 +1715,7 @@
                 <div onclick="openModal('metal_net')" data-group="hardware" class="cat-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-[0_4px_14px_rgba(15,23,42,0.05)] hover:border-blue-500/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full">
                     <div class="flex-1 flex flex-col">
                         <div class="studio-stage border-b border-slate-100 p-2.5 sm:p-3 flex-1 flex items-center justify-center relative overflow-hidden">
-                            <img src="net.jpg" alt="Metal Net" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="net.jpg" alt="Metal Net" class="max-h-44 sm:max-h-48 w-auto max-w-full h-auto rounded-2xl group-hover:scale-105 transition-transform duration-500 relative z-10 block" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400 text-xs relative z-10">
                                 <i class="fas fa-box-open text-2xl mb-1"></i>
                                 <span>Metal Net</span>
@@ -1853,6 +1800,36 @@
         </div>
     </div>
 
+    <!-- Middle Store Video Showcase Section (vide.mp4 - Soundless) -->
+    <section id="store-video" class="py-14 sm:py-16 bg-gradient-to-b from-slate-100/80 via-white to-slate-100/70 border-t border-slate-200/80">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+                <div>
+                    <span class="inline-flex items-center gap-2 text-blue-700 font-extrabold text-xs uppercase tracking-widest">
+                        <i class="fas fa-video text-amber-500"></i>
+                        <span data-en="Explore Products" data-bn="পণ্যসমূহ দেখুন">Explore Products</span>
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-950 mt-1" data-en="Explore Products in Motion" data-bn="এক নজরে Das Enterprise-এর পণ্যসমূহ">Explore Products in Motion</h2>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-1" data-en="Tentultala Bazar, Maldaha, Baratala, Khejuri • Genuine Building Materials &amp; Hardware" data-bn="তেঁতুলতলা বাজার, মালদহ, বরাতলা, খেজুরী • আসল নির্মাণ সামগ্রী ও হার্ডওয়্যার">
+                        Tentultala Bazar, Maldaha, Baratala, Khejuri • Genuine Building Materials &amp; Hardware
+                    </p>
+                </div>
+                <a href="https://wa.me/918670197271" target="_blank" class="self-start sm:self-auto inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-extrabold px-5 py-3 rounded-xl shadow-md transition">
+                    <i class="fab fa-whatsapp text-base"></i>
+                    <span data-en="Enquire on WhatsApp" data-bn="হোয়াটসঅ্যাপে জিজ্ঞাসা করুন">Enquire on WhatsApp</span>
+                </a>
+            </div>
+
+            <div class="rounded-3xl overflow-hidden bg-[#040814] border-2 border-slate-800/90 shadow-2xl relative">
+                <div class="relative w-full aspect-video bg-[#040814] overflow-hidden">
+                    <video id="storeTourVideo" class="w-full h-full object-cover block" autoplay muted loop playsinline controls controlsList="nodownload" preload="metadata" poster="og-preview.jpg">
+                        <source src="vide.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Dedicated Google Reviews 4.1 Star Section -->
     <section id="reviews" class="py-16 bg-gradient-to-b from-slate-100/70 to-white border-t border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1926,7 +1903,7 @@
                         <!-- Scan QR to Review Box (Large Scannable Display) -->
                         <div class="mt-6 pt-5 border-t border-slate-100 flex flex-col sm:flex-row items-center gap-6 bg-slate-50/90 border border-slate-200/80 rounded-2xl p-5 sm:p-6">
                             <div class="w-44 h-44 sm:w-52 sm:h-52 rounded-2xl bg-white border-2 border-blue-200/80 p-2.5 flex items-center justify-center shrink-0 shadow-md overflow-hidden">
-                                <img src="qr.jpg" alt="Scan QR to Review Das Enterprise" onclick="openLightbox('qr.jpg', 'Scan to Review Das Enterprise on Google')" class="w-full h-auto max-h-full object-contain rounded-xl cursor-zoom-in" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <img src="qr.jpg" alt="Scan QR to Review Das Enterprise" onclick="openLightbox('qr.jpg', 'Scan to Review Das Enterprise on Google')" class="w-full h-auto max-h-full object-contain rounded-xl cursor-zoom-in" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                                 <div class="hidden flex-col items-center justify-center text-slate-400 text-xs text-center">
                                     <i class="fas fa-qrcode text-4xl mb-1.5"></i>
                                     <span>qr.jpg</span>
@@ -1961,7 +1938,7 @@
                 <div class="lg:col-span-5">
                     <div class="bg-slate-50 border border-slate-200/90 rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition">
                         <div class="h-72 studio-stage border-b border-slate-200/80 p-3 flex items-center justify-center relative overflow-hidden">
-                            <img src="das.jpg" alt="Debasis Goutam Das - Proprietor" class="w-full h-full object-contain cursor-zoom-in" onclick="openLightbox('das.jpg', 'Debasis Goutam Das — Proprietor, Das Enterprise')" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <img src="das.jpg" alt="Debasis Goutam Das - Proprietor" class="w-full h-full object-contain cursor-zoom-in" onclick="openLightbox('das.jpg', 'Debasis Goutam Das — Proprietor, Das Enterprise')" onerror="this.style.display='none'; if(this.nextElementSibling)this.nextElementSibling.style.display='flex';">
                             <div class="hidden flex-col items-center justify-center text-slate-400">
                                 <i class="fas fa-user-tie text-5xl mb-2"></i>
                                 <span class="text-xs font-semibold">das.jpg</span>
@@ -2545,7 +2522,7 @@
             }
             const encodedSrc = encodeURI(src);
             return `
-                <img src="${encodedSrc}" alt="${altText}" onclick="openLightbox('${encodedSrc}', '${escJs(altText)}')" title="Click to view full image" class="max-h-48 w-auto max-w-full h-auto rounded-2xl cursor-zoom-in block" onerror="if(!this.dataset.triedRaw){this.dataset.triedRaw='1';this.src='${src}';}else{this.style.display='none';this.nextElementSibling.style.display='flex';}">
+                <img src="${encodedSrc}" alt="${altText}" onclick="openLightbox('${encodedSrc}', '${escJs(altText)}')" title="Click to view full image" class="max-h-48 w-auto max-w-full h-auto rounded-2xl cursor-zoom-in block" onerror="if(!this.dataset.triedRaw){this.dataset.triedRaw='1';this.src='${src}';}else{this.style.display='none';if(this.nextElementSibling)this.nextElementSibling.style.display='flex';}">
                 <div class="hidden flex-col items-center justify-center text-slate-400 p-4 text-center">
                     <i class="fas fa-image text-2xl mb-1"></i>
                     <span class="text-[11px] font-semibold text-slate-500">${fallbackLabel}</span>
@@ -4397,14 +4374,10 @@
             const scrollTop = window.scrollY;
             const docHeight = document.documentElement.scrollHeight - window.innerHeight;
             const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-            document.getElementById('scrollProgress').style.width = pct + '%';
+            const spEl = document.getElementById('scrollProgress'); if (spEl) spEl.style.width = pct + '%';
 
             const btt = document.getElementById('backToTop');
-            if (scrollTop > 400) {
-                btt.classList.remove('hidden');
-            } else {
-                btt.classList.add('hidden');
-            }
+            if (btt) { if (scrollTop > 400) btt.classList.remove('hidden'); else btt.classList.add('hidden'); }
         });
 
         // Init on Load
@@ -4968,31 +4941,71 @@
             navigator.serviceWorker.register('./sw.js').catch(() => {});
         }
 
-        // ===== AI Showroom Video Showcase Engine (Auto-detects promo.mp4/promo.webm OR runs 60fps Canvas Cinema Reel) =====
-        (function initAiShowroomVideo() {
-            const nativeVid = document.getElementById('promoNativeVideo');
+        // ===== Top-Right AI Promo (promo.webm) & Middle Store Video (vide.mp4) — 100% Soundless =====
+        (function initShowroomVideos() {
+            function lockSoundless(videoEl) {
+                if (!videoEl) return;
+                videoEl.muted = true;
+                videoEl.defaultMuted = true;
+                videoEl.volume = 0;
+            }
+
+            // 1. Middle Section Video: vide.mp4
+            const storeVid = document.getElementById('storeTourVideo');
+            if (storeVid) {
+                lockSoundless(storeVid);
+                storeVid.addEventListener('volumechange', () => {
+                    if (!storeVid.muted || storeVid.volume !== 0) {
+                        lockSoundless(storeVid);
+                    }
+                });
+                storeVid.addEventListener('loadeddata', () => {
+                    lockSoundless(storeVid);
+                    storeVid.play().catch(() => {});
+                });
+            }
+
+            window.startStoreVideoPlayback = function() {
+                if (storeVid) {
+                    lockSoundless(storeVid);
+                    storeVid.play().catch(() => {});
+                }
+            };
+
+            // 2. Top-Right Hero Video: promo.webm (with 60fps AI Canvas Reel fallback)
+            const aiVid = document.getElementById('aiPromoVideo');
             const canvasWrap = document.getElementById('promoCanvasWrap');
             const canvas = document.getElementById('promoShowroomCanvas');
             if (!canvas) return;
             const ctx = canvas.getContext('2d');
 
-            let usingNativeVideo = false;
+            let usingNativeAiVideo = false;
             let isPlaying = true;
             let elapsedSec = 0;
             let lastTs = null;
-            const TOTAL_DUR = 20.0; // 5 scenes x 4 seconds each
+            const TOTAL_DUR = 20.0;
 
-            // Check if promo.mp4 or promo.webm exists on the server
-            if (nativeVid) {
-                nativeVid.addEventListener('loadeddata', () => {
-                    usingNativeVideo = true;
-                    nativeVid.classList.remove('hidden');
+            if (aiVid) {
+                lockSoundless(aiVid);
+                aiVid.addEventListener('loadeddata', () => {
+                    usingNativeAiVideo = true;
+                    lockSoundless(aiVid);
+                    aiVid.classList.remove('hidden');
                     if (canvasWrap) canvasWrap.classList.add('hidden');
-                    nativeVid.play().catch(() => {});
+                    aiVid.play().catch(() => {});
+                });
+                aiVid.addEventListener('volumechange', () => {
+                    if (!aiVid.muted || aiVid.volume !== 0) {
+                        lockSoundless(aiVid);
+                    }
+                });
+                aiVid.addEventListener('error', () => {
+                    usingNativeAiVideo = false;
+                    aiVid.classList.add('hidden');
+                    if (canvasWrap) canvasWrap.classList.remove('hidden');
                 });
             }
 
-            // Preload real showroom photos for the built-in AI Cinema Reel
             const assetFiles = ['logo2.png', 'a.jpg', 'tata.jpg', 'tank.jpg', 'jaq.jpg', '1.jpg'];
             const loadedImgs = {};
             assetFiles.forEach(src => {
@@ -5041,7 +5054,7 @@
                     badgeEn: 'LUXURY BATH & SANITARYWARE',
                     badgeBn: 'আধুনিক বাথরুম ও স্যানিটারি',
                     titleEn: 'Essco by Jaquar & Hindware',
-                    titleBn: 'জাগুয়ার ও হিন্দওয়্যার স্যানিটারি',
+                    titleBn: 'জ্যাকুয়ার ও হিন্দওয়্যার স্যানিটারি',
                     subEn: 'Commodes, Sanitary Pans, Wash Basins, Kitchen Sinks & Designer Taps',
                     subBn: 'কমোড, প্যান, বেসিন, সিংক ও আধুনিক জলের ট্যাপ',
                     accent: '#c084fc',
@@ -5054,7 +5067,7 @@
                     titleEn: 'Visit Tentultala Bazar, Khejuri',
                     titleBn: 'আজই আসুন তেঁতুলতলা বাজার, খেজুরী',
                     subEn: 'Open All 7 Days: 7 AM–1 PM & 4 PM–9 PM  •  Call: +91 89271 47888',
-                    subBn: 'প্রতিদিন খোলা: সকাল ৭–১ ও বিকাল ৪–৯  •  কল: +91 89271 47888',
+                    subBn: 'প্রতিদিন খোলা: সকাল ৭টা – দুপুর ১টা ও বিকাল ৪টা – রাত ৯টা  •  কল করুন: +91 89271 47888',
                     accent: '#34d399',
                     img: 'logo2.png',
                     brands: ['CASH & ALL UPI', 'GST BILLING', 'WHATSAPP: 86701 97271']
@@ -5087,7 +5100,6 @@
                 ctx.translate(cx, cy);
                 ctx.scale(scale, scale);
 
-                // Card shadow & white studio background
                 ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
                 ctx.shadowBlur = 28;
                 ctx.shadowOffsetY = 12;
@@ -5123,7 +5135,6 @@
                 const W = 1280, H = 720;
                 const isEn = (typeof currentLang === 'undefined' || currentLang === 'en');
 
-                // Deep navy architectural gradient background
                 const grad = ctx.createLinearGradient(0, 0, W, H);
                 grad.addColorStop(0, '#040814');
                 grad.addColorStop(0.55, '#0b1736');
@@ -5131,7 +5142,6 @@
                 ctx.fillStyle = grad;
                 ctx.fillRect(0, 0, W, H);
 
-                // Subtle blueprint grid
                 ctx.strokeStyle = 'rgba(148, 163, 184, 0.07)';
                 ctx.lineWidth = 1;
                 for (let gx = 0; gx < W; gx += 56) {
@@ -5141,7 +5151,6 @@
                     ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(W, gy); ctx.stroke();
                 }
 
-                // Floating gold embers
                 particles.forEach((p, idx) => {
                     p.y -= p.s * (dt * 60);
                     if (p.y < -10) p.y = H + 10;
@@ -5159,7 +5168,6 @@
                 const ease = 1 - Math.pow(1 - Math.min(1, localT / 0.75), 3);
                 const sc = scenes[sIdx];
 
-                // Glow behind product showcase
                 const glow = ctx.createRadialGradient(965, 345, 20, 965, 345, 280);
                 glow.addColorStop(0, 'rgba(245, 158, 11, 0.28)');
                 glow.addColorStop(0.5, 'rgba(37, 99, 235, 0.16)');
@@ -5167,12 +5175,10 @@
                 ctx.fillStyle = glow;
                 ctx.fillRect(660, 50, 600, 600);
 
-                // Left side typography with slide-up ease
                 const slideY = (1 - ease) * 32;
                 ctx.save();
                 ctx.globalAlpha = ease;
 
-                // Category Pill
                 const badgeText = isEn ? sc.badgeEn : sc.badgeBn;
                 ctx.font = '800 17px "Plus Jakarta Sans", "Hind Siliguri", sans-serif';
                 const bw = ctx.measureText(badgeText).width + 40;
@@ -5188,24 +5194,20 @@
                 ctx.textBaseline = 'middle';
                 ctx.fillText(badgeText, 92, 151 + slideY);
 
-                // Main Headline
                 const titleText = isEn ? sc.titleEn : sc.titleBn;
                 ctx.fillStyle = '#ffffff';
                 ctx.font = '900 50px Outfit, "Hind Siliguri", sans-serif';
                 ctx.fillText(titleText, 72, 235 + slideY);
 
-                // Accent Bar
                 drawRoundedRect(72, 282 + slideY, 120 * ease, 6, 3);
                 ctx.fillStyle = sc.accent;
                 ctx.fill();
 
-                // Subtitle
                 const subText = isEn ? sc.subEn : sc.subBn;
                 ctx.fillStyle = '#cbd5e1';
                 ctx.font = '600 22px "Plus Jakarta Sans", "Hind Siliguri", sans-serif';
                 ctx.fillText(subText, 72, 336 + slideY);
 
-                // Brand / Highlight Chips
                 let chipX = 72;
                 const chipY = 398 + slideY;
                 ctx.font = '800 15px "Plus Jakarta Sans", sans-serif';
@@ -5224,13 +5226,11 @@
                     }
                 });
 
-                // Store Footer Strip inside Canvas
                 ctx.fillStyle = '#94a3b8';
                 ctx.font = '600 17px "Plus Jakarta Sans", sans-serif';
                 ctx.fillText('Das Enterprise  •  Tentultala Bazar, Khejuri  •  +91 89271 47888', 72, 515);
                 ctx.restore();
 
-                // Right side Ken Burns Product Card(s)
                 const kenBurns = 0.96 + prog * 0.08;
                 if (sc.img2) {
                     drawProductCard(loadedImgs[sc.img], 860, 290, 270, 290, kenBurns, sc.accent);
@@ -5239,7 +5239,6 @@
                     drawProductCard(loadedImgs[sc.img], 965, 335, 370, 370, kenBurns, sc.accent);
                 }
 
-                // Update HTML UI Controls
                 const fillEl = document.getElementById('promoProgressFill');
                 if (fillEl) fillEl.style.width = ((elapsedSec / TOTAL_DUR) * 100).toFixed(1) + '%';
 
@@ -5253,13 +5252,13 @@
                 document.querySelectorAll('.promo-scene-btn').forEach(btn => {
                     const active = Number(btn.getAttribute('data-scene')) === sIdx;
                     btn.className = active
-                        ? 'promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-amber-400 text-slate-950 transition'
-                        : 'promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition';
+                        ? 'promo-scene-btn px-2 py-0.5 rounded text-[10px] font-bold bg-amber-400 text-slate-950 transition'
+                        : 'promo-scene-btn px-2 py-0.5 rounded text-[10px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition';
                 });
             }
 
             function tick(ts) {
-                if (usingNativeVideo) return;
+                if (usingNativeAiVideo) return;
                 if (lastTs === null) lastTs = ts;
                 const dt = Math.min(0.1, (ts - lastTs) / 1000);
                 lastTs = ts;
@@ -5275,17 +5274,8 @@
                 isPlaying = !isPlaying;
                 const icon = document.getElementById('promoPlayIcon');
                 const bigBtn = document.getElementById('promoBigPlayBtn');
-                if (icon) icon.className = isPlaying ? 'fas fa-pause text-xs' : 'fas fa-play text-xs';
+                if (icon) icon.className = isPlaying ? 'fas fa-pause text-[10px]' : 'fas fa-play text-[10px]';
                 if (bigBtn) bigBtn.classList.toggle('hidden', isPlaying);
-            };
-
-            window.restartPromoCanvas = function() {
-                elapsedSec = 0;
-                isPlaying = true;
-                const icon = document.getElementById('promoPlayIcon');
-                const bigBtn = document.getElementById('promoBigPlayBtn');
-                if (icon) icon.className = 'fas fa-pause text-xs';
-                if (bigBtn) bigBtn.classList.add('hidden');
             };
 
             window.jumpPromoScene = function(sceneIndex) {
@@ -5294,7 +5284,7 @@
                 isPlaying = true;
                 const icon = document.getElementById('promoPlayIcon');
                 const bigBtn = document.getElementById('promoBigPlayBtn');
-                if (icon) icon.className = 'fas fa-pause text-xs';
+                if (icon) icon.className = 'fas fa-pause text-[10px]';
                 if (bigBtn) bigBtn.classList.add('hidden');
             };
 
@@ -5304,33 +5294,6 @@
                 const rect = bar.getBoundingClientRect();
                 const ratio = Math.max(0, Math.min(1, (ev.clientX - rect.left) / rect.width));
                 elapsedSec = ratio * TOTAL_DUR;
-            };
-
-            window.startPromoPlayback = function() {
-                if (usingNativeVideo && nativeVid) {
-                    nativeVid.play().catch(() => {});
-                } else {
-                    isPlaying = true;
-                    const icon = document.getElementById('promoPlayIcon');
-                    const bigBtn = document.getElementById('promoBigPlayBtn');
-                    if (icon) icon.className = 'fas fa-pause text-xs';
-                    if (bigBtn) bigBtn.classList.add('hidden');
-                }
-            };
-
-            window.previewCustomPromoVideo = function(ev) {
-                const file = ev.target.files && ev.target.files[0];
-                if (!file || !nativeVid) return;
-                const blobUrl = URL.createObjectURL(file);
-                usingNativeVideo = true;
-                nativeVid.src = blobUrl;
-                nativeVid.muted = false;
-                nativeVid.classList.remove('hidden');
-                if (canvasWrap) canvasWrap.classList.add('hidden');
-                nativeVid.play().catch(() => {});
-                if (typeof showToast === 'function') {
-                    showToast(currentLang === 'en' ? `Playing "${file.name}"` : `"${file.name}" চালু হয়েছে`);
-                }
             };
         })();
 
