@@ -6,8 +6,8 @@
     <title>Das Enterprise | Building Materials, Plumbing &amp; Hardware | Khejuri</title>
     <meta name="description" content="Das Enterprise, Tentultala Bazar, Khejuri — Genuine Cements, TMT Bars, UPVC/CPVC/SWR Pipes &amp; Fittings, Water Tanks, Pumps, Sanitaryware &amp; Hardware at fair market rates.">
     <meta name="theme-color" content="#040814">
-    <link rel="icon" type="image/png" href="logo2.png">
-    <link rel="apple-touch-icon" href="logo2.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+    <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
     <link rel="manifest" href="manifest.json">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -22,15 +22,18 @@
     <meta property="og:site_name" content="Das Enterprise">
     <meta property="og:title" content="Das Enterprise | Building Materials, Plumbing &amp; Hardware">
     <meta property="og:description" content="40+ Categories • Ambuja, UltraTech, Tata TMT, Supreme, Skipper, Jaquar &amp; more. Tentultala Bazar, Khejuri (7 AM–1 PM &amp; 4 PM–9 PM).">
-    <meta property="og:image" content="https://das-enterprise-gamma.vercel.app/logo2.png">
-    <meta property="og:image:secure_url" content="https://das-enterprise-gamma.vercel.app/logo2.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:alt" content="Das Enterprise Logo">
+    <meta property="og:image" content="https://das-enterprise-gamma.vercel.app/og-preview.jpg">
+    <meta property="og:image:secure_url" content="https://das-enterprise-gamma.vercel.app/og-preview.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Das Enterprise — Building Materials, Plumbing &amp; Hardware, Khejuri">
+    <meta property="og:image" content="https://das-enterprise-gamma.vercel.app/a.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://das-enterprise-gamma.vercel.app/">
     <meta name="twitter:title" content="Das Enterprise | Building Materials &amp; Hardware | Khejuri">
     <meta name="twitter:description" content="Genuine Cements, TMT Bars, Pipes &amp; Fittings, Water Tanks, Sanitaryware &amp; Hardware at Tentultala Bazar, Khejuri.">
-    <meta name="twitter:image" content="https://das-enterprise-gamma.vercel.app/logo2.png">
+    <meta name="twitter:image" content="https://das-enterprise-gamma.vercel.app/og-preview.jpg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -370,6 +373,9 @@
                     <span class="hidden sm:inline" data-en="Install App" data-bn="অ্যাপ ইনস্টল">Install App</span>
                     <span class="sm:hidden" data-en="App" data-bn="অ্যাপ">App</span>
                 </button>
+                <button onclick="shareShop()" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-slate-100 border border-slate-200/80 text-slate-700 hover:text-blue-700 flex items-center justify-center transition" aria-label="Share Shop" title="Share Das Enterprise">
+                    <i class="fas fa-share-nodes text-xs sm:text-sm"></i>
+                </button>
                 <button id="themeToggle" onclick="toggleTheme()" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-slate-100 border border-slate-200/80 text-slate-700 hover:text-amber-500 flex items-center justify-center transition" aria-label="Toggle Dark Mode" title="Toggle Dark / Light Mode">
                     <i id="themeIcon" class="fas fa-moon text-xs sm:text-sm"></i>
                 </button>
@@ -456,6 +462,10 @@
                         <a href="https://wa.me/918670197271" target="_blank" class="bg-white/10 hover:bg-white/15 backdrop-blur-md border border-white/20 text-white font-bold px-6 py-3.5 rounded-xl transition flex items-center gap-2 text-sm">
                             <i class="fab fa-whatsapp text-emerald-400 text-lg"></i>
                             <span data-en="Get Today's Rate" data-bn="আজকের দাম জানুন">Get Today's Rate</span>
+                        </a>
+                        <a href="#promo-video" onclick="startPromoPlayback()" class="bg-blue-600/25 hover:bg-blue-600/40 backdrop-blur-md border border-blue-400/40 text-blue-100 font-bold px-5 py-3.5 rounded-xl transition flex items-center gap-2 text-sm">
+                            <i class="fas fa-circle-play text-amber-400 text-base"></i>
+                            <span data-en="Watch Promo" data-bn="প্রোমো ভিডিও">Watch Promo</span>
                         </a>
                     </div>
 
@@ -604,6 +614,91 @@
                         <p class="text-[11px] text-slate-500 truncate" data-en="Cutters, Pigments, Drums" data-bn="কাটার, রঙ, ড্রাম">Cutters, Pigments, Drums</p>
                     </div>
                 </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Showroom Video Showcase Section -->
+    <section id="promo-video" class="py-12 sm:py-16 bg-gradient-to-b from-white via-slate-50/80 to-transparent border-b border-slate-200/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+                <div>
+                    <span class="inline-flex items-center gap-2 text-blue-700 font-extrabold text-xs uppercase tracking-widest">
+                        <i class="fas fa-film text-amber-500"></i>
+                        <span data-en="AI Showroom Tour" data-bn="এআই শোরুম প্রোমো ভিডিও">AI Showroom Tour</span>
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-950 mt-1" data-en="Experience Das Enterprise in Motion" data-bn="এক নজরে দেখুন আমাদের ডিজিটাল শোরুম">Experience Das Enterprise in Motion</h2>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <label class="cursor-pointer inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 text-xs font-bold px-3.5 py-2 rounded-xl shadow-2xs transition" title="Preview your own MP4/WebM AI video locally">
+                        <i class="fas fa-upload text-blue-600"></i>
+                        <span data-en="Preview Custom Video" data-bn="নিজের ভিডিও চালান">Preview Custom Video</span>
+                        <input type="file" accept="video/*" onchange="previewCustomPromoVideo(event)" class="hidden">
+                    </label>
+                    <a href="https://wa.me/918670197271" target="_blank" class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold px-4 py-2 rounded-xl shadow-sm transition">
+                        <i class="fab fa-whatsapp text-sm"></i>
+                        <span data-en="Ask Rate on WhatsApp" data-bn="হোয়াটসঅ্যাপে দাম জানুন">Ask Rate on WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Widescreen Cinema Frame -->
+            <div class="rounded-3xl overflow-hidden bg-[#040814] border-2 border-slate-800/90 shadow-2xl relative group">
+                <div class="relative w-full aspect-video bg-[#040814] overflow-hidden">
+                    <!-- Mode A: Native Video (plays promo.mp4 / promo.webm or user-selected file if available) -->
+                    <video id="promoNativeVideo" class="hidden w-full h-full object-cover" playsinline muted loop controls poster="og-preview.jpg">
+                        <source src="promo.mp4" type="video/mp4">
+                        <source src="promo.webm" type="video/webm">
+                    </video>
+
+                    <!-- Mode B: Built-in 60fps Interactive AI Showroom Motion Film (Auto-runs if no MP4/WebM is hosted yet) -->
+                    <div id="promoCanvasWrap" class="w-full h-full relative select-none">
+                        <canvas id="promoShowroomCanvas" width="1280" height="720" class="w-full h-full object-cover block"></canvas>
+
+                        <!-- Top Floating Live Badge -->
+                        <div class="absolute top-3 left-3 sm:top-4 sm:left-4 z-20 flex items-center gap-2 pointer-events-none">
+                            <span class="inline-flex items-center gap-1.5 bg-slate-950/80 backdrop-blur-md border border-amber-400/40 text-amber-300 text-[10px] sm:text-xs font-extrabold px-3 py-1 rounded-full">
+                                <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+                                <span data-en="AI SHOWROOM REEL • HD" data-bn="এআই শোরুম ভিডিও • HD">AI SHOWROOM REEL • HD</span>
+                            </span>
+                        </div>
+
+                        <!-- Center Big Play Overlay (shown when paused) -->
+                        <button id="promoBigPlayBtn" onclick="togglePromoCanvasPlay()" aria-label="Play AI Showroom Video" class="hidden absolute inset-0 z-20 bg-slate-950/45 backdrop-blur-[2px] flex items-center justify-center transition">
+                            <span class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-amber-500 to-amber-400 text-slate-950 flex items-center justify-center text-2xl sm:text-3xl shadow-2xl shadow-amber-500/40 hover:scale-110 transition">
+                                <i class="fas fa-play ml-1"></i>
+                            </span>
+                        </button>
+
+                        <!-- Bottom Cinema Control Bar -->
+                        <div class="absolute bottom-0 inset-x-0 z-20 bg-gradient-to-t from-slate-950/95 via-slate-950/75 to-transparent px-3.5 sm:px-6 pt-8 pb-3 sm:pb-4">
+                            <!-- Clickable Progress Scrubber -->
+                            <div id="promoScrubber" onclick="seekPromoCanvas(event)" class="w-full h-1.5 sm:h-2 bg-white/20 rounded-full overflow-hidden cursor-pointer mb-2.5">
+                                <div id="promoProgressFill" class="h-full bg-gradient-to-r from-blue-500 via-amber-400 to-emerald-400 rounded-full" style="width: 0%"></div>
+                            </div>
+                            <div class="flex items-center justify-between gap-2 text-white text-xs">
+                                <div class="flex items-center gap-2 sm:gap-3">
+                                    <button onclick="togglePromoCanvasPlay()" class="w-8 h-8 rounded-lg bg-white/15 hover:bg-amber-400 hover:text-slate-950 flex items-center justify-center transition" aria-label="Play or Pause">
+                                        <i id="promoPlayIcon" class="fas fa-pause text-xs"></i>
+                                    </button>
+                                    <button onclick="restartPromoCanvas()" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center transition" aria-label="Restart" title="Replay">
+                                        <i class="fas fa-rotate-right text-xs"></i>
+                                    </button>
+                                    <span id="promoTimeLabel" class="font-mono text-[11px] sm:text-xs text-slate-300">00:00 / 00:20</span>
+                                </div>
+
+                                <!-- Scene Chapter Pills -->
+                                <div class="hidden sm:flex items-center gap-1.5">
+                                    <button onclick="jumpPromoScene(0)" data-scene="0" class="promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-amber-400 text-slate-950 transition">1. Intro</button>
+                                    <button onclick="jumpPromoScene(1)" data-scene="1" class="promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition">2. Cement &amp; TMT</button>
+                                    <button onclick="jumpPromoScene(2)" data-scene="2" class="promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition">3. Tanks &amp; Pumps</button>
+                                    <button onclick="jumpPromoScene(3)" data-scene="3" class="promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition">4. Sanitaryware</button>
+                                    <button onclick="jumpPromoScene(4)" data-scene="4" class="promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition">5. Visit Khejuri</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -2027,10 +2122,16 @@
                     <span class="text-amber-400 font-bold text-xs uppercase tracking-widest" data-en="Contact & Location" data-bn="যোগাযোগ ও ঠিকানা">Contact & Location</span>
                     <h2 class="text-2xl sm:text-4xl font-extrabold mt-1" data-en="Visit Das Enterprise" data-bn="Das Enterprise-এ আসুন">Visit Das Enterprise</h2>
                 </div>
-                <button onclick="saveShopContact()" class="btn-shimmer self-start sm:self-auto bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white text-xs sm:text-sm font-extrabold px-5 py-3 rounded-xl shadow-lg shadow-blue-600/25 inline-flex items-center gap-2 transition border border-white/15">
-                    <i class="fas fa-address-card text-amber-300"></i>
-                    <span data-en="One-Tap Save Contact" data-bn="এক ক্লিকে নম্বর সেভ করুন">One-Tap Save Contact</span>
-                </button>
+                <div class="flex flex-wrap items-center gap-2.5 self-start sm:self-auto">
+                    <button onclick="shareShop()" class="bg-white/10 hover:bg-white/15 text-white text-xs sm:text-sm font-extrabold px-4 py-3 rounded-xl inline-flex items-center gap-2 transition border border-white/20">
+                        <i class="fas fa-share-nodes text-emerald-400"></i>
+                        <span data-en="Share Shop" data-bn="শেয়ার করুন">Share Shop</span>
+                    </button>
+                    <button onclick="saveShopContact()" class="btn-shimmer bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white text-xs sm:text-sm font-extrabold px-5 py-3 rounded-xl shadow-lg shadow-blue-600/25 inline-flex items-center gap-2 transition border border-white/15">
+                        <i class="fas fa-address-card text-amber-300"></i>
+                        <span data-en="One-Tap Save Contact" data-bn="এক ক্লিকে নম্বর সেভ করুন">One-Tap Save Contact</span>
+                    </button>
+                </div>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 mb-10">
@@ -4769,8 +4870,8 @@
     <!-- PWA Floating Bottom Install Banner (Auto-shows when browser supports 1-tap install) -->
     <div id="pwaInstallBanner" class="hidden fixed bottom-4 left-3 right-3 sm:left-auto sm:right-5 sm:max-w-sm z-40 bg-slate-950/95 backdrop-blur-md text-white p-4 rounded-2xl shadow-2xl border border-amber-400/40 transition-all duration-300">
         <div class="flex items-center gap-3">
-            <div class="w-12 h-12 rounded-xl bg-white p-1.5 shrink-0 flex items-center justify-center shadow-sm">
-                <img src="logo2.png" alt="Das Enterprise App" class="w-full h-full object-contain">
+            <div class="w-12 h-12 rounded-xl bg-slate-900 border border-amber-400/40 p-1 shrink-0 flex items-center justify-center shadow-sm overflow-hidden">
+                <img src="icon-192.png" alt="Das Enterprise App" class="w-full h-full object-contain rounded-lg">
             </div>
             <div class="flex-1 min-w-0">
                 <h4 class="font-display font-extrabold text-sm text-white leading-tight" data-en="Install Das Enterprise App" data-bn="Das Enterprise অ্যাপ ইনস্টল করুন">Install Das Enterprise App</h4>
@@ -4787,13 +4888,13 @@
         </div>
     </div>
 
-    <!-- Step-by-Step Install App Guide Modal (Fallback for iOS Safari / Manual Install) -->
+    <!-- Step-by-Step Install App Guide Modal (Fallback for In-App Browsers / iOS Safari / Manual Install) -->
     <div id="installGuideModal" onclick="if(event.target.id==='installGuideModal') closeInstallGuide()" class="fixed inset-0 z-[75] hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
         <div class="modal-animate bg-white w-full max-w-md rounded-3xl shadow-2xl border border-slate-200 overflow-hidden" onclick="event.stopPropagation()">
             <div class="px-6 py-4 bg-gradient-to-r from-slate-950 via-[#0f1c3f] to-slate-950 text-white flex items-center justify-between border-b border-amber-400/20">
                 <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-white p-1 flex items-center justify-center shrink-0">
-                        <img src="logo2.png" alt="Das Enterprise" class="w-full h-full object-contain">
+                    <div class="w-10 h-10 rounded-xl bg-slate-900 border border-amber-400/40 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+                        <img src="icon-192.png" alt="Das Enterprise" class="w-full h-full object-contain rounded-lg">
                     </div>
                     <div>
                         <span class="text-[10px] font-bold uppercase tracking-wider text-amber-400 block" data-en="Add to Home Screen" data-bn="হোম স্ক্রিনে সেভ করুন">Add to Home Screen</span>
@@ -4802,16 +4903,25 @@
                 </div>
                 <button onclick="closeInstallGuide()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition"><i class="fas fa-xmark"></i></button>
             </div>
-            <div class="p-6 space-y-4 text-xs sm:text-sm text-slate-700">
+            <div class="p-6 space-y-3.5 text-xs sm:text-sm text-slate-700 max-h-[75vh] overflow-y-auto">
+                <div id="inAppBrowserAlert" class="hidden p-3.5 rounded-2xl bg-amber-50 border border-amber-300 text-amber-950 space-y-1.5">
+                    <div class="font-extrabold flex items-center gap-2 text-xs sm:text-sm">
+                        <i class="fas fa-triangle-exclamation text-amber-600"></i>
+                        <span data-en="Opened inside WhatsApp / Facebook?" data-bn="WhatsApp বা Facebook-এর ভেতর খুলেছেন?">Opened inside WhatsApp / Facebook?</span>
+                    </div>
+                    <p class="text-xs leading-relaxed" data-en="In-app browsers block app installation. Tap the top-right menu (⋮) and choose 'Open in Chrome' first, then tap Install." data-bn="WhatsApp বা Facebook-এর ভেতর থেকে অ্যাপ ইনস্টল হয় না। উপরে ডানদিকে (⋮) মেনুতে ট্যাপ করে 'Open in Chrome' সিলেক্ট করুন, তারপর Install করুন।">
+                        In-app browsers block app installation. Tap the top-right menu (⋮) and choose 'Open in Chrome' first, then tap Install.
+                    </p>
+                </div>
                 <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
                     <div class="font-extrabold text-slate-950 flex items-center gap-2">
                         <i class="fab fa-android text-emerald-600 text-base"></i>
-                        <span data-en="Android (Chrome Browser)" data-bn="অ্যান্ড্রয়েড (Chrome ব্রাউজার)">Android (Chrome Browser)</span>
+                        <span data-en="Android (Google Chrome)" data-bn="অ্যান্ড্রয়েড (Google Chrome)">Android (Google Chrome)</span>
                     </div>
                     <ol class="list-decimal list-inside space-y-1 text-xs text-slate-600 leading-relaxed">
+                        <li data-en="Open https://das-enterprise-gamma.vercel.app in Google Chrome." data-bn="Google Chrome ব্রাউজারে ওয়েবসাইটটি ওপেন করুন।">Open https://das-enterprise-gamma.vercel.app in Google Chrome.</li>
                         <li data-en="Tap the three dots (⋮) at the top-right corner of Chrome." data-bn="Chrome-এর উপরে ডানদিকে তিনটি ডট (⋮) মেনুতে ট্যাপ করুন।">Tap the three dots (⋮) at the top-right corner of Chrome.</li>
-                        <li data-en="Select 'Add to Home screen' or 'Install app'." data-bn="'Add to Home screen' অথবা 'Install app' সিলেক্ট করুন।">Select 'Add to Home screen' or 'Install app'.</li>
-                        <li data-en="Tap 'Install' — the Das Enterprise icon will appear on your home screen." data-bn="'Install'-এ ট্যাপ করলেই ফোনের হোম স্ক্রিনে অ্যাপ আইকন চলে আসবে।">Tap 'Install' — the Das Enterprise icon will appear on your home screen.</li>
+                        <li data-en="Tap 'Add to Home screen' → 'Install'." data-bn="'Add to Home screen' → 'Install'-এ ট্যাপ করুন।">Tap 'Add to Home screen' → 'Install'.</li>
                     </ol>
                 </div>
                 <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
@@ -4821,8 +4931,7 @@
                     </div>
                     <ol class="list-decimal list-inside space-y-1 text-xs text-slate-600 leading-relaxed">
                         <li data-en="Tap the Share icon (□↑) at the bottom of Safari." data-bn="Safari-র নিচে Share আইকনে (□↑) ট্যাপ করুন।">Tap the Share icon (□↑) at the bottom of Safari.</li>
-                        <li data-en="Scroll down and tap 'Add to Home Screen'." data-bn="নিচে স্ক্রল করে 'Add to Home Screen'-এ ট্যাপ করুন।">Scroll down and tap 'Add to Home Screen'.</li>
-                        <li data-en="Tap 'Add' at the top right." data-bn="উপরে ডানদিকে 'Add'-এ ট্যাপ করুন।">Tap 'Add' at the top right.</li>
+                        <li data-en="Scroll down and tap 'Add to Home Screen' → 'Add'." data-bn="নিচে স্ক্রল করে 'Add to Home Screen' → 'Add'-এ ট্যাপ করুন।">Scroll down and tap 'Add to Home Screen' → 'Add'.</li>
                     </ol>
                 </div>
             </div>
@@ -4833,8 +4942,402 @@
     </div>
 
     <script>
+        // ===== One-Tap Native Share / WhatsApp Share =====
+        async function shareShop() {
+            const shareUrl = 'https://das-enterprise-gamma.vercel.app/';
+            const shareTitle = 'Das Enterprise | Building Materials, Plumbing & Hardware | Khejuri';
+            const shareText = currentLang === 'bn'
+                ? 'Das Enterprise (তেঁতুলতলা বাজার, খেজুরী) — আসল সিমেন্ট, টিএমটি বার, পাইপ ও ফিটিংস, ওয়াটার ট্যাংক ও হার্ডওয়্যার শোরুম দেখুন:'
+                : 'Check out Das Enterprise (Tentultala Bazar, Khejuri) — Genuine Cements, TMT Bars, Pipes & Fittings, Water Tanks & Hardware:';
+
+            if (navigator.share) {
+                try {
+                    await navigator.share({ title: shareTitle, text: shareText, url: shareUrl });
+                    return;
+                } catch (err) {
+                    if (err && err.name === 'AbortError') return;
+                }
+            }
+            window.open(`https://wa.me/?text=${encodeURIComponent(shareText + '\n' + shareUrl)}`, '_blank');
+        }
+
         // ===== PWA Service Worker & Install Prompt Handling =====
         let deferredPwaPrompt = null;
+
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('./sw.js').catch(() => {});
+        }
+
+        // ===== AI Showroom Video Showcase Engine (Auto-detects promo.mp4/promo.webm OR runs 60fps Canvas Cinema Reel) =====
+        (function initAiShowroomVideo() {
+            const nativeVid = document.getElementById('promoNativeVideo');
+            const canvasWrap = document.getElementById('promoCanvasWrap');
+            const canvas = document.getElementById('promoShowroomCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+
+            let usingNativeVideo = false;
+            let isPlaying = true;
+            let elapsedSec = 0;
+            let lastTs = null;
+            const TOTAL_DUR = 20.0; // 5 scenes x 4 seconds each
+
+            // Check if promo.mp4 or promo.webm exists on the server
+            if (nativeVid) {
+                nativeVid.addEventListener('loadeddata', () => {
+                    usingNativeVideo = true;
+                    nativeVid.classList.remove('hidden');
+                    if (canvasWrap) canvasWrap.classList.add('hidden');
+                    nativeVid.play().catch(() => {});
+                });
+            }
+
+            // Preload real showroom photos for the built-in AI Cinema Reel
+            const assetFiles = ['logo2.png', 'a.jpg', 'tata.jpg', 'tank.jpg', 'jaq.jpg', '1.jpg'];
+            const loadedImgs = {};
+            assetFiles.forEach(src => {
+                const im = new Image();
+                im.src = src;
+                im.onload = () => { loadedImgs[src] = im; };
+            });
+
+            const scenes = [
+                {
+                    badgeEn: 'WELCOME TO DAS ENTERPRISE',
+                    badgeBn: 'স্বাগতম DAS ENTERPRISE-এ',
+                    titleEn: 'Build Stronger in Khejuri',
+                    titleBn: 'মজবুত নির্মাণের বিশ্বস্ত সঙ্গী',
+                    subEn: 'GSTIN: 19CADPD7522D1Z1  •  40+ Genuine Categories',
+                    subBn: 'GSTIN: 19CADPD7522D1Z1  •  ৪০+ আসল পণ্যের সম্ভার',
+                    accent: '#f59e0b',
+                    img: 'logo2.png',
+                    brands: ['AMBUJA', 'ULTRATECH', 'TATA TISCON', 'SUPREME', 'JAQUAR']
+                },
+                {
+                    badgeEn: 'STRUCTURAL & CONSTRUCTION',
+                    badgeBn: 'নির্মাণ সামগ্রী বিভাগ',
+                    titleEn: 'Top Cements & TMT Steel Bars',
+                    titleBn: 'সেরা সিমেন্ট ও টিএমটি রড',
+                    subEn: 'Ambuja • UltraTech • ACC • Rashmi • Tata • Adhunik • JSW One',
+                    subBn: 'অম্বুজা • আল্ট্রাটেক • এসিসি • রশ্মি • টাটা • আধুনিক • JSW One',
+                    accent: '#fbbf24',
+                    img: 'a.jpg',
+                    img2: 'tata.jpg',
+                    brands: ['50 KG FRESH STOCK', '6MM TO 16MM TMT', 'KONARK ASBESTOS']
+                },
+                {
+                    badgeEn: 'PIPES, TANKS & WATER PUMPS',
+                    badgeBn: 'পাইপ, ট্যাংক ও ওয়াটার পাম্প',
+                    titleEn: 'Supreme & Skipper Water Solutions',
+                    titleBn: 'সুপ্রিম ও স্কিপার ওয়াটার সলিউশন',
+                    subEn: 'UPVC, CPVC & SWR Fittings • 200L–1000L Tanks • 500W–2000W Pumps',
+                    subBn: 'UPVC, CPVC ও SWR ফিটিংস • ২০০–১০০০ লিঃ ট্যাংক • ৫০০–২০০০W পাম্প',
+                    accent: '#38bdf8',
+                    img: 'tank.jpg',
+                    img2: '1.jpg',
+                    brands: ['SUPREME', 'SKIPPER', 'P4 TANKS', 'BAISHALI']
+                },
+                {
+                    badgeEn: 'LUXURY BATH & SANITARYWARE',
+                    badgeBn: 'আধুনিক বাথরুম ও স্যানিটারি',
+                    titleEn: 'Essco by Jaquar & Hindware',
+                    titleBn: 'জাগুয়ার ও হিন্দওয়্যার স্যানিটারি',
+                    subEn: 'Commodes, Sanitary Pans, Wash Basins, Kitchen Sinks & Designer Taps',
+                    subBn: 'কমোড, প্যান, বেসিন, সিংক ও আধুনিক জলের ট্যাপ',
+                    accent: '#c084fc',
+                    img: 'jaq.jpg',
+                    brands: ['ESSCO JAQUAR', 'HINDWARE', 'ALTRA', 'KRIZEL']
+                },
+                {
+                    badgeEn: '4.1 ★ GOOGLE RATED STORE',
+                    badgeBn: '৪.১ ★ গুগল রেটিং প্রাপ্ত প্রতিষ্ঠান',
+                    titleEn: 'Visit Tentultala Bazar, Khejuri',
+                    titleBn: 'আজই আসুন তেঁতুলতলা বাজার, খেজুরী',
+                    subEn: 'Open All 7 Days: 7 AM–1 PM & 4 PM–9 PM  •  Call: +91 89271 47888',
+                    subBn: 'প্রতিদিন খোলা: সকাল ৭–১ ও বিকাল ৪–৯  •  কল: +91 89271 47888',
+                    accent: '#34d399',
+                    img: 'logo2.png',
+                    brands: ['CASH & ALL UPI', 'GST BILLING', 'WHATSAPP: 86701 97271']
+                }
+            ];
+
+            const particles = Array.from({ length: 28 }, (_, i) => ({
+                x: (i * 47) % 1280,
+                y: (i * 83) % 720,
+                r: 1.5 + (i % 3),
+                s: 0.4 + (i % 5) * 0.22
+            }));
+
+            function drawRoundedRect(x, y, w, h, r) {
+                ctx.beginPath();
+                ctx.moveTo(x + r, y);
+                ctx.lineTo(x + w - r, y);
+                ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+                ctx.lineTo(x + w, y + h - r);
+                ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+                ctx.lineTo(x + r, y + h);
+                ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+                ctx.lineTo(x, y + r);
+                ctx.quadraticCurveTo(x, y, x + r, y);
+                ctx.closePath();
+            }
+
+            function drawProductCard(im, cx, cy, boxW, boxH, scale, borderCol) {
+                ctx.save();
+                ctx.translate(cx, cy);
+                ctx.scale(scale, scale);
+
+                // Card shadow & white studio background
+                ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
+                ctx.shadowBlur = 28;
+                ctx.shadowOffsetY = 12;
+                drawRoundedRect(-boxW / 2, -boxH / 2, boxW, boxH, 26);
+                ctx.fillStyle = '#ffffff';
+                ctx.fill();
+
+                ctx.shadowBlur = 0;
+                ctx.shadowOffsetY = 0;
+                ctx.lineWidth = 4;
+                ctx.strokeStyle = borderCol;
+                ctx.stroke();
+
+                if (im && im.complete && im.naturalWidth > 0) {
+                    const pad = 22;
+                    const availW = boxW - pad * 2;
+                    const availH = boxH - pad * 2;
+                    const ratio = Math.min(availW / im.naturalWidth, availH / im.naturalHeight);
+                    const dw = im.naturalWidth * ratio;
+                    const dh = im.naturalHeight * ratio;
+                    ctx.drawImage(im, -dw / 2, -dh / 2, dw, dh);
+                } else {
+                    ctx.fillStyle = '#0f172a';
+                    ctx.font = '800 42px Outfit, sans-serif';
+                    ctx.textAlign = 'center';
+                    ctx.textBaseline = 'middle';
+                    ctx.fillText('DAS ENTERPRISE', 0, 0);
+                }
+                ctx.restore();
+            }
+
+            function renderFrame(dt) {
+                const W = 1280, H = 720;
+                const isEn = (typeof currentLang === 'undefined' || currentLang === 'en');
+
+                // Deep navy architectural gradient background
+                const grad = ctx.createLinearGradient(0, 0, W, H);
+                grad.addColorStop(0, '#040814');
+                grad.addColorStop(0.55, '#0b1736');
+                grad.addColorStop(1, '#050b1c');
+                ctx.fillStyle = grad;
+                ctx.fillRect(0, 0, W, H);
+
+                // Subtle blueprint grid
+                ctx.strokeStyle = 'rgba(148, 163, 184, 0.07)';
+                ctx.lineWidth = 1;
+                for (let gx = 0; gx < W; gx += 56) {
+                    ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, H); ctx.stroke();
+                }
+                for (let gy = 0; gy < H; gy += 56) {
+                    ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(W, gy); ctx.stroke();
+                }
+
+                // Floating gold embers
+                particles.forEach((p, idx) => {
+                    p.y -= p.s * (dt * 60);
+                    if (p.y < -10) p.y = H + 10;
+                    const px = p.x + Math.sin(elapsedSec * 1.4 + idx) * 16;
+                    ctx.beginPath();
+                    ctx.arc(px, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(251, 191, 36, 0.55)';
+                    ctx.fill();
+                });
+
+                const sceneDur = TOTAL_DUR / scenes.length;
+                const sIdx = Math.min(scenes.length - 1, Math.floor(elapsedSec / sceneDur));
+                const localT = elapsedSec - sIdx * sceneDur;
+                const prog = Math.min(1, localT / sceneDur);
+                const ease = 1 - Math.pow(1 - Math.min(1, localT / 0.75), 3);
+                const sc = scenes[sIdx];
+
+                // Glow behind product showcase
+                const glow = ctx.createRadialGradient(965, 345, 20, 965, 345, 280);
+                glow.addColorStop(0, 'rgba(245, 158, 11, 0.28)');
+                glow.addColorStop(0.5, 'rgba(37, 99, 235, 0.16)');
+                glow.addColorStop(1, 'rgba(4, 8, 20, 0)');
+                ctx.fillStyle = glow;
+                ctx.fillRect(660, 50, 600, 600);
+
+                // Left side typography with slide-up ease
+                const slideY = (1 - ease) * 32;
+                ctx.save();
+                ctx.globalAlpha = ease;
+
+                // Category Pill
+                const badgeText = isEn ? sc.badgeEn : sc.badgeBn;
+                ctx.font = '800 17px "Plus Jakarta Sans", "Hind Siliguri", sans-serif';
+                const bw = ctx.measureText(badgeText).width + 40;
+                drawRoundedRect(72, 132 + slideY, bw, 38, 19);
+                ctx.fillStyle = 'rgba(255, 255, 255, 0.10)';
+                ctx.fill();
+                ctx.lineWidth = 1.5;
+                ctx.strokeStyle = sc.accent;
+                ctx.stroke();
+
+                ctx.fillStyle = sc.accent;
+                ctx.textAlign = 'left';
+                ctx.textBaseline = 'middle';
+                ctx.fillText(badgeText, 92, 151 + slideY);
+
+                // Main Headline
+                const titleText = isEn ? sc.titleEn : sc.titleBn;
+                ctx.fillStyle = '#ffffff';
+                ctx.font = '900 50px Outfit, "Hind Siliguri", sans-serif';
+                ctx.fillText(titleText, 72, 235 + slideY);
+
+                // Accent Bar
+                drawRoundedRect(72, 282 + slideY, 120 * ease, 6, 3);
+                ctx.fillStyle = sc.accent;
+                ctx.fill();
+
+                // Subtitle
+                const subText = isEn ? sc.subEn : sc.subBn;
+                ctx.fillStyle = '#cbd5e1';
+                ctx.font = '600 22px "Plus Jakarta Sans", "Hind Siliguri", sans-serif';
+                ctx.fillText(subText, 72, 336 + slideY);
+
+                // Brand / Highlight Chips
+                let chipX = 72;
+                const chipY = 398 + slideY;
+                ctx.font = '800 15px "Plus Jakarta Sans", sans-serif';
+                sc.brands.forEach(bTxt => {
+                    const cw = ctx.measureText(bTxt).width + 28;
+                    if (chipX + cw < 680) {
+                        drawRoundedRect(chipX, chipY, cw, 36, 10);
+                        ctx.fillStyle = 'rgba(15, 28, 63, 0.9)';
+                        ctx.fill();
+                        ctx.lineWidth = 1.5;
+                        ctx.strokeStyle = 'rgba(245, 158, 11, 0.45)';
+                        ctx.stroke();
+                        ctx.fillStyle = '#fde68a';
+                        ctx.fillText(bTxt, chipX + 14, chipY + 18);
+                        chipX += cw + 12;
+                    }
+                });
+
+                // Store Footer Strip inside Canvas
+                ctx.fillStyle = '#94a3b8';
+                ctx.font = '600 17px "Plus Jakarta Sans", sans-serif';
+                ctx.fillText('Das Enterprise  •  Tentultala Bazar, Khejuri  •  +91 89271 47888', 72, 515);
+                ctx.restore();
+
+                // Right side Ken Burns Product Card(s)
+                const kenBurns = 0.96 + prog * 0.08;
+                if (sc.img2) {
+                    drawProductCard(loadedImgs[sc.img], 860, 290, 270, 290, kenBurns, sc.accent);
+                    drawProductCard(loadedImgs[sc.img2], 1075, 385, 250, 270, 1.04 - prog * 0.06, '#3b82f6');
+                } else {
+                    drawProductCard(loadedImgs[sc.img], 965, 335, 370, 370, kenBurns, sc.accent);
+                }
+
+                // Update HTML UI Controls
+                const fillEl = document.getElementById('promoProgressFill');
+                if (fillEl) fillEl.style.width = ((elapsedSec / TOTAL_DUR) * 100).toFixed(1) + '%';
+
+                const timeEl = document.getElementById('promoTimeLabel');
+                if (timeEl) {
+                    const curS = String(Math.floor(elapsedSec)).padStart(2, '0');
+                    const totS = String(Math.floor(TOTAL_DUR)).padStart(2, '0');
+                    timeEl.textContent = `00:${curS} / 00:${totS}`;
+                }
+
+                document.querySelectorAll('.promo-scene-btn').forEach(btn => {
+                    const active = Number(btn.getAttribute('data-scene')) === sIdx;
+                    btn.className = active
+                        ? 'promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-amber-400 text-slate-950 transition'
+                        : 'promo-scene-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-white/10 text-slate-300 hover:bg-white/20 transition';
+                });
+            }
+
+            function tick(ts) {
+                if (usingNativeVideo) return;
+                if (lastTs === null) lastTs = ts;
+                const dt = Math.min(0.1, (ts - lastTs) / 1000);
+                lastTs = ts;
+                if (isPlaying) {
+                    elapsedSec = (elapsedSec + dt) % TOTAL_DUR;
+                }
+                renderFrame(isPlaying ? dt : 0);
+                requestAnimationFrame(tick);
+            }
+            requestAnimationFrame(tick);
+
+            window.togglePromoCanvasPlay = function() {
+                isPlaying = !isPlaying;
+                const icon = document.getElementById('promoPlayIcon');
+                const bigBtn = document.getElementById('promoBigPlayBtn');
+                if (icon) icon.className = isPlaying ? 'fas fa-pause text-xs' : 'fas fa-play text-xs';
+                if (bigBtn) bigBtn.classList.toggle('hidden', isPlaying);
+            };
+
+            window.restartPromoCanvas = function() {
+                elapsedSec = 0;
+                isPlaying = true;
+                const icon = document.getElementById('promoPlayIcon');
+                const bigBtn = document.getElementById('promoBigPlayBtn');
+                if (icon) icon.className = 'fas fa-pause text-xs';
+                if (bigBtn) bigBtn.classList.add('hidden');
+            };
+
+            window.jumpPromoScene = function(sceneIndex) {
+                const sceneDur = TOTAL_DUR / scenes.length;
+                elapsedSec = sceneIndex * sceneDur + 0.05;
+                isPlaying = true;
+                const icon = document.getElementById('promoPlayIcon');
+                const bigBtn = document.getElementById('promoBigPlayBtn');
+                if (icon) icon.className = 'fas fa-pause text-xs';
+                if (bigBtn) bigBtn.classList.add('hidden');
+            };
+
+            window.seekPromoCanvas = function(ev) {
+                const bar = document.getElementById('promoScrubber');
+                if (!bar) return;
+                const rect = bar.getBoundingClientRect();
+                const ratio = Math.max(0, Math.min(1, (ev.clientX - rect.left) / rect.width));
+                elapsedSec = ratio * TOTAL_DUR;
+            };
+
+            window.startPromoPlayback = function() {
+                if (usingNativeVideo && nativeVid) {
+                    nativeVid.play().catch(() => {});
+                } else {
+                    isPlaying = true;
+                    const icon = document.getElementById('promoPlayIcon');
+                    const bigBtn = document.getElementById('promoBigPlayBtn');
+                    if (icon) icon.className = 'fas fa-pause text-xs';
+                    if (bigBtn) bigBtn.classList.add('hidden');
+                }
+            };
+
+            window.previewCustomPromoVideo = function(ev) {
+                const file = ev.target.files && ev.target.files[0];
+                if (!file || !nativeVid) return;
+                const blobUrl = URL.createObjectURL(file);
+                usingNativeVideo = true;
+                nativeVid.src = blobUrl;
+                nativeVid.muted = false;
+                nativeVid.classList.remove('hidden');
+                if (canvasWrap) canvasWrap.classList.add('hidden');
+                nativeVid.play().catch(() => {});
+                if (typeof showToast === 'function') {
+                    showToast(currentLang === 'en' ? `Playing "${file.name}"` : `"${file.name}" চালু হয়েছে`);
+                }
+            };
+        })();
+
+        function isInAppBrowser() {
+            const ua = navigator.userAgent || navigator.vendor || '';
+            return /FBAN|FBAV|Instagram|WhatsApp|Line|wv\)/i.test(ua);
+        }
 
         function isAppInstalled() {
             return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
@@ -4880,6 +5383,10 @@
                     hideInstallButtons();
                 }
             } else {
+                const alertBox = document.getElementById('inAppBrowserAlert');
+                if (alertBox) {
+                    alertBox.classList.toggle('hidden', !isInAppBrowser());
+                }
                 const modal = document.getElementById('installGuideModal');
                 if (modal) {
                     modal.classList.remove('hidden');
@@ -4900,12 +5407,6 @@
                 modal.classList.add('hidden');
                 modal.classList.remove('flex');
             }
-        }
-
-        if ('serviceWorker' in navigator) {
-            window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js').catch(() => {});
-            });
         }
     </script>
 </body>
